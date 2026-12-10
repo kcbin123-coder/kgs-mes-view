@@ -1,25 +1,25 @@
 {
   "kind": "defect_3-2",
   "date": "20261210",
-  "generated_at": "2026-12-10 16:18:20",
+  "generated_at": "2026-12-10 17:05:07",
   "summary": {
     "qaas560_rows": 6,
     "qaas250_rows": 8,
-    "dept993_pcrtot": 26.0,
-    "pcr_total_all_parts": 71.0,
-    "tbr_total_all_parts": 3.0
+    "dept993_pcrtot": 29.0,
+    "pcr_total_all_parts": 78.0,
+    "tbr_total_all_parts": 4.0
   },
   "qaas560_rows": [
     {
       "tbraa": "1.0",
-      "tbrbb": "2.0",
+      "tbrbb": "3.0",
       "tbrcc": "0.0",
       "pcraa": "0.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "4",
       "deptn": "제조1-3파트(G)",
-      "tbrtot": "3.0",
+      "tbrtot": "4.0",
       "dept": "985",
       "pcrtot": "0.0"
     },
@@ -28,13 +28,13 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "8.0",
-      "pcrbb": "2.0",
+      "pcrbb": "3.0",
       "pcrcc": "0.0",
       "pl07": "16",
       "deptn": "제조2-1파트(G)",
       "tbrtot": "0.0",
       "dept": "991",
-      "pcrtot": "10.0"
+      "pcrtot": "11.0"
     },
     {
       "tbraa": "0.0",
@@ -54,54 +54,63 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "11.0",
-      "pcrbb": "2.0",
+      "pcrbb": "4.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-1파트(G)",
       "tbrtot": "0.0",
       "dept": "992",
-      "pcrtot": "13.0"
+      "pcrtot": "15.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "19.0",
-      "pcrbb": "7.0",
+      "pcrbb": "10.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "26.0"
+      "pcrtot": "29.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "11.0",
-      "pcrbb": "7.0",
+      "pcrbb": "8.0",
       "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "18.0"
+      "pcrtot": "19.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1172",
-      "tbrbb": "172",
+      "tbrbb": "284",
       "tbrcc": "0",
       "pcraa": "11852",
-      "pcrbb": "1911",
+      "pcrbb": "3026",
       "pcrcc": "0",
-      "tbrtotal": "1344",
-      "pcrtotal": "13763"
+      "tbrtotal": "1456",
+      "pcrtotal": "14878"
     }
   ],
   "qaas250_rows": [
+    {
+      "b02rem": "",
+      "itdsc": "KH 235/35 R19 XLLPS723X",
+      "itbcd": "5936",
+      "itchk": "",
+      "bfrcod": "I04",
+      "bfrsno": "09C05341A",
+      "b02day": "20261210"
+    },
     {
       "b02rem": "스팀역류.",
       "itdsc": "KH 235/35 R19 XLLPS723X",
@@ -117,7 +126,7 @@
       "itbcd": "5936",
       "itchk": "",
       "bfrcod": "I04",
-      "bfrsno": "09C05341A",
+      "bfrsno": "08C05256C",
       "b02day": "20261210"
     },
     {
@@ -127,15 +136,6 @@
       "itchk": "",
       "bfrcod": "S03",
       "bfrsno": "10D06001B",
-      "b02day": "20261210"
-    },
-    {
-      "b02rem": "",
-      "itdsc": "KH 235/35 R19 XLLPS723X",
-      "itbcd": "5936",
-      "itchk": "",
-      "bfrcod": "I04",
-      "bfrsno": "08C05256C",
       "b02day": "20261210"
     },
     {

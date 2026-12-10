@@ -1,1385 +1,1108 @@
 {
- "kind": "scrap_3-2",
- "period": "2026-11",
- "sdate": "20261101",
- "edate": "20261130",
- "generated_at": "2026-12-01 TEST (11월 A2 상세만 - 페이지 동작 확인용)",
- "machines_3_2": [
-  "C02",
-  "C03",
-  "C04",
-  "C05",
-  "D01",
-  "D02",
-  "D03",
-  "D04",
-  "D05",
-  "D06",
-  "D07",
-  "D08",
-  "D09",
-  "D10",
-  "D11",
-  "D12",
-  "E01",
-  "E04",
-  "E05",
-  "E06",
-  "E07",
-  "E08",
-  "E09",
-  "E10",
-  "E11"
- ],
- "total_all_lines": 1873,
- "by_line": [
-  {
-   "line": "A - LINE",
-   "total": 345
-  },
-  {
-   "line": "B - LINE",
-   "total": 193
-  },
-  {
-   "line": "C - LINE",
-   "total": 283
-  },
-  {
-   "line": "D - LINE",
-   "total": 731
-  },
-  {
-   "line": "E - LINE",
-   "total": 321
-  }
- ],
- "by_reason": [
-  {
-   "code": "A1",
-   "name": "TREAD겹침",
-   "total": 573
-  },
-  {
-   "code": "A2",
-   "name": "TURN-UP불량",
-   "total": 358
-  },
-  {
-   "code": "B0",
-   "name": "성형작업불량",
-   "total": 149
-  },
-  {
-   "code": "01",
-   "name": "스코치／이질",
-   "total": 126
-  },
-  {
-   "code": "81",
-   "name": "Stitching불량",
-   "total": 113
-  },
-  {
-   "code": "AA",
-   "name": "J/OPEN BODY",
-   "total": 95
-  },
-  {
-   "code": "33",
-   "name": "케이스　찍힘",
-   "total": 81
-  },
-  {
-   "code": "A7",
-   "name": "OFF쎈터",
-   "total": 75
-  },
-  {
-   "code": "A3",
-   "name": "J/OPEN PA",
-   "total": 71
-  },
-  {
-   "code": "10",
-   "name": "겹침불량",
-   "total": 32
-  },
-  {
-   "code": "43",
-   "name": "컷팅불량",
-   "total": 31
-  },
-  {
-   "code": "AC",
-   "name": "J/OPEN TREAD",
-   "total": 25
-  },
-  {
-   "code": "02",
-   "name": "시험／분석용",
-   "total": 24
-  },
-  {
-   "code": "A6",
-   "name": "GTHS걸림",
-   "total": 23
-  },
-  {
-   "code": "66",
-   "name": "WIRE 이탈",
-   "total": 22
-  },
-  {
-   "code": "AF",
-   "name": "O/L과다 TREAD",
-   "total": 18
-  },
-  {
-   "code": "A4",
-   "name": "O/L과다 PA",
-   "total": 13
-  },
-  {
-   "code": "A5",
-   "name": "FOLDING불량",
-   "total": 10
-  },
-  {
-   "code": "A9",
-   "name": "RFV,RIH불량",
-   "total": 10
-  },
-  {
-   "code": "37",
-   "name": "비드걸림",
-   "total": 6
-  },
-  {
-   "code": "98",
-   "name": "SIDE 터짐",
-   "total": 5
-  },
-  {
-   "code": "99",
-   "name": "기타",
-   "total": 5
-  },
-  {
-   "code": "36",
-   "name": "인너밀림",
-   "total": 4
-  },
-  {
-   "code": "AD",
-   "name": "O/L과다 BODY",
-   "total": 3
-  },
-  {
-   "code": "AE",
-   "name": "O/L과다 BELT",
-   "total": 1
-  }
- ],
- "total_3_2_detail": 303,
- "per_reason_3_2": {
-  "A2": {
-   "total_3_2": 303,
-   "rows": 167
-  }
- },
- "by_machine": [
-  {
-   "machine": "C02",
-   "qty": 5
-  },
-  {
-   "machine": "C03",
-   "qty": 8
-  },
-  {
-   "machine": "C04",
-   "qty": 10
-  },
-  {
-   "machine": "C05",
-   "qty": 3
-  },
-  {
-   "machine": "D01",
-   "qty": 2
-  },
-  {
-   "machine": "D02",
-   "qty": 23
-  },
-  {
-   "machine": "D03",
-   "qty": 1
-  },
-  {
-   "machine": "D04",
-   "qty": 34
-  },
-  {
-   "machine": "D05",
-   "qty": 48
-  },
-  {
-   "machine": "D06",
-   "qty": 24
-  },
-  {
-   "machine": "D07",
-   "qty": 19
-  },
-  {
-   "machine": "D08",
-   "qty": 6
-  },
-  {
-   "machine": "D09",
-   "qty": 36
-  },
-  {
-   "machine": "D10",
-   "qty": 16
-  },
-  {
-   "machine": "D11",
-   "qty": 7
-  },
-  {
-   "machine": "D12",
-   "qty": 1
-  },
-  {
-   "machine": "E01",
-   "qty": 14
-  },
-  {
-   "machine": "E04",
-   "qty": 2
-  },
-  {
-   "machine": "E05",
-   "qty": 14
-  },
-  {
-   "machine": "E06",
-   "qty": 3
-  },
-  {
-   "machine": "E07",
-   "qty": 4
-  },
-  {
-   "machine": "E08",
-   "qty": 10
-  },
-  {
-   "machine": "E09",
-   "qty": 3
-  },
-  {
-   "machine": "E10",
-   "qty": 7
-  },
-  {
-   "machine": "E11",
-   "qty": 3
-  }
- ],
- "by_spec": [
-  {
-   "spec": "205/60 R16 04LHS513R",
-   "qty": 35
-  },
-  {
-   "spec": "205/65 R15 XLLHA323V",
-   "qty": 19
-  },
-  {
-   "spec": "205/55 R16 04LHS52VV",
-   "qty": 16
-  },
-  {
-   "spec": "185/65 R15 04LHS52H7",
-   "qty": 13
-  },
-  {
-   "spec": "215/60 R16 04LHS52VV",
-   "qty": 10
-  },
-  {
-   "spec": "205/55 R16 04LHS52V3",
-   "qty": 10
-  },
-  {
-   "spec": "205/65 R16 04LTA31H6",
-   "qty": 10
-  },
-  {
-   "spec": "215/45 R18 XLLPS723Y",
-   "qty": 10
-  },
-  {
-   "spec": "195/60 R16 XLLHA323M",
-   "qty": 8
-  },
-  {
-   "spec": "205/60 R15 04LHS523V",
-   "qty": 7
-  },
-  {
-   "spec": "185/65 R15 04LES31VH",
-   "qty": 6
-  },
-  {
-   "spec": "215/65 R16 XLLHP71A4",
-   "qty": 6
-  },
-  {
-   "spec": "225/55 R16 XLLHS523W",
-   "qty": 6
-  },
-  {
-   "spec": "205/60 R16 04LTA31A3",
-   "qty": 5
-  },
-  {
-   "spec": "205/60 R16 04LES31A4",
-   "qty": 5
-  },
-  {
-   "spec": "235/60 R18 XLLHP723N",
-   "qty": 5
-  },
-  {
-   "spec": "205/55 R16 04LHA323H",
-   "qty": 4
-  },
-  {
-   "spec": "215/55 R18 XLLPS713L",
-   "qty": 4
-  },
-  {
-   "spec": "235/55 R19 XLLHP71HH",
-   "qty": 4
-  },
-  {
-   "spec": "225/35 R19 XLLPS723X",
-   "qty": 4
-  },
-  {
-   "spec": "255/35 R19 XLLPS723X",
-   "qty": 4
-  },
-  {
-   "spec": "225/60 R15 04LHS513W",
-   "qty": 3
-  },
-  {
-   "spec": "245/40 R18 XLLPS723Y",
-   "qty": 3
-  },
-  {
-   "spec": "215/70 R16 04LHA323H",
-   "qty": 3
-  },
-  {
-   "spec": "245/35 R20 XLLTA923K",
-   "qty": 3
-  },
-  {
-   "spec": "215/65 R17C06LKC53H4",
-   "qty": 3
-  },
-  {
-   "spec": "205/65 R15 04LHS523V",
-   "qty": 3
-  },
-  {
-   "spec": "215/60 R16 XLLDA323V",
-   "qty": 3
-  },
-  {
-   "spec": "195/65 R15 04LHS523V",
-   "qty": 3
-  },
-  {
-   "spec": "225/35 R18 XLLPS723Y",
-   "qty": 3
-  },
-  {
-   "spec": "225/40 R18 XLLPS723Y",
-   "qty": 3
-  },
-  {
-   "spec": "195/55 R16 XLLHA327J",
-   "qty": 2
-  },
-  {
-   "spec": "195/55 R16 04LKH27AH",
-   "qty": 2
-  },
-  {
-   "spec": "235/45 R19 XLLTA91H3",
-   "qty": 2
-  },
-  {
-   "spec": "235/55 R18 XLLHP513V",
-   "qty": 2
-  },
-  {
-   "spec": "185/65 R15 04LTA31H7",
-   "qty": 2
-  },
-  {
-   "spec": "215/65 R16 XLLHA32AT",
-   "qty": 2
-  },
-  {
-   "spec": "205/55 R16 04LHS52A7",
-   "qty": 2
-  },
-  {
-   "spec": "215/40 R18 XLLPS723Y",
-   "qty": 2
-  },
-  {
-   "spec": "235/55 R19 XLLPS713L",
-   "qty": 2
-  },
-  {
-   "spec": "215/50 R18 04LTA31SH",
-   "qty": 2
-  },
-  {
-   "spec": "245/40 R19 XLLPS723Y",
-   "qty": 2
-  },
-  {
-   "spec": "205/65 R15 04LTA217M",
-   "qty": 2
-  },
-  {
-   "spec": "215/45 R16 XLLHS523V",
-   "qty": 2
-  },
-  {
-   "spec": "185/55 R16 04LHS523M",
-   "qty": 2
-  },
-  {
-   "spec": "185/65 R15 04LTA217M",
-   "qty": 2
-  },
-  {
-   "spec": "235/55 R17 XLLPS723Y",
-   "qty": 2
-  },
-  {
-   "spec": "225/40 R18 04SKU50A4",
-   "qty": 2
-  },
-  {
-   "spec": "195/55 R16 XLLHS523V",
-   "qty": 2
-  },
-  {
-   "spec": "255/40 R18 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "spec": "225/45 R17 04SKU50A3",
-   "qty": 1
-  },
-  {
-   "spec": "195/65 R15 04LDA323H",
-   "qty": 1
-  },
-  {
-   "spec": "255/45 R20 XLLHP71HV",
-   "qty": 1
-  },
-  {
-   "spec": "205/55 R16 04LTA217M",
-   "qty": 1
-  },
-  {
-   "spec": "225/55 R18 XLLHA323V",
-   "qty": 1
-  },
-  {
-   "spec": "195/50 R16 XLLHS523V",
-   "qty": 1
-  },
-  {
-   "spec": "195/45 R16 XLSTA31A4",
-   "qty": 1
-  },
-  {
-   "spec": "235/45 R18 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "spec": "215/65 R16 04LTA217M",
-   "qty": 1
-  },
-  {
-   "spec": "225/45 R18 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "spec": "215/60 R16 04LWP52VH",
-   "qty": 1
-  },
-  {
-   "spec": "215/55 R17 XLLHS523W",
-   "qty": 1
-  },
-  {
-   "spec": "205/60 R16 XLLHS523W",
-   "qty": 1
-  },
-  {
-   "spec": "205/60 R16 XLLPS71WV",
-   "qty": 1
-  },
-  {
-   "spec": "205/60 R16 XLLHA323M",
-   "qty": 1
-  },
-  {
-   "spec": "225/50 R17 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "spec": "215/65 R16 XLLHA323V",
-   "qty": 1
-  },
-  {
-   "spec": "215/65 R17 XLLKC53HH",
-   "qty": 1
-  },
-  {
-   "spec": "215/55 R18 XLLPS723L",
-   "qty": 1
-  },
-  {
-   "spec": "205/65 R16 04LTA31SH",
-   "qty": 1
-  },
-  {
-   "spec": "215/50 R18 04LES31SH",
-   "qty": 1
-  },
-  {
-   "spec": "205/60 R16 04LHS52HH",
-   "qty": 1
-  },
-  {
-   "spec": "205/60 R16 XLLDA323V",
-   "qty": 1
-  },
-  {
-   "spec": "215/45 R16 XLLHA323V",
-   "qty": 1
-  },
-  {
-   "spec": "185/65 R15 04LES31BT",
-   "qty": 1
-  },
-  {
-   "spec": "215/50 R18 XLLHA327J",
-   "qty": 1
-  },
-  {
-   "spec": "205/40 R18 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "spec": "225/50 R17 XLLHA323M",
-   "qty": 1
-  },
-  {
-   "spec": "245/30 R20 XLLPS723X",
-   "qty": 1
-  },
-  {
-   "spec": "225/55 R17 XLLDA323W",
-   "qty": 1
-  },
-  {
-   "spec": "235/45 R18 04LTA517M",
-   "qty": 1
-  },
-  {
-   "spec": "205/55 R17 04LHS52VV",
-   "qty": 1
-  },
-  {
-   "spec": "215/55 R16 04LHS523V",
-   "qty": 1
-  },
-  {
-   "spec": "225/40 R19 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "spec": "205/65 R16 04LDA323H",
-   "qty": 1
-  },
-  {
-   "spec": "215/55 R17 XLLTA913K",
-   "qty": 1
-  },
-  {
-   "spec": "205/55 R16 XLLHA327J",
-   "qty": 1
-  },
-  {
-   "spec": "235/45 R18 XLLHA323M",
-   "qty": 1
-  },
-  {
-   "spec": "205/50 R15 04LHS513V",
-   "qty": 1
-  },
-  {
-   "spec": "245/45 R19 XLLTA913K",
-   "qty": 1
-  },
-  {
-   "spec": "175/65 R15 04LHA323H",
-   "qty": 1
-  },
-  {
-   "spec": "215/55 R17 04LTA31H3",
-   "qty": 1
-  },
-  {
-   "spec": "255/35 R18 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "spec": "225/55 R19 04LHP713M",
-   "qty": 1
-  },
-  {
-   "spec": "185/65 R15 04LHA323H",
-   "qty": 1
-  }
- ],
- "by_machine_spec": [
-  {
-   "machine": "C02",
-   "spec": "245/30 R20 XLLPS723X",
-   "qty": 1
-  },
-  {
-   "machine": "C02",
-   "spec": "245/35 R20 XLLTA923K",
-   "qty": 3
-  },
-  {
-   "machine": "C02",
-   "spec": "255/45 R20 XLLHP71HV",
-   "qty": 1
-  },
-  {
-   "machine": "C03",
-   "spec": "225/35 R19 XLLPS723X",
-   "qty": 4
-  },
-  {
-   "machine": "C03",
-   "spec": "235/45 R19 XLLTA91H3",
-   "qty": 2
-  },
-  {
-   "machine": "C03",
-   "spec": "245/40 R19 XLLPS723Y",
-   "qty": 2
-  },
-  {
-   "machine": "C04",
-   "spec": "225/40 R19 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "machine": "C04",
-   "spec": "225/55 R19 04LHP713M",
-   "qty": 1
-  },
-  {
-   "machine": "C04",
-   "spec": "235/55 R19 XLLHP71HH",
-   "qty": 4
-  },
-  {
-   "machine": "C04",
-   "spec": "235/55 R19 XLLPS713L",
-   "qty": 2
-  },
-  {
-   "machine": "C04",
-   "spec": "255/35 R19 XLLPS723X",
-   "qty": 2
-  },
-  {
-   "machine": "C05",
-   "spec": "245/45 R19 XLLTA913K",
-   "qty": 1
-  },
-  {
-   "machine": "C05",
-   "spec": "255/35 R19 XLLPS723X",
-   "qty": 2
-  },
-  {
-   "machine": "D01",
-   "spec": "205/55 R16 04LHS52A7",
-   "qty": 2
-  },
-  {
-   "machine": "D02",
-   "spec": "205/40 R18 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "machine": "D02",
-   "spec": "215/40 R18 XLLPS723Y",
-   "qty": 2
-  },
-  {
-   "machine": "D02",
-   "spec": "215/45 R18 XLLPS723Y",
-   "qty": 10
-  },
-  {
-   "machine": "D02",
-   "spec": "225/35 R18 XLLPS723Y",
-   "qty": 3
-  },
-  {
-   "machine": "D02",
-   "spec": "225/40 R18 XLLPS723Y",
-   "qty": 3
-  },
-  {
-   "machine": "D02",
-   "spec": "225/45 R18 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "machine": "D02",
-   "spec": "235/45 R18 XLLHA323M",
-   "qty": 1
-  },
-  {
-   "machine": "D02",
-   "spec": "245/40 R18 XLLPS723Y",
-   "qty": 2
-  },
-  {
-   "machine": "D03",
-   "spec": "225/45 R17 04SKU50A3",
-   "qty": 1
-  },
-  {
-   "machine": "D04",
-   "spec": "175/65 R15 04LHA323H",
-   "qty": 1
-  },
-  {
-   "machine": "D04",
-   "spec": "185/65 R15 04LES31BT",
-   "qty": 1
-  },
-  {
-   "machine": "D04",
-   "spec": "185/65 R15 04LES31VH",
-   "qty": 2
-  },
-  {
-   "machine": "D04",
-   "spec": "185/65 R15 04LHS52H7",
-   "qty": 11
-  },
-  {
-   "machine": "D04",
-   "spec": "195/60 R16 XLLHA323M",
-   "qty": 3
-  },
-  {
-   "machine": "D04",
-   "spec": "205/55 R16 04LHA323H",
-   "qty": 2
-  },
-  {
-   "machine": "D04",
-   "spec": "205/65 R16 04LTA31SH",
-   "qty": 1
-  },
-  {
-   "machine": "D04",
-   "spec": "215/65 R16 XLLHA32AT",
-   "qty": 2
-  },
-  {
-   "machine": "D04",
-   "spec": "215/65 R16 XLLHP71A4",
-   "qty": 5
-  },
-  {
-   "machine": "D04",
-   "spec": "225/55 R16 XLLHS523W",
-   "qty": 6
-  },
-  {
-   "machine": "D05",
-   "spec": "195/60 R16 XLLHA323M",
-   "qty": 5
-  },
-  {
-   "machine": "D05",
-   "spec": "205/55 R16 XLLHA327J",
-   "qty": 1
-  },
-  {
-   "machine": "D05",
-   "spec": "205/60 R16 04LES31A4",
-   "qty": 1
-  },
-  {
-   "machine": "D05",
-   "spec": "205/60 R16 04LHS513R",
-   "qty": 35
-  },
-  {
-   "machine": "D05",
-   "spec": "205/65 R16 04LDA323H",
-   "qty": 1
-  },
-  {
-   "machine": "D05",
-   "spec": "215/55 R16 04LHS523V",
-   "qty": 1
-  },
-  {
-   "machine": "D05",
-   "spec": "215/60 R16 XLLDA323V",
-   "qty": 1
-  },
-  {
-   "machine": "D05",
-   "spec": "215/65 R16 XLLHP71A4",
-   "qty": 1
-  },
-  {
-   "machine": "D05",
-   "spec": "215/70 R16 04LHA323H",
-   "qty": 2
-  },
-  {
-   "machine": "D06",
-   "spec": "205/55 R16 04LHS52VV",
-   "qty": 7
-  },
-  {
-   "machine": "D06",
-   "spec": "205/60 R16 04LES31A4",
-   "qty": 3
-  },
-  {
-   "machine": "D06",
-   "spec": "205/60 R16 04LTA31A3",
-   "qty": 3
-  },
-  {
-   "machine": "D06",
-   "spec": "205/60 R16 XLLHS523W",
-   "qty": 1
-  },
-  {
-   "machine": "D06",
-   "spec": "215/60 R16 04LHS52VV",
-   "qty": 10
-  },
-  {
-   "machine": "D07",
-   "spec": "205/55 R16 04LHS52V3",
-   "qty": 10
-  },
-  {
-   "machine": "D07",
-   "spec": "205/55 R16 04LHS52VV",
-   "qty": 9
-  },
-  {
-   "machine": "D08",
-   "spec": "185/55 R16 04LHS523M",
-   "qty": 2
-  },
-  {
-   "machine": "D08",
-   "spec": "195/45 R16 XLSTA31A4",
-   "qty": 1
-  },
-  {
-   "machine": "D08",
-   "spec": "215/45 R16 XLLHA323V",
-   "qty": 1
-  },
-  {
-   "machine": "D08",
-   "spec": "215/45 R16 XLLHS523V",
-   "qty": 2
-  },
-  {
-   "machine": "D09",
-   "spec": "185/65 R15 04LES31VH",
-   "qty": 1
-  },
-  {
-   "machine": "D09",
-   "spec": "185/65 R15 04LHS52H7",
-   "qty": 1
-  },
-  {
-   "machine": "D09",
-   "spec": "195/65 R15 04LHS523V",
-   "qty": 1
-  },
-  {
-   "machine": "D09",
-   "spec": "205/60 R15 04LHS523V",
-   "qty": 7
-  },
-  {
-   "machine": "D09",
-   "spec": "205/60 R16 XLLHA323M",
-   "qty": 1
-  },
-  {
-   "machine": "D09",
-   "spec": "205/60 R16 XLLPS71WV",
-   "qty": 1
-  },
-  {
-   "machine": "D09",
-   "spec": "205/65 R15 04LHS523V",
-   "qty": 3
-  },
-  {
-   "machine": "D09",
-   "spec": "205/65 R15 04LTA217M",
-   "qty": 2
-  },
-  {
-   "machine": "D09",
-   "spec": "205/65 R15 XLLHA323V",
-   "qty": 19
-  },
-  {
-   "machine": "D10",
-   "spec": "185/65 R15 04LES31VH",
-   "qty": 3
-  },
-  {
-   "machine": "D10",
-   "spec": "185/65 R15 04LHA323H",
-   "qty": 1
-  },
-  {
-   "machine": "D10",
-   "spec": "185/65 R15 04LHS52H7",
-   "qty": 1
-  },
-  {
-   "machine": "D10",
-   "spec": "185/65 R15 04LTA217M",
-   "qty": 2
-  },
-  {
-   "machine": "D10",
-   "spec": "185/65 R15 04LTA31H7",
-   "qty": 2
-  },
-  {
-   "machine": "D10",
-   "spec": "195/65 R15 04LDA323H",
-   "qty": 1
-  },
-  {
-   "machine": "D10",
-   "spec": "195/65 R15 04LHS523V",
-   "qty": 2
-  },
-  {
-   "machine": "D10",
-   "spec": "205/50 R15 04LHS513V",
-   "qty": 1
-  },
-  {
-   "machine": "D10",
-   "spec": "225/60 R15 04LHS513W",
-   "qty": 3
-  },
-  {
-   "machine": "D11",
-   "spec": "215/50 R18 XLLHA327J",
-   "qty": 1
-  },
-  {
-   "machine": "D11",
-   "spec": "215/55 R18 XLLPS713L",
-   "qty": 4
-  },
-  {
-   "machine": "D11",
-   "spec": "215/55 R18 XLLPS723L",
-   "qty": 1
-  },
-  {
-   "machine": "D11",
-   "spec": "235/45 R18 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "machine": "D12",
-   "spec": "215/55 R17 04LTA31H3",
-   "qty": 1
-  },
-  {
-   "machine": "E01",
-   "spec": "215/50 R18 04LTA31SH",
-   "qty": 2
-  },
-  {
-   "machine": "E01",
-   "spec": "225/40 R18 04SKU50A4",
-   "qty": 2
-  },
-  {
-   "machine": "E01",
-   "spec": "225/55 R18 XLLHA323V",
-   "qty": 1
-  },
-  {
-   "machine": "E01",
-   "spec": "235/45 R18 04LTA517M",
-   "qty": 1
-  },
-  {
-   "machine": "E01",
-   "spec": "235/55 R18 XLLHP513V",
-   "qty": 2
-  },
-  {
-   "machine": "E01",
-   "spec": "235/60 R18 XLLHP723N",
-   "qty": 5
-  },
-  {
-   "machine": "E01",
-   "spec": "255/35 R18 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "machine": "E04",
-   "spec": "205/55 R17 04LHS52VV",
-   "qty": 1
-  },
-  {
-   "machine": "E04",
-   "spec": "215/65 R17 XLLKC53HH",
-   "qty": 1
-  },
-  {
-   "machine": "E05",
-   "spec": "205/60 R16 04LHS52HH",
-   "qty": 1
-  },
-  {
-   "machine": "E05",
-   "spec": "205/60 R16 04LTA31A3",
-   "qty": 1
-  },
-  {
-   "machine": "E05",
-   "spec": "205/65 R16 04LTA31H6",
-   "qty": 10
-  },
-  {
-   "machine": "E05",
-   "spec": "215/60 R16 XLLDA323V",
-   "qty": 2
-  },
-  {
-   "machine": "E06",
-   "spec": "205/60 R16 XLLDA323V",
-   "qty": 1
-  },
-  {
-   "machine": "E06",
-   "spec": "215/65 R16 XLLHA323V",
-   "qty": 1
-  },
-  {
-   "machine": "E06",
-   "spec": "215/70 R16 04LHA323H",
-   "qty": 1
-  },
-  {
-   "machine": "E07",
-   "spec": "205/60 R16 04LES31A4",
-   "qty": 1
-  },
-  {
-   "machine": "E07",
-   "spec": "205/60 R16 04LTA31A3",
-   "qty": 1
-  },
-  {
-   "machine": "E07",
-   "spec": "215/60 R16 04LWP52VH",
-   "qty": 1
-  },
-  {
-   "machine": "E07",
-   "spec": "215/65 R16 04LTA217M",
-   "qty": 1
-  },
-  {
-   "machine": "E08",
-   "spec": "195/50 R16 XLLHS523V",
-   "qty": 1
-  },
-  {
-   "machine": "E08",
-   "spec": "195/55 R16 04LKH27AH",
-   "qty": 2
-  },
-  {
-   "machine": "E08",
-   "spec": "195/55 R16 XLLHA327J",
-   "qty": 2
-  },
-  {
-   "machine": "E08",
-   "spec": "195/55 R16 XLLHS523V",
-   "qty": 2
-  },
-  {
-   "machine": "E08",
-   "spec": "205/55 R16 04LHA323H",
-   "qty": 2
-  },
-  {
-   "machine": "E08",
-   "spec": "205/55 R16 04LTA217M",
-   "qty": 1
-  },
-  {
-   "machine": "E09",
-   "spec": "215/65 R17C06LKC53H4",
-   "qty": 3
-  },
-  {
-   "machine": "E10",
-   "spec": "215/55 R17 XLLHS523W",
-   "qty": 1
-  },
-  {
-   "machine": "E10",
-   "spec": "215/55 R17 XLLTA913K",
-   "qty": 1
-  },
-  {
-   "machine": "E10",
-   "spec": "225/50 R17 XLLHA323M",
-   "qty": 1
-  },
-  {
-   "machine": "E10",
-   "spec": "225/50 R17 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "machine": "E10",
-   "spec": "225/55 R17 XLLDA323W",
-   "qty": 1
-  },
-  {
-   "machine": "E10",
-   "spec": "235/55 R17 XLLPS723Y",
-   "qty": 2
-  },
-  {
-   "machine": "E11",
-   "spec": "215/50 R18 04LES31SH",
-   "qty": 1
-  },
-  {
-   "machine": "E11",
-   "spec": "245/40 R18 XLLPS723Y",
-   "qty": 1
-  },
-  {
-   "machine": "E11",
-   "spec": "255/40 R18 XLLPS723Y",
-   "qty": 1
-  }
- ],
- "by_date": [
-  {
-   "date": "2026-11-01",
-   "qty": 17
-  },
-  {
-   "date": "2026-11-02",
-   "qty": 10
-  },
-  {
-   "date": "2026-11-03",
-   "qty": 6
-  },
-  {
-   "date": "2026-11-04",
-   "qty": 17
-  },
-  {
-   "date": "2026-11-05",
-   "qty": 17
-  },
-  {
-   "date": "2026-11-06",
-   "qty": 14
-  },
-  {
-   "date": "2026-11-07",
-   "qty": 2
-  },
-  {
-   "date": "2026-11-08",
-   "qty": 5
-  },
-  {
-   "date": "2026-11-09",
-   "qty": 16
-  },
-  {
-   "date": "2026-11-10",
-   "qty": 8
-  },
-  {
-   "date": "2026-11-11",
-   "qty": 17
-  },
-  {
-   "date": "2026-11-12",
-   "qty": 5
-  },
-  {
-   "date": "2026-11-13",
-   "qty": 11
-  },
-  {
-   "date": "2026-11-14",
-   "qty": 3
-  },
-  {
-   "date": "2026-11-15",
-   "qty": 3
-  },
-  {
-   "date": "2026-11-16",
-   "qty": 6
-  },
-  {
-   "date": "2026-11-17",
-   "qty": 16
-  },
-  {
-   "date": "2026-11-18",
-   "qty": 7
-  },
-  {
-   "date": "2026-11-19",
-   "qty": 28
-  },
-  {
-   "date": "2026-11-20",
-   "qty": 2
-  },
-  {
-   "date": "2026-11-21",
-   "qty": 30
-  },
-  {
-   "date": "2026-11-22",
-   "qty": 20
-  },
-  {
-   "date": "2026-11-23",
-   "qty": 2
-  },
-  {
-   "date": "2026-11-24",
-   "qty": 1
-  },
-  {
-   "date": "2026-11-25",
-   "qty": 7
-  },
-  {
-   "date": "2026-11-26",
-   "qty": 9
-  },
-  {
-   "date": "2026-11-27",
-   "qty": 11
-  },
-  {
-   "date": "2026-11-28",
-   "qty": 4
-  },
-  {
-   "date": "2026-11-29",
-   "qty": 6
-  },
-  {
-   "date": "2026-11-30",
-   "qty": 3
-  }
- ],
- "by_week": [
-  {
-   "week": "2026-10-26~2026-11-01",
-   "qty": 17
-  },
-  {
-   "week": "2026-11-02~2026-11-08",
-   "qty": 71
-  },
-  {
-   "week": "2026-11-09~2026-11-15",
-   "qty": 63
-  },
-  {
-   "week": "2026-11-16~2026-11-22",
-   "qty": 109
-  },
-  {
-   "week": "2026-11-23~2026-11-29",
-   "qty": 40
-  },
-  {
-   "week": "2026-11-30~2026-12-06",
-   "qty": 3
-  }
- ]
+  "kind": "scrap_3-2",
+  "period": "2026-12",
+  "sdate": "20261201",
+  "edate": "20261231",
+  "generated_at": "2026-12-10 17:05:05",
+  "machines_3_2": [
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10",
+    "D11",
+    "D12",
+    "E01",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11"
+  ],
+  "total_all_lines": 554,
+  "by_line": [
+    {
+      "line": "A - LINE",
+      "total": 121
+    },
+    {
+      "line": "B - LINE",
+      "total": 59
+    },
+    {
+      "line": "C - LINE",
+      "total": 52
+    },
+    {
+      "line": "D - LINE",
+      "total": 202
+    },
+    {
+      "line": "E - LINE",
+      "total": 120
+    }
+  ],
+  "by_reason": [
+    {
+      "code": "AA",
+      "name": "J/OPEN BODY",
+      "total": 43
+    },
+    {
+      "code": "AC",
+      "name": "J/OPEN TREAD",
+      "total": 11
+    },
+    {
+      "code": "AD",
+      "name": "O/L과다 BODY",
+      "total": 1
+    },
+    {
+      "code": "AE",
+      "name": "O/L과다 BELT",
+      "total": 1
+    },
+    {
+      "code": "AF",
+      "name": "O/L과다 TREAD",
+      "total": 6
+    },
+    {
+      "code": "A1",
+      "name": "TREAD겹침",
+      "total": 157
+    },
+    {
+      "code": "A2",
+      "name": "TURN-UP불량",
+      "total": 110
+    },
+    {
+      "code": "A3",
+      "name": "J/OPEN PA",
+      "total": 20
+    },
+    {
+      "code": "A4",
+      "name": "O/L과다 PA",
+      "total": 6
+    },
+    {
+      "code": "A6",
+      "name": "GTHS걸림",
+      "total": 9
+    },
+    {
+      "code": "A7",
+      "name": "OFF쎈터",
+      "total": 8
+    },
+    {
+      "code": "B0",
+      "name": "성형작업불량",
+      "total": 88
+    },
+    {
+      "code": "01",
+      "name": "스코치／이질",
+      "total": 35
+    },
+    {
+      "code": "02",
+      "name": "시험／분석용",
+      "total": 2
+    },
+    {
+      "code": "10",
+      "name": "겹침불량",
+      "total": 5
+    },
+    {
+      "code": "23",
+      "name": "B/DPASS",
+      "total": 2
+    },
+    {
+      "code": "33",
+      "name": "케이스　찍힘",
+      "total": 18
+    },
+    {
+      "code": "37",
+      "name": "비드걸림",
+      "total": 5
+    },
+    {
+      "code": "43",
+      "name": "컷팅불량",
+      "total": 1
+    },
+    {
+      "code": "66",
+      "name": "WIRE 이탈",
+      "total": 4
+    },
+    {
+      "code": "81",
+      "name": "Stitching불량",
+      "total": 18
+    },
+    {
+      "code": "99",
+      "name": "기타",
+      "total": 4
+    }
+  ],
+  "total_3_2_detail": 355,
+  "per_reason_3_2": {
+    "AA": {
+      "total_3_2": 37,
+      "rows": 5
+    },
+    "AC": {
+      "total_3_2": 3,
+      "rows": 2
+    },
+    "AD": {
+      "total_3_2": 0,
+      "rows": 0
+    },
+    "AE": {
+      "total_3_2": 1,
+      "rows": 1
+    },
+    "AF": {
+      "total_3_2": 2,
+      "rows": 2
+    },
+    "A1": {
+      "total_3_2": 133,
+      "rows": 73
+    },
+    "A2": {
+      "total_3_2": 85,
+      "rows": 62
+    },
+    "A3": {
+      "total_3_2": 13,
+      "rows": 12
+    },
+    "A4": {
+      "total_3_2": 1,
+      "rows": 1
+    },
+    "A6": {
+      "total_3_2": 6,
+      "rows": 2
+    },
+    "A7": {
+      "total_3_2": 7,
+      "rows": 4
+    },
+    "B0": {
+      "total_3_2": 48,
+      "rows": 6
+    },
+    "01": {
+      "total_3_2": 7,
+      "rows": 4
+    },
+    "02": {
+      "total_3_2": 2,
+      "rows": 1
+    },
+    "10": {
+      "total_3_2": 0,
+      "rows": 0
+    },
+    "23": {
+      "total_3_2": 0,
+      "rows": 0
+    },
+    "33": {
+      "total_3_2": 9,
+      "rows": 8
+    },
+    "37": {
+      "total_3_2": 0,
+      "rows": 0
+    },
+    "43": {
+      "total_3_2": 1,
+      "rows": 1
+    },
+    "66": {
+      "total_3_2": 0,
+      "rows": 0
+    },
+    "81": {
+      "total_3_2": 0,
+      "rows": 0
+    },
+    "99": {
+      "total_3_2": 0,
+      "rows": 0
+    }
+  },
+  "by_machine": [
+    {
+      "machine": "D05",
+      "qty": 63
+    },
+    {
+      "machine": "D11",
+      "qty": 37
+    },
+    {
+      "machine": "E05",
+      "qty": 23
+    },
+    {
+      "machine": "D09",
+      "qty": 19
+    },
+    {
+      "machine": "D07",
+      "qty": 19
+    },
+    {
+      "machine": "E06",
+      "qty": 19
+    },
+    {
+      "machine": "E08",
+      "qty": 18
+    },
+    {
+      "machine": "E01",
+      "qty": 18
+    },
+    {
+      "machine": "D01",
+      "qty": 17
+    },
+    {
+      "machine": "C02",
+      "qty": 15
+    },
+    {
+      "machine": "E04",
+      "qty": 15
+    },
+    {
+      "machine": "E09",
+      "qty": 13
+    },
+    {
+      "machine": "D04",
+      "qty": 12
+    },
+    {
+      "machine": "D03",
+      "qty": 11
+    },
+    {
+      "machine": "D10",
+      "qty": 10
+    },
+    {
+      "machine": "C05",
+      "qty": 10
+    },
+    {
+      "machine": "E07",
+      "qty": 6
+    },
+    {
+      "machine": "D12",
+      "qty": 5
+    },
+    {
+      "machine": "D08",
+      "qty": 5
+    },
+    {
+      "machine": "C03",
+      "qty": 5
+    },
+    {
+      "machine": "E11",
+      "qty": 4
+    },
+    {
+      "machine": "D02",
+      "qty": 4
+    },
+    {
+      "machine": "E10",
+      "qty": 4
+    },
+    {
+      "machine": "C04",
+      "qty": 3
+    }
+  ],
+  "by_spec": [
+    {
+      "spec": "205/60 R16 04LTA31A3",
+      "qty": 47
+    },
+    {
+      "spec": "235/45 R18 XLLDA323W",
+      "qty": 37
+    },
+    {
+      "spec": "205/60 R16 XLLPS71WV",
+      "qty": 28
+    },
+    {
+      "spec": "205/65 R16 04LTA31SH",
+      "qty": 21
+    },
+    {
+      "spec": "225/45 R17 04SKU50A3",
+      "qty": 15
+    },
+    {
+      "spec": "215/65 R17C06LKC53H4",
+      "qty": 13
+    },
+    {
+      "spec": "185/65 R15 04LHA323H",
+      "qty": 12
+    },
+    {
+      "spec": "205/60 R16 04LES31A4",
+      "qty": 11
+    },
+    {
+      "spec": "205/65 R16 04LPS71H7",
+      "qty": 11
+    },
+    {
+      "spec": "185/65 R15 04LHS52H7",
+      "qty": 10
+    },
+    {
+      "spec": "255/30 R20 XLLPS723X",
+      "qty": 9
+    },
+    {
+      "spec": "195/55 R16 04LHS523V",
+      "qty": 9
+    },
+    {
+      "spec": "205/45 R16 XLLPS713W",
+      "qty": 8
+    },
+    {
+      "spec": "235/55 R18 XLLHP723V",
+      "qty": 6
+    },
+    {
+      "spec": "185/55 R15 XLLHA323H",
+      "qty": 6
+    },
+    {
+      "spec": "205/55 R17 XLLTA913K",
+      "qty": 6
+    },
+    {
+      "spec": "225/55 R18 04LHP713V",
+      "qty": 6
+    },
+    {
+      "spec": "215/40 R17 XLLPS713Y",
+      "qty": 5
+    },
+    {
+      "spec": "235/45 R19 XLLTA91H3",
+      "qty": 5
+    },
+    {
+      "spec": "215/55 R17 04LTA31H3",
+      "qty": 4
+    },
+    {
+      "spec": "255/45 R20 XLLHP71HV",
+      "qty": 4
+    },
+    {
+      "spec": "235/60 R18 XLLHP723N",
+      "qty": 4
+    },
+    {
+      "spec": "205/65 R16 04LTA31H6",
+      "qty": 4
+    },
+    {
+      "spec": "215/45 R18 XLLPS723Y",
+      "qty": 3
+    },
+    {
+      "spec": "205/55 R16 04LHS52A7",
+      "qty": 3
+    },
+    {
+      "spec": "225/50 R17 XLLPS723Y",
+      "qty": 3
+    },
+    {
+      "spec": "215/65 R16 XLLHP71A4",
+      "qty": 3
+    },
+    {
+      "spec": "185/65 R15 04LES31VH",
+      "qty": 3
+    },
+    {
+      "spec": "205/45 R17 XLLHS52H7",
+      "qty": 3
+    },
+    {
+      "spec": "205/55 R16 04LHA323H",
+      "qty": 2
+    },
+    {
+      "spec": "195/65 R15 04LHS523H",
+      "qty": 2
+    },
+    {
+      "spec": "205/60 R16 XLLHA323M",
+      "qty": 2
+    },
+    {
+      "spec": "225/60 R16 04LHS52VV",
+      "qty": 2
+    },
+    {
+      "spec": "215/65 R17 XLLHS523V",
+      "qty": 2
+    },
+    {
+      "spec": "185/55 R15 XLSKH27A4",
+      "qty": 2
+    },
+    {
+      "spec": "175/65 R15 04LHA323H",
+      "qty": 2
+    },
+    {
+      "spec": "195/55 R16 XLLPS71EE",
+      "qty": 2
+    },
+    {
+      "spec": "185/65 R15 04LTA31H7",
+      "qty": 2
+    },
+    {
+      "spec": "225/50 R17 XLLDA323V",
+      "qty": 2
+    },
+    {
+      "spec": "215/50 R19 XLLPS72VH",
+      "qty": 2
+    },
+    {
+      "spec": "235/55 R19 XLLPS723L",
+      "qty": 2
+    },
+    {
+      "spec": "245/45 R19 XLLHA52HL",
+      "qty": 2
+    },
+    {
+      "spec": "195/55 R16 XLLHA323V",
+      "qty": 1
+    },
+    {
+      "spec": "245/40 R19 XLLTA913K",
+      "qty": 1
+    },
+    {
+      "spec": "245/45 R18 XLLMU123W",
+      "qty": 1
+    },
+    {
+      "spec": "245/35 R19 XLLPS723X",
+      "qty": 1
+    },
+    {
+      "spec": "235/40 R18 XLLPS723Y",
+      "qty": 1
+    },
+    {
+      "spec": "225/50 R18 XLLDA323W",
+      "qty": 1
+    },
+    {
+      "spec": "225/45 R18 XLLHA323Y",
+      "qty": 1
+    },
+    {
+      "spec": "215/55 R18 04LHP713V",
+      "qty": 1
+    },
+    {
+      "spec": "235/50 R19 XLLPS723L",
+      "qty": 1
+    },
+    {
+      "spec": "185/55 R16 04LHS523M",
+      "qty": 1
+    },
+    {
+      "spec": "225/40 R18 XLLPS723Y",
+      "qty": 1
+    },
+    {
+      "spec": "205/65 R16 04LKH27WW",
+      "qty": 1
+    },
+    {
+      "spec": "205/55 R16 XLLHS523V",
+      "qty": 1
+    },
+    {
+      "spec": "205/60 R16 XLLDA323V",
+      "qty": 1
+    },
+    {
+      "spec": "205/55 R17 XLLTA517M",
+      "qty": 1
+    },
+    {
+      "spec": "255/50 R19 XLLPS723L",
+      "qty": 1
+    },
+    {
+      "spec": "195/45 R16 XLLHS523V",
+      "qty": 1
+    },
+    {
+      "spec": "185/55 R15 04LHS527M",
+      "qty": 1
+    },
+    {
+      "spec": "205/65 R16 04LTA51H3",
+      "qty": 1
+    },
+    {
+      "spec": "235/35 R19 XLLPS723X",
+      "qty": 1
+    },
+    {
+      "spec": "185/55 R16 XLLHA323V",
+      "qty": 1
+    },
+    {
+      "spec": "245/40 R20 XLLPS713Y",
+      "qty": 1
+    },
+    {
+      "spec": "245/40 R20 XLLTA913K",
+      "qty": 1
+    },
+    {
+      "spec": "235/45 R18 XLLPS723Y",
+      "qty": 1
+    },
+    {
+      "spec": "215/65 R16 XLLHA32AT",
+      "qty": 1
+    },
+    {
+      "spec": "245/40 R19 XLLPS723X",
+      "qty": 1
+    },
+    {
+      "spec": "235/55 R17 XLLPS723Y",
+      "qty": 1
+    },
+    {
+      "spec": "215/55 R17 04LPS71H7",
+      "qty": 1
+    },
+    {
+      "spec": "205/60 R15 04LHS523V",
+      "qty": 1
+    },
+    {
+      "spec": "235/55 R19 XLLVX51EE",
+      "qty": 1
+    }
+  ],
+  "by_machine_spec": [
+    {
+      "machine": "D05",
+      "spec": "205/60 R16 04LTA31A3",
+      "qty": 47
+    },
+    {
+      "machine": "D11",
+      "spec": "235/45 R18 XLLDA323W",
+      "qty": 37
+    },
+    {
+      "machine": "E06",
+      "spec": "205/60 R16 XLLPS71WV",
+      "qty": 17
+    },
+    {
+      "machine": "E09",
+      "spec": "215/65 R17C06LKC53H4",
+      "qty": 13
+    },
+    {
+      "machine": "D09",
+      "spec": "185/65 R15 04LHA323H",
+      "qty": 12
+    },
+    {
+      "machine": "D07",
+      "spec": "205/65 R16 04LTA31SH",
+      "qty": 12
+    },
+    {
+      "machine": "D05",
+      "spec": "205/60 R16 04LES31A4",
+      "qty": 11
+    },
+    {
+      "machine": "E05",
+      "spec": "205/65 R16 04LPS71H7",
+      "qty": 11
+    },
+    {
+      "machine": "E04",
+      "spec": "225/45 R17 04SKU50A3",
+      "qty": 9
+    },
+    {
+      "machine": "D01",
+      "spec": "205/65 R16 04LTA31SH",
+      "qty": 9
+    },
+    {
+      "machine": "C02",
+      "spec": "255/30 R20 XLLPS723X",
+      "qty": 9
+    },
+    {
+      "machine": "E08",
+      "spec": "195/55 R16 04LHS523V",
+      "qty": 9
+    },
+    {
+      "machine": "E08",
+      "spec": "205/45 R16 XLLPS713W",
+      "qty": 8
+    },
+    {
+      "machine": "D10",
+      "spec": "185/65 R15 04LHS52H7",
+      "qty": 8
+    },
+    {
+      "machine": "E05",
+      "spec": "205/60 R16 XLLPS71WV",
+      "qty": 7
+    },
+    {
+      "machine": "D03",
+      "spec": "225/45 R17 04SKU50A3",
+      "qty": 6
+    },
+    {
+      "machine": "E01",
+      "spec": "235/55 R18 XLLHP723V",
+      "qty": 6
+    },
+    {
+      "machine": "D04",
+      "spec": "185/55 R15 XLLHA323H",
+      "qty": 6
+    },
+    {
+      "machine": "E04",
+      "spec": "205/55 R17 XLLTA913K",
+      "qty": 6
+    },
+    {
+      "machine": "E01",
+      "spec": "225/55 R18 04LHP713V",
+      "qty": 6
+    },
+    {
+      "machine": "D01",
+      "spec": "215/40 R17 XLLPS713Y",
+      "qty": 5
+    },
+    {
+      "machine": "C03",
+      "spec": "235/45 R19 XLLTA91H3",
+      "qty": 5
+    },
+    {
+      "machine": "D12",
+      "spec": "215/55 R17 04LTA31H3",
+      "qty": 4
+    },
+    {
+      "machine": "C02",
+      "spec": "255/45 R20 XLLHP71HV",
+      "qty": 4
+    },
+    {
+      "machine": "E01",
+      "spec": "235/60 R18 XLLHP723N",
+      "qty": 4
+    },
+    {
+      "machine": "E07",
+      "spec": "205/65 R16 04LTA31H6",
+      "qty": 4
+    },
+    {
+      "machine": "D02",
+      "spec": "215/45 R18 XLLPS723Y",
+      "qty": 3
+    },
+    {
+      "machine": "E05",
+      "spec": "205/55 R16 04LHS52A7",
+      "qty": 3
+    },
+    {
+      "machine": "D03",
+      "spec": "225/50 R17 XLLPS723Y",
+      "qty": 3
+    },
+    {
+      "machine": "D05",
+      "spec": "215/65 R16 XLLHP71A4",
+      "qty": 3
+    },
+    {
+      "machine": "D01",
+      "spec": "205/45 R17 XLLHS52H7",
+      "qty": 3
+    },
+    {
+      "machine": "D07",
+      "spec": "205/60 R16 XLLHA323M",
+      "qty": 2
+    },
+    {
+      "machine": "E05",
+      "spec": "225/60 R16 04LHS52VV",
+      "qty": 2
+    },
+    {
+      "machine": "E10",
+      "spec": "215/65 R17 XLLHS523V",
+      "qty": 2
+    },
+    {
+      "machine": "D04",
+      "spec": "185/55 R15 XLSKH27A4",
+      "qty": 2
+    },
+    {
+      "machine": "D05",
+      "spec": "205/60 R16 XLLPS71WV",
+      "qty": 2
+    },
+    {
+      "machine": "D04",
+      "spec": "175/65 R15 04LHA323H",
+      "qty": 2
+    },
+    {
+      "machine": "D08",
+      "spec": "195/55 R16 XLLPS71EE",
+      "qty": 2
+    },
+    {
+      "machine": "D09",
+      "spec": "185/65 R15 04LTA31H7",
+      "qty": 2
+    },
+    {
+      "machine": "D03",
+      "spec": "225/50 R17 XLLDA323V",
+      "qty": 2
+    },
+    {
+      "machine": "C05",
+      "spec": "215/50 R19 XLLPS72VH",
+      "qty": 2
+    },
+    {
+      "machine": "D09",
+      "spec": "185/65 R15 04LHS52H7",
+      "qty": 2
+    },
+    {
+      "machine": "C05",
+      "spec": "235/55 R19 XLLPS723L",
+      "qty": 2
+    },
+    {
+      "machine": "C05",
+      "spec": "245/45 R19 XLLHA52HL",
+      "qty": 2
+    },
+    {
+      "machine": "D07",
+      "spec": "205/60 R16 XLLPS71WV",
+      "qty": 2
+    },
+    {
+      "machine": "E08",
+      "spec": "205/55 R16 04LHA323H",
+      "qty": 1
+    },
+    {
+      "machine": "D10",
+      "spec": "195/65 R15 04LHS523H",
+      "qty": 1
+    },
+    {
+      "machine": "D08",
+      "spec": "195/55 R16 XLLHA323V",
+      "qty": 1
+    },
+    {
+      "machine": "C05",
+      "spec": "245/40 R19 XLLTA913K",
+      "qty": 1
+    },
+    {
+      "machine": "E11",
+      "spec": "245/45 R18 XLLMU123W",
+      "qty": 1
+    },
+    {
+      "machine": "C04",
+      "spec": "245/35 R19 XLLPS723X",
+      "qty": 1
+    },
+    {
+      "machine": "E11",
+      "spec": "235/40 R18 XLLPS723Y",
+      "qty": 1
+    },
+    {
+      "machine": "E11",
+      "spec": "225/50 R18 XLLDA323W",
+      "qty": 1
+    },
+    {
+      "machine": "E11",
+      "spec": "225/45 R18 XLLHA323Y",
+      "qty": 1
+    },
+    {
+      "machine": "E01",
+      "spec": "215/55 R18 04LHP713V",
+      "qty": 1
+    },
+    {
+      "machine": "C04",
+      "spec": "235/50 R19 XLLPS723L",
+      "qty": 1
+    },
+    {
+      "machine": "D07",
+      "spec": "185/55 R16 04LHS523M",
+      "qty": 1
+    },
+    {
+      "machine": "D09",
+      "spec": "185/65 R15 04LES31VH",
+      "qty": 1
+    },
+    {
+      "machine": "D02",
+      "spec": "225/40 R18 XLLPS723Y",
+      "qty": 1
+    },
+    {
+      "machine": "D07",
+      "spec": "205/65 R16 04LKH27WW",
+      "qty": 1
+    },
+    {
+      "machine": "D08",
+      "spec": "205/55 R16 XLLHS523V",
+      "qty": 1
+    },
+    {
+      "machine": "E06",
+      "spec": "205/60 R16 XLLDA323V",
+      "qty": 1
+    },
+    {
+      "machine": "E10",
+      "spec": "205/55 R17 XLLTA517M",
+      "qty": 1
+    },
+    {
+      "machine": "E06",
+      "spec": "205/55 R16 04LHA323H",
+      "qty": 1
+    },
+    {
+      "machine": "D04",
+      "spec": "185/65 R15 04LES31VH",
+      "qty": 1
+    },
+    {
+      "machine": "C05",
+      "spec": "255/50 R19 XLLPS723L",
+      "qty": 1
+    },
+    {
+      "machine": "D08",
+      "spec": "195/45 R16 XLLHS523V",
+      "qty": 1
+    },
+    {
+      "machine": "D04",
+      "spec": "185/55 R15 04LHS527M",
+      "qty": 1
+    },
+    {
+      "machine": "D09",
+      "spec": "195/65 R15 04LHS523H",
+      "qty": 1
+    },
+    {
+      "machine": "E07",
+      "spec": "205/65 R16 04LTA51H3",
+      "qty": 1
+    },
+    {
+      "machine": "C05",
+      "spec": "235/35 R19 XLLPS723X",
+      "qty": 1
+    },
+    {
+      "machine": "D07",
+      "spec": "185/55 R16 XLLHA323V",
+      "qty": 1
+    },
+    {
+      "machine": "C02",
+      "spec": "245/40 R20 XLLPS713Y",
+      "qty": 1
+    },
+    {
+      "machine": "C02",
+      "spec": "245/40 R20 XLLTA913K",
+      "qty": 1
+    },
+    {
+      "machine": "E01",
+      "spec": "235/45 R18 XLLPS723Y",
+      "qty": 1
+    },
+    {
+      "machine": "E07",
+      "spec": "215/65 R16 XLLHA32AT",
+      "qty": 1
+    },
+    {
+      "machine": "C05",
+      "spec": "245/40 R19 XLLPS723X",
+      "qty": 1
+    },
+    {
+      "machine": "E10",
+      "spec": "235/55 R17 XLLPS723Y",
+      "qty": 1
+    },
+    {
+      "machine": "D12",
+      "spec": "215/55 R17 04LPS71H7",
+      "qty": 1
+    },
+    {
+      "machine": "D10",
+      "spec": "185/65 R15 04LES31VH",
+      "qty": 1
+    },
+    {
+      "machine": "D09",
+      "spec": "205/60 R15 04LHS523V",
+      "qty": 1
+    },
+    {
+      "machine": "C04",
+      "spec": "235/55 R19 XLLVX51EE",
+      "qty": 1
+    }
+  ],
+  "by_date": [
+    {
+      "date": "2026-12-01",
+      "qty": 25
+    },
+    {
+      "date": "2026-12-02",
+      "qty": 56
+    },
+    {
+      "date": "2026-12-03",
+      "qty": 76
+    },
+    {
+      "date": "2026-12-04",
+      "qty": 34
+    },
+    {
+      "date": "2026-12-05",
+      "qty": 24
+    },
+    {
+      "date": "2026-12-06",
+      "qty": 52
+    },
+    {
+      "date": "2026-12-07",
+      "qty": 28
+    },
+    {
+      "date": "2026-12-08",
+      "qty": 40
+    },
+    {
+      "date": "2026-12-09",
+      "qty": 20
+    }
+  ],
+  "by_week": [
+    {
+      "week": "2026-11-30~2026-12-06",
+      "qty": 267
+    },
+    {
+      "week": "2026-12-07~2026-12-13",
+      "qty": 88
+    }
+  ]
 }
