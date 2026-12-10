@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제조3-2파트 스크랩현황</title>
+<style>
+  body { font-family: sans-serif; margin: 16px; color: #222; }
+  h1 { font-size: 20px; } h2 { font-size: 16px; margin-top: 28px; }
+  table { border-collapse: collapse; margin: 8px 0; }
+  th, td { border: 1px solid #bbb; padding: 4px 8px; font-size: 13px; text-align: right; }
+  th { background: #eef2ee; }
+  td.l, th.l { text-align: left; }
+  .meta { color: #555; font-size: 13px; }
+  .err { color: #b00; }
+</style>
+</head>
+<body>
+<nav style="display:flex;gap:6px;align-items:center;background:#1f3a5f;padding:9px 14px;font-size:14px;"><a href="index.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">불량</a><span style="color:#fff;font-weight:bold;background:#3f6fb5;padding:4px 12px;border-radius:4px;">스크랩</span><a href="personnel.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">인원</a></nav>
+<h1>제조3-2파트(G) 스크랩현황 (Green Case · GTLD030W)</h1>
+<p class="meta">기준 시각: <span id="gen">-</span> · 기간: <span id="period">-</span></p>
+<p id="err" class="err"></p>
+
+<h2>요약</h2>
+<table>
+  <tr><th class="l">항목</th><th>수량</th></tr>
+  <tr><td class="l">전체 스크랩 (전 라인, 사유별 합계)</td><td id="totalAll">-</td></tr>
+  <tr><td class="l">3-2파트 상세 합계 (전 사유 팝업, 25대 호기)</td><td id="total32">-</td></tr>
+</table>
+
+<h2>사유별 (전 라인)</h2>
+<table id="reason"><tr><th class="l">코드</th><th class="l">사유</th><th>전체</th><th>3-2파트</th></tr></table>
+
+<h2>호기별 (3-2파트 25대, 전 사유 상세 합산)</h2>
+<table id="machine"><tr><th class="l">호기</th><th>수량</th></tr></table>
+
+<h2>규격별 (3-2파트, 상위 30)</h2>
+<table id="spec"><tr><th class="l">규격</th><th>수량</th></tr></table>
+
+<h2>호기 × 규격 (상위 30)</h2>
+<table id="cross"><tr><th class="l">호기</th><th class="l">규격</th><th>수량</th></tr></table>
+
+<h2>일별 (3-2파트)</h2>
+<table id="date"><tr><th class="l">날짜</th><th>수량</th></tr></table>
+
+<h2>주별 (월~일, 3-2파트)</h2>
+<table id="week"><tr><th class="l">주</th><th>수량</th></tr></table>
+
+<script>
+function rows(id, html) { document.getElementById(id).insertAdjacentHTML('beforeend', html); }
+function tr(cells) { return '<tr>' + cells.join('') + '</tr>'; }
+function td(v, left) { return '<td' + (left ? ' class="l"' : '') + '>' + v + '</td>'; }
+fetch('scrap_latest.json?t=' + Date.now()).then(function(r){ return r.json(); }).then(function(d){
+  document.getElementById('gen').textContent = d.generated_at || '-';
+  document.getElementById('period').textContent = (d.sdate||'') + ' ~ ' + (d.edate||'');
+  document.getElementById('totalAll').textContent = d.total_all_lines;
+  document.getElementById('total32').textContent = d.total_3_2_detail;
+  (d.by_reason||[]).forEach(function(x){
+    var p = (d.per_reason_3_2||{})[x.code];
+    rows('reason', tr([td(x.code,1), td(x.name,1), td(x.total), td(p && p.total_3_2!=null ? p.total_3_2 : '-')]));
+  });
+  (d.by_machine||[]).forEach(function(x){ rows('machine', tr([td(x.machine,1), td(x.qty)])); });
+  (d.by_spec||[]).slice(0,30).forEach(function(x){ rows('spec', tr([td(x.spec,1), td(x.qty)])); });
+  (d.by_machine_spec||[]).slice(0,30).forEach(function(x){ rows('cross', tr([td(x.machine,1), td(x.spec,1), td(x.qty)])); });
+  (d.by_date||[]).forEach(function(x){ rows('date', tr([td(x.date,1), td(x.qty)])); });
+  (d.by_week||[]).forEach(function(x){ rows('week', tr([td(x.week,1), td(x.qty)])); });
+}).catch(function(e){ document.getElementById('err').textContent = 'scrap_latest.json을 읽지 못했습니다: ' + e; });
+</script>
+</body>
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제조3-2파트 불량 현황</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+         background: #f1f4f8; color: #1c2733; }
+  header { background: #1f3a5f; color: #fff; padding: 16px 20px 14px; }
+  header h1 { margin: 0 0 6px; font-size: 20px; }
+  header .meta { font-size: 13px; color: #c9d6e8; margin-bottom: 10px; }
+  header .meta b { color: #fff; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; }
+  .controls input[type="date"] { padding: 5px 8px; border: 1px solid #9db2cc; border-radius: 4px; font-size: 13px; }
+  .controls button { padding: 6px 14px; border: 0; border-radius: 4px; background: #3f6fb5; color: #fff;
+                     font-size: 13px; cursor: pointer; }
+  .controls button:hover { background: #5484c4; }
+  .controls .msg { color: #ffd479; font-size: 13px; }
+  main { max-width: 1080px; margin: 0 auto; padding: 16px 14px 30px; }
+  .kpis { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+  .kpi { flex: 1 1 180px; background: #fff; border: 1px solid #d7dee8; border-radius: 8px;
+         padding: 12px 16px; }
+  .kpi .kpi-label { font-size: 12px; color: #5a6b80; margin-bottom: 4px; }
+  .kpi .kpi-value { font-size: 26px; font-weight: 700; color: #1f3a5f; }
+  .kpi.main { border-color: #3f6fb5; background: #eef4fc; }
+  section { background: #fff; border: 1px solid #d7dee8; border-radius: 8px;
+            padding: 14px 16px; margin-bottom: 16px; }
+  section h2 { margin: 0 0 10px; font-size: 15px; color: #1f3a5f; }
+  section h2 .sub { font-size: 12px; color: #7a8a9e; font-weight: 400; }
+  .tbl-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border: 1px solid #dde3ec; padding: 6px 8px; text-align: left; white-space: nowrap; }
+  th { background: #eef2f7; color: #33475e; font-weight: 600; }
+  td.num, th.num { text-align: right; }
+  tbody tr:nth-child(even) { background: #f8fafc; }
+  tr.hl td { background: #fff3d6; font-weight: 700; }
+  tfoot td { background: #eef2f7; font-weight: 700; }
+  .badge { display: inline-block; padding: 1px 7px; border-radius: 9px; font-size: 11px;
+           background: #dcebfd; color: #1f4e8c; }
+  .badge.out { background: #eceff3; color: #68788d; }
+  .empty { color: #8a99ac; font-size: 13px; padding: 8px 0; }
+  footer.note { font-size: 12px; color: #7a8a9e; line-height: 1.6; }
+</style>
+</head>
+<body>
+<nav style="display:flex;gap:6px;align-items:center;background:#1f3a5f;padding:9px 14px;font-size:14px;"><span style="color:#fff;font-weight:bold;background:#3f6fb5;padding:4px 12px;border-radius:4px;">불량</span><a href="scrap.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">스크랩</a><a href="personnel.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">인원</a></nav>
+<header>
+  <h1>제조3-2파트 불량 현황</h1>
+  <div class="meta">기준 날짜: <b id="baseDate">-</b> · 생성 시각: <b id="genAt">-</b></div>
+  <div class="controls">
+    <label>날짜 <input type="date" id="dateInput"></label>
+    <button id="loadDateBtn" type="button">조회</button>
+    <button id="loadLatestBtn" type="button">최신 보기</button>
+    <span id="msg" class="msg"></span>
+  </div>
+</header>
+<main>
+  <div class="kpis">
+    <div class="kpi main"><div class="kpi-label">제조3-2 PCR 총본수</div><div class="kpi-value" id="kpi32">-</div></div>
+    <div class="kpi"><div class="kpi-label">전 파트 PCR 합계</div><div class="kpi-value" id="kpiPcr">-</div></div>
+    <div class="kpi"><div class="kpi-label">전 파트 TBR 합계</div><div class="kpi-value" id="kpiTbr">-</div></div>
+    <div class="kpi"><div class="kpi-label">삭제 상세 건수</div><div class="kpi-value" id="kpiDel">-</div></div>
+  </div>
+
+  <section>
+    <h2>파트별 불량 현황 <span class="sub">QAAS560W · 본수</span></h2>
+    <div class="tbl-wrap"><table id="partTable"></table></div>
+  </section>
+
+  <section>
+    <h2>불량항목별 집계 <span class="sub">삭제 상세(QAAS250W) 기준</span></h2>
+    <div class="tbl-wrap"><table id="codeTable"></table></div>
+  </section>
+
+  <section>
+    <h2>호기별 집계 <span class="sub">삭제 상세 기준 · 성형사No로 분류</span></h2>
+    <div class="tbl-wrap"><table id="machineTable"></table></div>
+  </section>
+
+  <section>
+    <h2>규격별 집계 <span class="sub">삭제 상세 기준</span></h2>
+    <div class="tbl-wrap"><table id="specTable"></table></div>
+  </section>
+
+  <section>
+    <h2>삭제 상세 <span class="sub">QAAS250W</span></h2>
+    <div class="tbl-wrap"><table id="detailTable"></table></div>
+  </section>
+
+  <footer class="note">
+    데이터 출처: QAAS560W(파트별 불량 집계), QAAS250W(삭제 상세). 호기는 성형사No의 3~5자리로 분류하고,
+    18C04121B는 실제 호기인 D04로 표기합니다. 제조3-2파트 호기 25대: C02·C03·C04·C05, D01~D12, E01·E04~E11.
+  </footer>
+</main>
+
+<script>
+"use strict";
+
+// 불량코드 -> 불량명 (Auto_Update.ps1의 $CodeName 표와 동일, 52종)
+var CODE_NAME = {
+  "B05": "BEAD LONG TOE", "B08": "BEAD위치불량",
+  "C05": "PLY JOINT OPEN(재단)", "C06": "PLY JOINT OPEN(성형)",
+  "C07": "TURN UP불량(CORD FOLDING)", "C11": "WIRE/CORD사　이탈（성형）", "C17": "TURN UP AIR",
+  "E02": "정전/내압하락(공정)", "E03": "규격혼동", "E06": "굴곡및절상(가류)", "E14": "성형이형제과도포",
+  "E22": "압출공정(반제품)기타", "E23": "압연공정(반제품)기타", "E25": "재단공정(반제품)기타",
+  "E26": "성형공정기타", "E27": "가류공정기타", "E30": "SIDE접착제",
+  "E31": "재단공정（벨트겹침）", "E32": "재단공정（바디겹침）",
+  "F01": "플라스틱이물(압출)", "F02": "플라스틱이물(압연)", "F06": "식출이물",
+  "F07": "바닥이물(흙,찌거기)", "F08": "에폭시이물", "F11": "나무이물", "F13": "쇠이물(압연)",
+  "F15": "오일　이물", "F16": "곤충이물", "F18": "약품이물",
+  "F20": "스코치/이질이물(압출)", "F21": "스코치/이질이물(압연)",
+  "I03": "INNER요철", "I04": "B/D크라킹", "I05": "INNER CORD노출", "I06": "B/D뜯김및겹침",
+  "I07": "INNER AIR", "I13": "수분성Inner Air",
+  "P01": "RFV", "P03": "LFV", "P08": "LRO", "P10": "DENT",
+  "S02": "SHOULDER AIR", "S03": "SIDE BARE", "S09": "SIDE JOINT (OPEN/CRACK)",
+  "S13": "SIDE OVER LAP과다(성형)", "S14": "SIDE얇음",
+  "T03": "TREAD BARE(조각 BARE)", "T08": "BELT JOINT OPEN", "T13": "BELT OVER LAP과다",
+  "T14": "TREAD굴곡(요철)", "T15": "TREAD OFF CENTER", "T19": "TREAD OVER LAP과다"
+};
+
+// 제조3-2파트 호기 25대
+var MACHINES_32 = {};
+["C02","C03","C04","C05",
+ "D01","D02","D03","D04","D05","D06","D07","D08","D09","D10","D11","D12",
+ "E01","E04","E05","E06","E07","E08","E09","E10","E11"].forEach(function (m) { MACHINES_32[m] = true; });
+
+// 성형사No 예외: 규칙상 C04지만 실제 호기는 D04 (사용자 지정)
+var MACHINE_OVERRIDE = { "18C04121B": "D04" };
+
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function fmtNum(v) {
+  if (v === null || v === undefined || v === "") return "-";
+  var n = Number(v);
+  if (isNaN(n)) return esc(v);
+  return Number.isInteger(n) ? String(n) : String(Math.round(n * 10) / 10);
+}
+
+function fmtDate(yyyymmdd) {
+  var s = String(yyyymmdd || "");
+  if (s.length !== 8) return s;
+  return s.slice(0, 4) + "-" + s.slice(4, 6) + "-" + s.slice(6, 8);
+}
+
+function codeName(cod) {
+  return CODE_NAME[cod] || "미확인";
+}
+
+function machineOf(sno) {
+  sno = String(sno || "");
+  if (MACHINE_OVERRIDE[sno]) return MACHINE_OVERRIDE[sno];
+  if (sno.length < 5) return "";
+  return sno.charAt(2) + sno.substring(3, 5);
+}
+
+function teamOf(sno) {
+  sno = String(sno || "");
+  return sno ? sno.charAt(sno.length - 1) : "";
+}
+
+function countBy(rows, keyfn) {
+  var map = {};
+  rows.forEach(function (r) {
+    var k = keyfn(r);
+    map[k] = (map[k] || 0) + 1;
+  });
+  return Object.keys(map).map(function (k) { return [k, map[k]]; })
+    .sort(function (a, b) { return b[1] - a[1] || (a[0] < b[0] ? -1 : 1); });
+}
+
+function setMsg(text) {
+  document.getElementById("msg").textContent = text || "";
+}
+
+function render(data) {
+  document.getElementById("baseDate").textContent = fmtDate(data.date);
+  document.getElementById("genAt").textContent = data.generated_at || "-";
+  var di = document.getElementById("dateInput");
+  if (data.date) di.value = fmtDate(data.date);
+
+  var s = data.summary || {};
+  document.getElementById("kpi32").textContent = fmtNum(s.dept993_pcrtot);
+  document.getElementById("kpiPcr").textContent = fmtNum(s.pcr_total_all_parts);
+  document.getElementById("kpiTbr").textContent = fmtNum(s.tbr_total_all_parts);
+  document.getElementById("kpiDel").textContent = fmtNum(s.qaas250_rows);
+
+  var rows560 = data.qaas560_rows || [];
+  var rows250 = data.qaas250_rows || [];
+
+  // ---- 파트별 표 (QAAS560W) ----
+  var cols = ["pcraa", "pcrbb", "pcrcc", "pcrtot", "tbraa", "tbrbb", "tbrcc", "tbrtot"];
+  var html = "<thead><tr><th>파트</th><th class='num'>PCR A반</th><th class='num'>PCR B반</th>" +
+    "<th class='num'>PCR C반</th><th class='num'>PCR 합계</th><th class='num'>TBR A반</th>" +
+    "<th class='num'>TBR B반</th><th class='num'>TBR C반</th><th class='num'>TBR 합계</th></tr></thead><tbody>";
+  var sums = [0, 0, 0, 0, 0, 0, 0, 0];
+  rows560.forEach(function (r) {
+    html += "<tr" + (r.dept === "993" ? " class='hl'" : "") + "><td>" + esc(r.deptn) + "</td>";
+    cols.forEach(function (c, i) {
+      html += "<td class='num'>" + fmtNum(r[c]) + "</td>";
+      sums[i] += Number(r[c]) || 0;
+    });
+    html += "</tr>";
+  });
+  html += "</tbody><tfoot><tr><td>합계</td>";
+  sums.forEach(function (v) { html += "<td class='num'>" + fmtNum(v) + "</td>"; });
+  html += "</tr></tfoot>";
+  document.getElementById("partTable").innerHTML =
+    rows560.length ? html : "<tbody><tr><td class='empty'>데이터가 없습니다.</td></tr></tbody>";
+
+  // ---- 불량항목별 집계 ----
+  var total = rows250.length;
+  html = "<thead><tr><th>불량코드</th><th>불량명</th><th class='num'>건수</th><th class='num'>비율</th></tr></thead><tbody>";
+  countBy(rows250, function (r) { return r.bfrcod || ""; }).forEach(function (kv) {
+    html += "<tr><td>" + esc(kv[0]) + "</td><td>" + esc(codeName(kv[0])) + "</td>" +
+      "<td class='num'>" + kv[1] + "</td><td class='num'>" +
+      (total ? (kv[1] / total * 100).toFixed(1) + "%" : "-") + "</td></tr>";
+  });
+  html += "</tbody>";
+  document.getElementById("codeTable").innerHTML =
+    total ? html : "<tbody><tr><td class='empty'>삭제 상세 데이터가 없습니다.</td></tr></tbody>";
+
+  // ---- 호기별 집계 ----
+  html = "<thead><tr><th>호기</th><th class='num'>건수</th><th>구분</th></tr></thead><tbody>";
+  countBy(rows250, function (r) { return machineOf(r.bfrsno); }).forEach(function (kv) {
+    var in32 = !!MACHINES_32[kv[0]];
+    html += "<tr><td>" + esc(kv[0] || "-") + "</td><td class='num'>" + kv[1] + "</td><td>" +
+      (in32 ? "<span class='badge'>3-2파트</span>" : "<span class='badge out'>대상 외</span>") +
+      "</td></tr>";
+  });
+  html += "</tbody>";
+  document.getElementById("machineTable").innerHTML =
+    total ? html : "<tbody><tr><td class='empty'>삭제 상세 데이터가 없습니다.</td></tr></tbody>";
+
+  // ---- 규격별 집계 ----
+  html = "<thead><tr><th>규격</th><th class='num'>건수</th></tr></thead><tbody>";
+  countBy(rows250, function (r) { return r.itdsc || ""; }).forEach(function (kv) {
+    html += "<tr><td>" + esc(kv[0]) + "</td><td class='num'>" + kv[1] + "</td></tr>";
+  });
+  html += "</tbody>";
+  document.getElementById("specTable").innerHTML =
+    total ? html : "<tbody><tr><td class='empty'>삭제 상세 데이터가 없습니다.</td></tr></tbody>";
+
+  // ---- 삭제 상세 ----
+  html = "<thead><tr><th>삭제일자</th><th>규격</th><th>호기</th><th>조</th><th>불량</th>" +
+    "<th>성형사No</th><th>비고</th></tr></thead><tbody>";
+  rows250.forEach(function (r) {
+    html += "<tr><td>" + esc(fmtDate(r.b02day)) + "</td><td>" + esc(r.itdsc) + "</td><td>" +
+      esc(machineOf(r.bfrsno)) + "</td><td>" + esc(teamOf(r.bfrsno)) + "</td><td>" +
+      esc((r.bfrcod || "") + " " + codeName(r.bfrcod || "")) + "</td><td>" + esc(r.bfrsno) +
+      "</td><td>" + esc(r.b02rem) + "</td></tr>";
+  });
+  html += "</tbody>";
+  document.getElementById("detailTable").innerHTML =
+    total ? html : "<tbody><tr><td class='empty'>삭제 상세 데이터가 없습니다.</td></tr></tbody>";
+}
+
+function load(file) {
+  setMsg("불러오는 중...");
+  fetch(file, { cache: "no-store" })
+    .then(function (res) {
+      if (!res.ok) throw new Error(file + " 없음 (HTTP " + res.status + ")");
+      return res.json();
+    })
+    .then(function (data) {
+      render(data);
+      setMsg("");
+    })
+    .catch(function (err) {
+      setMsg("파일을 불러오지 못했습니다: " + err.message +
+        " — 해당 날짜 파일이 없거나, 웹서버(http)에서 열어야 합니다.");
+    });
+}
+
+document.getElementById("loadLatestBtn").addEventListener("click", function () {
+  load("defect_latest.json");
+});
+document.getElementById("loadDateBtn").addEventListener("click", function () {
+  var v = document.getElementById("dateInput").value;
+  if (!v) { setMsg("날짜를 선택하세요."); return; }
+  load("defect_" + v.replace(/-/g, "") + ".json");
+});
+
+load("defect_latest.json");
+</script>
+</body>
+</html>
