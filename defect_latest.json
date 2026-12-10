@@ -1,12 +1,12 @@
 {
   "kind": "defect_3-2",
   "date": "20261210",
-  "generated_at": "2026-12-10 16:17:09",
+  "generated_at": "2026-12-10 16:18:20",
   "summary": {
     "qaas560_rows": 6,
     "qaas250_rows": 8,
     "dept993_pcrtot": 26.0,
-    "pcr_total_all_parts": 70.0,
+    "pcr_total_all_parts": 71.0,
     "tbr_total_all_parts": 3.0
   },
   "qaas560_rows": [
@@ -80,37 +80,28 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "11.0",
-      "pcrbb": "6.0",
+      "pcrbb": "7.0",
       "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "17.0"
+      "pcrtot": "18.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1172",
-      "tbrbb": "166",
+      "tbrbb": "172",
       "tbrcc": "0",
       "pcraa": "11852",
-      "pcrbb": "1882",
+      "pcrbb": "1911",
       "pcrcc": "0",
-      "tbrtotal": "1338",
-      "pcrtotal": "13734"
+      "tbrtotal": "1344",
+      "pcrtotal": "13763"
     }
   ],
   "qaas250_rows": [
-    {
-      "b02rem": "",
-      "itdsc": "KH 235/35 R19 XLLPS723X",
-      "itbcd": "5936",
-      "itchk": "",
-      "bfrcod": "I04",
-      "bfrsno": "09C05341A",
-      "b02day": "20261210"
-    },
     {
       "b02rem": "스팀역류.",
       "itdsc": "KH 235/35 R19 XLLPS723X",
@@ -126,7 +117,7 @@
       "itbcd": "5936",
       "itchk": "",
       "bfrcod": "I04",
-      "bfrsno": "08C05256C",
+      "bfrsno": "09C05341A",
       "b02day": "20261210"
     },
     {
@@ -136,6 +127,15 @@
       "itchk": "",
       "bfrcod": "S03",
       "bfrsno": "10D06001B",
+      "b02day": "20261210"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 235/35 R19 XLLPS723X",
+      "itbcd": "5936",
+      "itchk": "",
+      "bfrcod": "I04",
+      "bfrsno": "08C05256C",
       "b02day": "20261210"
     },
     {
