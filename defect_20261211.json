@@ -1,13 +1,13 @@
 {
   "kind": "defect_3-2",
   "date": "20261211",
-  "generated_at": "2026-12-11 19:36:15",
+  "generated_at": "2026-12-11 23:38:22",
   "summary": {
-    "qaas560_rows": 8,
-    "qaas250_rows": 35,
-    "dept993_pcrtot": 31.0,
-    "pcr_total_all_parts": 92.0,
-    "tbr_total_all_parts": 6.0
+    "qaas560_rows": 9,
+    "qaas250_rows": 53,
+    "dept993_pcrtot": 29.0,
+    "pcr_total_all_parts": 94.0,
+    "tbr_total_all_parts": 9.0
   },
   "qaas560_rows": [
     {
@@ -37,15 +37,28 @@
       "pcrtot": "1.0"
     },
     {
+      "tbraa": "0.0",
+      "tbrbb": "1.0",
+      "tbrcc": "0.0",
+      "pcraa": "0.0",
+      "pcrbb": "0.0",
+      "pcrcc": "0.0",
+      "pl07": "1",
+      "deptn": "제조1-2파트(G)",
+      "tbrtot": "1.0",
+      "dept": "982",
+      "pcrtot": "0.0"
+    },
+    {
       "tbraa": "2.0",
-      "tbrbb": "4.0",
+      "tbrbb": "6.0",
       "tbrcc": "0.0",
       "pcraa": "0.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "4",
       "deptn": "제조1-3파트(G)",
-      "tbrtot": "6.0",
+      "tbrtot": "8.0",
       "dept": "985",
       "pcrtot": "0.0"
     },
@@ -53,78 +66,78 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "4.0",
-      "pcrbb": "7.0",
+      "pcraa": "3.0",
+      "pcrbb": "10.0",
       "pcrcc": "0.0",
       "pl07": "16",
       "deptn": "제조2-1파트(G)",
       "tbrtot": "0.0",
       "dept": "991",
-      "pcrtot": "11.0"
+      "pcrtot": "13.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "4.0",
-      "pcrbb": "0.0",
+      "pcrbb": "1.0",
       "pcrcc": "0.0",
       "pl07": "4",
       "deptn": "제조2-2파트(G)",
       "tbrtot": "0.0",
       "dept": "990",
-      "pcrtot": "4.0"
+      "pcrtot": "5.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "7.0",
-      "pcrbb": "15.0",
-      "pcrcc": "0.0",
+      "pcrbb": "19.0",
+      "pcrcc": "2.0",
       "pl07": "25",
       "deptn": "제조3-1파트(G)",
       "tbrtot": "0.0",
       "dept": "992",
-      "pcrtot": "22.0"
+      "pcrtot": "28.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "14.0",
+      "pcraa": "11.0",
       "pcrbb": "17.0",
-      "pcrcc": "0.0",
+      "pcrcc": "1.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "31.0"
+      "pcrtot": "29.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "2.0",
-      "pcrbb": "20.0",
+      "pcrbb": "15.0",
       "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "22.0"
+      "pcrtot": "17.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1130",
-      "tbrbb": "670",
-      "tbrcc": "0",
+      "tbrbb": "1182",
+      "tbrcc": "76",
       "pcraa": "12057",
-      "pcrbb": "6803",
-      "pcrcc": "0",
-      "tbrtotal": "1800",
-      "pcrtotal": "18860"
+      "pcrbb": "11841",
+      "pcrcc": "924",
+      "tbrtotal": "2388",
+      "pcrtotal": "24822"
     }
   ],
   "qaas250_rows": [
@@ -153,6 +166,15 @@
       "itchk": "",
       "bfrcod": "E27",
       "bfrsno": "16B11228D",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "스코치.",
+      "itdsc": "KH 215/65 R16 XLLHA32AT",
+      "itbcd": "6379",
+      "itchk": "",
+      "bfrcod": "F21",
+      "bfrsno": "10E07028B",
       "b02day": "20261211"
     },
     {
@@ -291,6 +313,15 @@
       "b02day": "20261211"
     },
     {
+      "b02rem": "반",
+      "itdsc": "KH 215/65 R16 XLLHA32AT",
+      "itbcd": "6379",
+      "itchk": "",
+      "bfrcod": "B11",
+      "bfrsno": "11E05074B",
+      "b02day": "20261211"
+    },
+    {
       "b02rem": "이질.",
       "itdsc": "TD 225/65 R17 XLLDA323V",
       "itbcd": "5621",
@@ -381,6 +412,87 @@
       "b02day": "20261211"
     },
     {
+      "b02rem": "상",
+      "itdsc": "KH 215/60 R17 04LPS71H7",
+      "itbcd": "6742",
+      "itchk": "",
+      "bfrcod": "S03",
+      "bfrsno": "11B08093B",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "상",
+      "itdsc": "KH 225/45 R18 04LPS72VY",
+      "itbcd": "6043",
+      "itchk": "",
+      "bfrcod": "S03",
+      "bfrsno": "11A12265B",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "하",
+      "itdsc": "KH 225/55 R18 XLLTA517M",
+      "itbcd": "6133",
+      "itchk": "",
+      "bfrcod": "S10",
+      "bfrsno": "11D11048B",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 255/45 R20 XLLHP71HV",
+      "itbcd": "6061",
+      "itchk": "",
+      "bfrcod": "B13",
+      "bfrsno": "03C02191B",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 255/45 R20 XLLHP71HV",
+      "itbcd": "6061",
+      "itchk": "",
+      "bfrcod": "B13",
+      "bfrsno": "03C02227B",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 255/45 R20 XLLHP71HV",
+      "itbcd": "6061",
+      "itchk": "",
+      "bfrcod": "B13",
+      "bfrsno": "03C02221B",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "S/D",
+      "itdsc": "KH 235/45 R19 XLLTA91H3",
+      "itbcd": "6058",
+      "itchk": "",
+      "bfrcod": "S15",
+      "bfrsno": "11C03300B",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "S/D",
+      "itdsc": "KH 235/45 R19 XLLTA91H3",
+      "itbcd": "6058",
+      "itchk": "",
+      "bfrcod": "S15",
+      "bfrsno": "11C03292B",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "S/D",
+      "itdsc": "KH 235/45 R19 XLLTA91H3",
+      "itbcd": "6058",
+      "itchk": "",
+      "bfrcod": "S15",
+      "bfrsno": "11C03286B",
+      "b02day": "20261211"
+    },
+    {
       "b02rem": "1.25",
       "itdsc": "KH 215/65 R16 XLLHA32AT",
       "itbcd": "6379",
@@ -441,6 +553,69 @@
       "itchk": "",
       "bfrcod": "P09",
       "bfrsno": "10E07133B",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "1.01",
+      "itdsc": "KH 215/65 R16 XLLHA32AT",
+      "itbcd": "6379",
+      "itchk": "",
+      "bfrcod": "P09",
+      "bfrsno": "10E07131B",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "1.01",
+      "itdsc": "KH 215/65 R16 XLLHA32AT",
+      "itbcd": "6379",
+      "itchk": "",
+      "bfrcod": "P09",
+      "bfrsno": "10E07134B",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "G 12.88",
+      "itdsc": "AR 245/45 R19 XLLKU393E",
+      "itbcd": "5675",
+      "itchk": "",
+      "bfrcod": "P05",
+      "bfrsno": "20C05025A",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "G 11.6",
+      "itdsc": "AR 245/45 R19 XLLKU393E",
+      "itbcd": "5675",
+      "itchk": "",
+      "bfrcod": "P05",
+      "bfrsno": "20C05052A",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "G 12.6",
+      "itdsc": "AR 245/45 R19 XLLKU393E",
+      "itbcd": "5675",
+      "itchk": "",
+      "bfrcod": "P05",
+      "bfrsno": "20C05044A",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "G 11.8",
+      "itdsc": "AR 245/45 R19 XLLKU393E",
+      "itbcd": "5675",
+      "itchk": "",
+      "bfrcod": "P05",
+      "bfrsno": "20C05057A",
+      "b02day": "20261211"
+    },
+    {
+      "b02rem": "G 13.9",
+      "itdsc": "AR 245/45 R19 XLLKU393E",
+      "itbcd": "5675",
+      "itchk": "",
+      "bfrcod": "P05",
+      "bfrsno": "20C05277D",
       "b02day": "20261211"
     }
   ]
