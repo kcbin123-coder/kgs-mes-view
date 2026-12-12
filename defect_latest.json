@@ -1,12 +1,12 @@
 {
   "kind": "defect_3-2",
   "date": "20261212",
-  "generated_at": "2026-12-12 19:05:08",
+  "generated_at": "2026-12-12 20:05:06",
   "summary": {
     "qaas560_rows": 7,
     "qaas250_rows": 30,
     "dept993_pcrtot": 18.0,
-    "pcr_total_all_parts": 60.0,
+    "pcr_total_all_parts": 61.0,
     "tbr_total_all_parts": 4.0
   },
   "qaas560_rows": [
@@ -41,13 +41,13 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "2.0",
-      "pcrbb": "4.0",
+      "pcrbb": "5.0",
       "pcrcc": "0.0",
       "pl07": "16",
       "deptn": "제조2-1파트(G)",
       "tbrtot": "0.0",
       "dept": "991",
-      "pcrtot": "6.0"
+      "pcrtot": "7.0"
     },
     {
       "tbraa": "0.0",
@@ -105,16 +105,34 @@
   "qaas560_dsOutput1": [
     {
       "tbraa": "952",
-      "tbrbb": "495",
+      "tbrbb": "625",
       "tbrcc": "0",
       "pcraa": "11846",
-      "pcrbb": "5887",
+      "pcrbb": "7337",
       "pcrcc": "0",
-      "tbrtotal": "1447",
-      "pcrtotal": "17733"
+      "tbrtotal": "1577",
+      "pcrtotal": "19183"
     }
   ],
   "qaas250_rows": [
+    {
+      "b02rem": "",
+      "itdsc": "KH 225/35 R19 XLLPS723X",
+      "itbcd": "5699",
+      "itchk": "",
+      "bfrcod": "I04",
+      "bfrsno": "XXXXXXXXX",
+      "b02day": "20261212"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 225/35 R19 XLLPS723X",
+      "itbcd": "5699",
+      "itchk": "",
+      "bfrcod": "I04",
+      "bfrsno": "XXXXXXXXX",
+      "b02day": "20261212"
+    },
     {
       "b02rem": "",
       "itdsc": "KH 225/40 R18 XLLPS723Y",
@@ -122,33 +140,6 @@
       "itchk": "",
       "bfrcod": "B08",
       "bfrsno": "11D02044A",
-      "b02day": "20261212"
-    },
-    {
-      "b02rem": "",
-      "itdsc": "KH 255/30 R20 XLLPS723X",
-      "itbcd": "5975",
-      "itchk": "",
-      "bfrcod": "I03",
-      "bfrsno": "11C02056B",
-      "b02day": "20261212"
-    },
-    {
-      "b02rem": "",
-      "itdsc": "KH 225/35 R19 XLLPS723X",
-      "itbcd": "5699",
-      "itchk": "",
-      "bfrcod": "I04",
-      "bfrsno": "XXXXXXXXX",
-      "b02day": "20261212"
-    },
-    {
-      "b02rem": "",
-      "itdsc": "KH 225/35 R19 XLLPS723X",
-      "itbcd": "5699",
-      "itchk": "",
-      "bfrcod": "I04",
-      "bfrsno": "XXXXXXXXX",
       "b02day": "20261212"
     },
     {
@@ -170,12 +161,30 @@
       "b02day": "20261212"
     },
     {
+      "b02rem": "바코드 이물 T/D",
+      "itdsc": "KH 245/45 R18 XLLPS723Y",
+      "itbcd": "6295",
+      "itchk": "",
+      "bfrcod": "E26",
+      "bfrsno": "07E01174D",
+      "b02day": "20261212"
+    },
+    {
       "b02rem": "S/D 수리불가",
       "itdsc": "KH 215/65 R17C06LKC53H4",
       "itbcd": "6053",
       "itchk": "",
       "bfrcod": "S15",
       "bfrsno": "11E09146A",
+      "b02day": "20261212"
+    },
+    {
+      "b02rem": "S/D",
+      "itdsc": "KH 225/50 R18 04LHS52VV",
+      "itbcd": "6185",
+      "itchk": "",
+      "bfrcod": "F05",
+      "bfrsno": "11B07067A",
       "b02day": "20261212"
     },
     {
@@ -197,30 +206,12 @@
       "b02day": "20261212"
     },
     {
-      "b02rem": "S/D",
-      "itdsc": "KH 255/45 R20 XLLHP71HV",
-      "itbcd": "6061",
+      "b02rem": "",
+      "itdsc": "KH 255/30 R20 XLLPS723X",
+      "itbcd": "5975",
       "itchk": "",
-      "bfrcod": "S15",
-      "bfrsno": "11C02317B",
-      "b02day": "20261212"
-    },
-    {
-      "b02rem": "바코드 이물 T/D",
-      "itdsc": "KH 245/45 R18 XLLPS723Y",
-      "itbcd": "6295",
-      "itchk": "",
-      "bfrcod": "E26",
-      "bfrsno": "07E01174D",
-      "b02day": "20261212"
-    },
-    {
-      "b02rem": "S/D",
-      "itdsc": "KH 225/50 R18 04LHS52VV",
-      "itbcd": "6185",
-      "itchk": "",
-      "bfrcod": "F05",
-      "bfrsno": "11B07067A",
+      "bfrcod": "I03",
+      "bfrsno": "11C02056B",
       "b02day": "20261212"
     },
     {
@@ -329,6 +320,15 @@
       "itchk": "",
       "bfrcod": "F01",
       "bfrsno": "12D12095C",
+      "b02day": "20261212"
+    },
+    {
+      "b02rem": "S/D",
+      "itdsc": "KH 255/45 R20 XLLHP71HV",
+      "itbcd": "6061",
+      "itchk": "",
+      "bfrcod": "S15",
+      "bfrsno": "11C02317B",
       "b02day": "20261212"
     },
     {
