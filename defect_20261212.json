@@ -1,12 +1,12 @@
 {
   "kind": "defect_3-2",
   "date": "20261212",
-  "generated_at": "2026-12-12 10:05:06",
+  "generated_at": "2026-12-12 13:07:14",
   "summary": {
-    "qaas560_rows": 6,
-    "qaas250_rows": 0,
-    "dept993_pcrtot": 6.0,
-    "pcr_total_all_parts": 25.0,
+    "qaas560_rows": 7,
+    "qaas250_rows": 9,
+    "dept993_pcrtot": 14.0,
+    "pcr_total_all_parts": 41.0,
     "tbr_total_all_parts": 3.0
   },
   "qaas560_rows": [
@@ -43,37 +43,24 @@
       "pcraa": "2.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
+      "pl07": "16",
+      "deptn": "제조2-1파트(G)",
+      "tbrtot": "0.0",
+      "dept": "991",
+      "pcrtot": "2.0"
+    },
+    {
+      "tbraa": "0.0",
+      "tbrbb": "0.0",
+      "tbrcc": "0.0",
+      "pcraa": "4.0",
+      "pcrbb": "0.0",
+      "pcrcc": "0.0",
       "pl07": "4",
       "deptn": "제조2-2파트(G)",
       "tbrtot": "0.0",
       "dept": "990",
-      "pcrtot": "2.0"
-    },
-    {
-      "tbraa": "0.0",
-      "tbrbb": "0.0",
-      "tbrcc": "0.0",
-      "pcraa": "2.0",
-      "pcrbb": "0.0",
-      "pcrcc": "0.0",
-      "pl07": "25",
-      "deptn": "제조3-1파트(G)",
-      "tbrtot": "0.0",
-      "dept": "992",
-      "pcrtot": "2.0"
-    },
-    {
-      "tbraa": "0.0",
-      "tbrbb": "0.0",
-      "tbrcc": "0.0",
-      "pcraa": "6.0",
-      "pcrbb": "0.0",
-      "pcrcc": "0.0",
-      "pl07": "25",
-      "deptn": "제조3-2파트(G)",
-      "tbrtot": "0.0",
-      "dept": "993",
-      "pcrtot": "6.0"
+      "pcrtot": "4.0"
     },
     {
       "tbraa": "0.0",
@@ -82,24 +69,132 @@
       "pcraa": "13.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
+      "pl07": "25",
+      "deptn": "제조3-1파트(G)",
+      "tbrtot": "0.0",
+      "dept": "992",
+      "pcrtot": "13.0"
+    },
+    {
+      "tbraa": "0.0",
+      "tbrbb": "0.0",
+      "tbrcc": "0.0",
+      "pcraa": "14.0",
+      "pcrbb": "0.0",
+      "pcrcc": "0.0",
+      "pl07": "25",
+      "deptn": "제조3-2파트(G)",
+      "tbrtot": "0.0",
+      "dept": "993",
+      "pcrtot": "14.0"
+    },
+    {
+      "tbraa": "0.0",
+      "tbrbb": "0.0",
+      "tbrcc": "0.0",
+      "pcraa": "6.0",
+      "pcrbb": "0.0",
+      "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "13.0"
+      "pcrtot": "6.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "376",
+      "tbraa": "722",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "4518",
+      "pcraa": "9019",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "376",
-      "pcrtotal": "4518"
+      "tbrtotal": "722",
+      "pcrtotal": "9019"
     }
   ],
-  "qaas250_rows": []
+  "qaas250_rows": [
+    {
+      "b02rem": "",
+      "itdsc": "KH 225/35 R19 XLLPS723X",
+      "itbcd": "5699",
+      "itchk": "",
+      "bfrcod": "I04",
+      "bfrsno": "XXXXXXXXX",
+      "b02day": "20261212"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 225/35 R19 XLLPS723X",
+      "itbcd": "5699",
+      "itchk": "",
+      "bfrcod": "I04",
+      "bfrsno": "XXXXXXXXX",
+      "b02day": "20261212"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 225/40 R18 XLLPS723Y",
+      "itbcd": "6383",
+      "itchk": "",
+      "bfrcod": "B08",
+      "bfrsno": "11D02044A",
+      "b02day": "20261212"
+    },
+    {
+      "b02rem": "S/D",
+      "itdsc": "KH 215/65 R17C06LKC53H4",
+      "itbcd": "6053",
+      "itchk": "",
+      "bfrcod": "S15",
+      "bfrsno": "11E09159A",
+      "b02day": "20261212"
+    },
+    {
+      "b02rem": "S/D",
+      "itdsc": "KH 215/65 R17C06LKC53H4",
+      "itbcd": "6053",
+      "itchk": "",
+      "bfrcod": "S15",
+      "bfrsno": "11E09073A",
+      "b02day": "20261212"
+    },
+    {
+      "b02rem": "S/D 수리불가",
+      "itdsc": "KH 215/65 R17C06LKC53H4",
+      "itbcd": "6053",
+      "itchk": "",
+      "bfrcod": "S15",
+      "bfrsno": "11E09146A",
+      "b02day": "20261212"
+    },
+    {
+      "b02rem": "S/D 수리불가",
+      "itdsc": "KH 215/65 R17C06LKC53H4",
+      "itbcd": "6053",
+      "itchk": "",
+      "bfrcod": "S15",
+      "bfrsno": "11E09147A",
+      "b02day": "20261212"
+    },
+    {
+      "b02rem": "S/D 수리불가",
+      "itdsc": "KH 215/65 R17C06LKC53H4",
+      "itbcd": "6053",
+      "itchk": "",
+      "bfrcod": "S15",
+      "bfrsno": "11E09153A",
+      "b02day": "20261212"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 255/30 R20 XLLPS723X",
+      "itbcd": "5975",
+      "itchk": "",
+      "bfrcod": "I03",
+      "bfrsno": "11C02056B",
+      "b02day": "20261212"
+    }
+  ]
 }
