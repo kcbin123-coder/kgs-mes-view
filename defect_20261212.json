@@ -1,12 +1,12 @@
 {
   "kind": "defect_3-2",
   "date": "20261212",
-  "generated_at": "2026-12-12 13:07:14",
+  "generated_at": "2026-12-12 14:05:06",
   "summary": {
     "qaas560_rows": 7,
-    "qaas250_rows": 9,
+    "qaas250_rows": 10,
     "dept993_pcrtot": 14.0,
-    "pcr_total_all_parts": 41.0,
+    "pcr_total_all_parts": 45.0,
     "tbr_total_all_parts": 3.0
   },
   "qaas560_rows": [
@@ -66,14 +66,14 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "13.0",
+      "pcraa": "17.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-1파트(G)",
       "tbrtot": "0.0",
       "dept": "992",
-      "pcrtot": "13.0"
+      "pcrtot": "17.0"
     },
     {
       "tbraa": "0.0",
@@ -104,14 +104,14 @@
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "722",
+      "tbraa": "834",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "9019",
+      "pcraa": "10462",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "722",
-      "pcrtotal": "9019"
+      "tbrtotal": "834",
+      "pcrtotal": "10462"
     }
   ],
   "qaas250_rows": [
@@ -194,6 +194,15 @@
       "itchk": "",
       "bfrcod": "I03",
       "bfrsno": "11C02056B",
+      "b02day": "20261212"
+    },
+    {
+      "b02rem": "S/D",
+      "itdsc": "KH 255/45 R20 XLLHP71HV",
+      "itbcd": "6061",
+      "itchk": "",
+      "bfrcod": "S15",
+      "bfrsno": "11C02317B",
       "b02day": "20261212"
     }
   ]
