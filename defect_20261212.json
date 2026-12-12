@@ -1,12 +1,12 @@
 {
   "kind": "defect_3-2",
   "date": "20261212",
-  "generated_at": "2026-12-12 09:38:16",
+  "generated_at": "2026-12-12 10:05:06",
   "summary": {
     "qaas560_rows": 6,
     "qaas250_rows": 0,
-    "dept993_pcrtot": 4.0,
-    "pcr_total_all_parts": 21.0,
+    "dept993_pcrtot": 6.0,
+    "pcr_total_all_parts": 25.0,
     "tbr_total_all_parts": 3.0
   },
   "qaas560_rows": [
@@ -14,14 +14,14 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "1.0",
+      "pcraa": "2.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "2",
       "deptn": "제조1-1파트(G)",
       "tbrtot": "0.0",
       "dept": "980",
-      "pcrtot": "1.0"
+      "pcrtot": "2.0"
     },
     {
       "tbraa": "3.0",
@@ -66,39 +66,39 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "4.0",
+      "pcraa": "6.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "4.0"
+      "pcrtot": "6.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "12.0",
+      "pcraa": "13.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "12.0"
+      "pcrtot": "13.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "344",
+      "tbraa": "376",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "3832",
+      "pcraa": "4518",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "344",
-      "pcrtotal": "3832"
+      "tbrtotal": "376",
+      "pcrtotal": "4518"
     }
   ],
   "qaas250_rows": []
