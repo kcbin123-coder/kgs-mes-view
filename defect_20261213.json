@@ -1,12 +1,12 @@
 {
   "kind": "defect_3-2",
   "date": "20261213",
-  "generated_at": "2026-12-13 13:05:08",
+  "generated_at": "2026-12-13 17:05:11",
   "summary": {
     "qaas560_rows": 6,
-    "qaas250_rows": 1,
-    "dept993_pcrtot": 24.0,
-    "pcr_total_all_parts": 47.0,
+    "qaas250_rows": 3,
+    "dept993_pcrtot": 34.0,
+    "pcr_total_all_parts": 71.0,
     "tbr_total_all_parts": 1.0
   },
   "qaas560_rows": [
@@ -27,81 +27,99 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "5.0",
+      "pcraa": "8.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "16",
       "deptn": "제조2-1파트(G)",
       "tbrtot": "0.0",
       "dept": "991",
-      "pcrtot": "5.0"
+      "pcrtot": "8.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "1.0",
-      "pcrbb": "0.0",
+      "pcrbb": "1.0",
       "pcrcc": "0.0",
       "pl07": "4",
       "deptn": "제조2-2파트(G)",
       "tbrtot": "0.0",
       "dept": "990",
-      "pcrtot": "1.0"
+      "pcrtot": "2.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "9.0",
-      "pcrbb": "0.0",
+      "pcraa": "10.0",
+      "pcrbb": "5.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-1파트(G)",
       "tbrtot": "0.0",
       "dept": "992",
-      "pcrtot": "9.0"
+      "pcrtot": "15.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "24.0",
-      "pcrbb": "0.0",
+      "pcraa": "28.0",
+      "pcrbb": "6.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "24.0"
+      "pcrtot": "34.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "8.0",
-      "pcrbb": "0.0",
+      "pcraa": "10.0",
+      "pcrbb": "2.0",
       "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "8.0"
+      "pcrtot": "12.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "744",
-      "tbrbb": "0",
+      "tbraa": "986",
+      "tbrbb": "246",
       "tbrcc": "0",
-      "pcraa": "8670",
-      "pcrbb": "0",
+      "pcraa": "11369",
+      "pcrbb": "2946",
       "pcrcc": "0",
-      "tbrtotal": "744",
-      "pcrtotal": "8670"
+      "tbrtotal": "1232",
+      "pcrtotal": "14315"
     }
   ],
   "qaas250_rows": [
+    {
+      "b02rem": "상",
+      "itdsc": "KH 205/60 R16 04LTA31A3",
+      "itbcd": "7044",
+      "itchk": "",
+      "bfrcod": "S03",
+      "bfrsno": "12D08054C",
+      "b02day": "20261213"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 215/65 R16 XLLHP71A4",
+      "itbcd": "6184",
+      "itchk": "",
+      "bfrcod": "T03",
+      "bfrsno": "13D05028C",
+      "b02day": "20261213"
+    },
     {
       "b02rem": "#13 CENT'ERROR",
       "itdsc": "KH 225/45 R17 XLLHA327J",
