@@ -1,13 +1,13 @@
 {
   "kind": "defect_3-2",
   "date": "20261214",
-  "generated_at": "2026-12-14 14:05:12",
+  "generated_at": "2026-12-14 15:05:06",
   "summary": {
     "qaas560_rows": 8,
-    "qaas250_rows": 0,
-    "dept993_pcrtot": 25.0,
-    "pcr_total_all_parts": 74.0,
-    "tbr_total_all_parts": 6.0
+    "qaas250_rows": 7,
+    "dept993_pcrtot": 26.0,
+    "pcr_total_all_parts": 69.0,
+    "tbr_total_all_parts": 3.0
   },
   "qaas560_rows": [
     {
@@ -37,7 +37,7 @@
       "pcrtot": "1.0"
     },
     {
-      "tbraa": "6.0",
+      "tbraa": "3.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "0.0",
@@ -45,7 +45,7 @@
       "pcrcc": "0.0",
       "pl07": "4",
       "deptn": "제조1-3파트(G)",
-      "tbrtot": "6.0",
+      "tbrtot": "3.0",
       "dept": "985",
       "pcrtot": "0.0"
     },
@@ -92,40 +92,104 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "25.0",
+      "pcraa": "26.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "25.0"
+      "pcrtot": "26.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "14.0",
+      "pcraa": "8.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "14.0"
+      "pcrtot": "8.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "986",
-      "tbrbb": "0",
+      "tbraa": "1112",
+      "tbrbb": "6",
       "tbrcc": "0",
-      "pcraa": "10502",
-      "pcrbb": "0",
+      "pcraa": "11888",
+      "pcrbb": "121",
       "pcrcc": "0",
-      "tbrtotal": "986",
-      "pcrtotal": "10502"
+      "tbrtotal": "1118",
+      "pcrtotal": "12009"
     }
   ],
-  "qaas250_rows": []
+  "qaas250_rows": [
+    {
+      "b02rem": "",
+      "itdsc": "KH 195/65 R15 04LHS523V",
+      "itbcd": "5890",
+      "itchk": "",
+      "bfrcod": "B05",
+      "bfrsno": "13A03078C",
+      "b02day": "20261214"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 195/65 R15 04LHS523V",
+      "itbcd": "5890",
+      "itchk": "",
+      "bfrcod": "B05",
+      "bfrsno": "13A03073C",
+      "b02day": "20261214"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 235/55 R17 XLLPS723Y",
+      "itbcd": "6368",
+      "itchk": "",
+      "bfrcod": "T03",
+      "bfrsno": "13E10137D",
+      "b02day": "20261214"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 205/50 R17 XLLPS723Y",
+      "itbcd": "6309",
+      "itchk": "",
+      "bfrcod": "T03",
+      "bfrsno": "13D03180C",
+      "b02day": "20261214"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 195/55 R16 XLLPS71EE",
+      "itbcd": "5940",
+      "itchk": "",
+      "bfrcod": "F06",
+      "bfrsno": "05D08057D",
+      "b02day": "20261214"
+    },
+    {
+      "b02rem": "205/60R16 ha32",
+      "itdsc": "KH 195/55 R16 XLLPS71EE",
+      "itbcd": "5940",
+      "itchk": "",
+      "bfrcod": "E03",
+      "bfrsno": "05D08053D",
+      "b02day": "20261214"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 195/65 R15 04LHS523V",
+      "itbcd": "5890",
+      "itchk": "",
+      "bfrcod": "B05",
+      "bfrsno": "13A03028C",
+      "b02day": "20261214"
+    }
+  ]
 }
