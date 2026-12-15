@@ -1,15 +1,28 @@
 {
   "kind": "defect_3-2",
   "date": "20261215",
-  "generated_at": "2026-12-15 10:05:06",
+  "generated_at": "2026-12-15 11:05:17",
   "summary": {
-    "qaas560_rows": 6,
-    "qaas250_rows": 0,
-    "dept993_pcrtot": 6.0,
-    "pcr_total_all_parts": 30.0,
+    "qaas560_rows": 7,
+    "qaas250_rows": 2,
+    "dept993_pcrtot": 7.0,
+    "pcr_total_all_parts": 37.0,
     "tbr_total_all_parts": 1.0
   },
   "qaas560_rows": [
+    {
+      "tbraa": "0.0",
+      "tbrbb": "0.0",
+      "tbrcc": "0.0",
+      "pcraa": "1.0",
+      "pcrbb": "0.0",
+      "pcrcc": "0.0",
+      "pl07": "0",
+      "deptn": "원동파트(G)",
+      "tbrtot": "0.0",
+      "dept": "962",
+      "pcrtot": "1.0"
+    },
     {
       "tbraa": "1.0",
       "tbrbb": "0.0",
@@ -27,14 +40,14 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "6.0",
+      "pcraa": "7.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "16",
       "deptn": "제조2-1파트(G)",
       "tbrtot": "0.0",
       "dept": "991",
-      "pcrtot": "6.0"
+      "pcrtot": "7.0"
     },
     {
       "tbraa": "0.0",
@@ -66,40 +79,59 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "6.0",
+      "pcraa": "7.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "6.0"
+      "pcrtot": "7.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "6.0",
+      "pcraa": "10.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "6.0"
+      "pcrtot": "10.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "405",
+      "tbraa": "539",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "4363",
+      "pcraa": "5788",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "405",
-      "pcrtotal": "4363"
+      "tbrtotal": "539",
+      "pcrtotal": "5788"
     }
   ],
-  "qaas250_rows": []
+  "qaas250_rows": [
+    {
+      "b02rem": "",
+      "itdsc": "KH 215/55 R17 XLLHS523W",
+      "itbcd": "6636",
+      "itchk": "",
+      "bfrcod": "I04",
+      "bfrsno": "14A02115D",
+      "b02day": "20261215"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 215/55 R17 XLLHS523W",
+      "itbcd": "6636",
+      "itchk": "",
+      "bfrcod": "I04",
+      "bfrsno": "14A02113D",
+      "b02day": "20261215"
+    }
+  ]
 }
