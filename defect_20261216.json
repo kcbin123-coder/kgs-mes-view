@@ -1,13 +1,13 @@
 {
   "kind": "defect_3-2",
   "date": "20261216",
-  "generated_at": "2026-12-16 17:05:09",
+  "generated_at": "2026-12-16 18:05:07",
   "summary": {
     "qaas560_rows": 6,
     "qaas250_rows": 8,
-    "dept993_pcrtot": 22.0,
-    "pcr_total_all_parts": 51.0,
-    "tbr_total_all_parts": 2.0
+    "dept993_pcrtot": 29.0,
+    "pcr_total_all_parts": 60.0,
+    "tbr_total_all_parts": 3.0
   },
   "qaas560_rows": [
     {
@@ -25,14 +25,14 @@
     },
     {
       "tbraa": "2.0",
-      "tbrbb": "0.0",
+      "tbrbb": "1.0",
       "tbrcc": "0.0",
       "pcraa": "0.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "4",
       "deptn": "제조1-3파트(G)",
-      "tbrtot": "2.0",
+      "tbrtot": "3.0",
       "dept": "985",
       "pcrtot": "0.0"
     },
@@ -54,51 +54,51 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "14.0",
-      "pcrbb": "2.0",
+      "pcrbb": "3.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-1파트(G)",
       "tbrtot": "0.0",
       "dept": "992",
-      "pcrtot": "16.0"
+      "pcrtot": "17.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "21.0",
-      "pcrbb": "1.0",
+      "pcrbb": "8.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "22.0"
+      "pcrtot": "29.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "9.0",
-      "pcrbb": "0.0",
+      "pcrbb": "1.0",
       "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "9.0"
+      "pcrtot": "10.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1016",
-      "tbrbb": "6",
+      "tbrbb": "132",
       "tbrcc": "0",
       "pcraa": "7832",
-      "pcrbb": "424",
+      "pcrbb": "1830",
       "pcrcc": "0",
-      "tbrtotal": "1022",
-      "pcrtotal": "8256"
+      "tbrtotal": "1148",
+      "pcrtotal": "9662"
     }
   ],
   "qaas250_rows": [
