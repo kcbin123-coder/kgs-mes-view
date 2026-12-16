@@ -1,12 +1,12 @@
 {
   "kind": "defect_3-2",
   "date": "20261216",
-  "generated_at": "2026-12-16 10:05:08",
+  "generated_at": "2026-12-16 11:05:10",
   "summary": {
     "qaas560_rows": 6,
-    "qaas250_rows": 0,
-    "dept993_pcrtot": 18.0,
-    "pcr_total_all_parts": 37.0,
+    "qaas250_rows": 8,
+    "dept993_pcrtot": 20.0,
+    "pcr_total_all_parts": 41.0,
     "tbr_total_all_parts": 3.0
   },
   "qaas560_rows": [
@@ -40,66 +40,139 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "1.0",
+      "pcraa": "2.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "16",
       "deptn": "제조2-1파트(G)",
       "tbrtot": "0.0",
       "dept": "991",
-      "pcrtot": "1.0"
+      "pcrtot": "2.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "7.0",
+      "pcraa": "12.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-1파트(G)",
       "tbrtot": "0.0",
       "dept": "992",
-      "pcrtot": "7.0"
+      "pcrtot": "12.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "18.0",
+      "pcraa": "20.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "18.0"
+      "pcrtot": "20.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "10.0",
+      "pcraa": "6.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "10.0"
+      "pcrtot": "6.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "428",
+      "tbraa": "578",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "4323",
+      "pcraa": "5642",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "428",
-      "pcrtotal": "4323"
+      "tbrtotal": "578",
+      "pcrtotal": "5642"
     }
   ],
-  "qaas250_rows": []
+  "qaas250_rows": [
+    {
+      "b02rem": "",
+      "itdsc": "KH 225/50 R18 04LHS52VV",
+      "itbcd": "6185",
+      "itchk": "",
+      "bfrcod": "B02",
+      "bfrsno": "15B07089B",
+      "b02day": "20261216"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 225/50 R18 04LHS52VV",
+      "itbcd": "6185",
+      "itchk": "",
+      "bfrcod": "B08",
+      "bfrsno": "15B07088B",
+      "b02day": "20261216"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 225/50 R18 04LHS52VV",
+      "itbcd": "6185",
+      "itchk": "",
+      "bfrcod": "B02",
+      "bfrsno": "15B07070B",
+      "b02day": "20261216"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 225/50 R18 04LHS52VV",
+      "itbcd": "6185",
+      "itchk": "",
+      "bfrcod": "B02",
+      "bfrsno": "15B07047B",
+      "b02day": "20261216"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 215/55 R18 04LPS71H7",
+      "itbcd": "6668",
+      "itchk": "",
+      "bfrcod": "B02",
+      "bfrsno": "15A12197A",
+      "b02day": "20261216"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 225/50 R18 04LHS52VV",
+      "itbcd": "6185",
+      "itchk": "",
+      "bfrcod": "B02",
+      "bfrsno": "15B07140B",
+      "b02day": "20261216"
+    },
+    {
+      "b02rem": "T/D",
+      "itdsc": "KH 215/45 R17 XLLPS71V6",
+      "itbcd": "5701",
+      "itchk": "",
+      "bfrcod": "E04",
+      "bfrsno": "15B09263B",
+      "b02day": "20261216"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 225/50 R18 04LHS52VV",
+      "itbcd": "6185",
+      "itchk": "",
+      "bfrcod": "B02",
+      "bfrsno": "15B07224B",
+      "b02day": "20261216"
+    }
+  ]
 }
