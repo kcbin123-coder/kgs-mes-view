@@ -1,13 +1,13 @@
 {
   "kind": "defect_3-2",
   "date": "20261217",
-  "generated_at": "2026-12-17 16:05:06",
+  "generated_at": "2026-12-17 17:05:10",
   "summary": {
     "qaas560_rows": 7,
-    "qaas250_rows": 9,
+    "qaas250_rows": 13,
     "dept993_pcrtot": 20.0,
-    "pcr_total_all_parts": 83.0,
-    "tbr_total_all_parts": 2.0
+    "pcr_total_all_parts": 82.0,
+    "tbr_total_all_parts": 6.0
   },
   "qaas560_rows": [
     {
@@ -25,14 +25,14 @@
     },
     {
       "tbraa": "2.0",
-      "tbrbb": "0.0",
+      "tbrbb": "4.0",
       "tbrcc": "0.0",
       "pcraa": "0.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "4",
       "deptn": "제조1-3파트(G)",
-      "tbrtot": "2.0",
+      "tbrtot": "6.0",
       "dept": "985",
       "pcrtot": "0.0"
     },
@@ -40,8 +40,8 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "7.0",
-      "pcrbb": "2.0",
+      "pcraa": "5.0",
+      "pcrbb": "4.0",
       "pcrcc": "0.0",
       "pl07": "16",
       "deptn": "제조2-1파트(G)",
@@ -66,14 +66,14 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "27.0",
-      "pcrbb": "0.0",
+      "pcraa": "25.0",
+      "pcrbb": "1.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-1파트(G)",
       "tbrtot": "0.0",
       "dept": "992",
-      "pcrtot": "27.0"
+      "pcrtot": "26.0"
     },
     {
       "tbraa": "0.0",
@@ -105,13 +105,13 @@
   "qaas560_dsOutput1": [
     {
       "tbraa": "1166",
-      "tbrbb": "126",
+      "tbrbb": "250",
       "tbrcc": "0",
       "pcraa": "11716",
-      "pcrbb": "1571",
+      "pcrbb": "2964",
       "pcrcc": "0",
-      "tbrtotal": "1292",
-      "pcrtotal": "13287"
+      "tbrtotal": "1416",
+      "pcrtotal": "14680"
     }
   ],
   "qaas250_rows": [
@@ -194,6 +194,42 @@
       "itchk": "",
       "bfrcod": "T03",
       "bfrsno": "15E05123B",
+      "b02day": "20261217"
+    },
+    {
+      "b02rem": "바코드 이물",
+      "itdsc": "KH 235/45 R17 XLLPS723Y",
+      "itbcd": "6046",
+      "itchk": "",
+      "bfrcod": "E26",
+      "bfrsno": "16A06057C",
+      "b02day": "20261217"
+    },
+    {
+      "b02rem": "바코드 이물",
+      "itdsc": "KH 235/45 R17 XLLPS723Y",
+      "itbcd": "6046",
+      "itchk": "",
+      "bfrcod": "E26",
+      "bfrsno": "15A06149B",
+      "b02day": "20261217"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 245/45 R19 XLLTA923K",
+      "itbcd": "6002",
+      "itchk": "",
+      "bfrcod": "E32",
+      "bfrsno": "16C04072A",
+      "b02day": "20261217"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 235/45 R19 XLLTA91H3",
+      "itbcd": "6058",
+      "itchk": "",
+      "bfrcod": "E32",
+      "bfrsno": "16C03325B",
       "b02day": "20261217"
     }
   ]
