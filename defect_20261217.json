@@ -1,13 +1,13 @@
 {
   "kind": "defect_3-2",
   "date": "20261217",
-  "generated_at": "2026-12-17 14:05:07",
+  "generated_at": "2026-12-17 15:05:08",
   "summary": {
-    "qaas560_rows": 7,
-    "qaas250_rows": 0,
+    "qaas560_rows": 6,
+    "qaas250_rows": 9,
     "dept993_pcrtot": 17.0,
-    "pcr_total_all_parts": 78.0,
-    "tbr_total_all_parts": 3.0
+    "pcr_total_all_parts": 75.0,
+    "tbr_total_all_parts": 2.0
   },
   "qaas560_rows": [
     {
@@ -24,7 +24,7 @@
       "pcrtot": "1.0"
     },
     {
-      "tbraa": "3.0",
+      "tbraa": "2.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "0.0",
@@ -32,7 +32,7 @@
       "pcrcc": "0.0",
       "pl07": "4",
       "deptn": "제조1-3파트(G)",
-      "tbrtot": "3.0",
+      "tbrtot": "2.0",
       "dept": "985",
       "pcrtot": "0.0"
     },
@@ -40,40 +40,27 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "6.0",
+      "pcraa": "7.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "16",
       "deptn": "제조2-1파트(G)",
       "tbrtot": "0.0",
       "dept": "991",
-      "pcrtot": "6.0"
+      "pcrtot": "7.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "1.0",
-      "pcrbb": "0.0",
-      "pcrcc": "0.0",
-      "pl07": "4",
-      "deptn": "제조2-2파트(G)",
-      "tbrtot": "0.0",
-      "dept": "990",
-      "pcrtot": "1.0"
-    },
-    {
-      "tbraa": "0.0",
-      "tbrbb": "0.0",
-      "tbrcc": "0.0",
-      "pcraa": "28.0",
+      "pcraa": "27.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-1파트(G)",
       "tbrtot": "0.0",
       "dept": "992",
-      "pcrtot": "28.0"
+      "pcrtot": "27.0"
     },
     {
       "tbraa": "0.0",
@@ -92,27 +79,109 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "25.0",
+      "pcraa": "23.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "25.0"
+      "pcrtot": "23.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "1040",
-      "tbrbb": "0",
+      "tbraa": "1166",
+      "tbrbb": "10",
       "tbrcc": "0",
-      "pcraa": "10348",
-      "pcrbb": "0",
+      "pcraa": "11716",
+      "pcrbb": "111",
       "pcrcc": "0",
-      "tbrtotal": "1040",
-      "pcrtotal": "10348"
+      "tbrtotal": "1176",
+      "pcrtotal": "11827"
     }
   ],
-  "qaas250_rows": []
+  "qaas250_rows": [
+    {
+      "b02rem": "BEAD CRACK 압",
+      "itdsc": "KH 205/60 R16 04LES31A4",
+      "itbcd": "6940",
+      "itchk": "",
+      "bfrcod": "E26",
+      "bfrsno": "16D08085B",
+      "b02day": "20261217"
+    },
+    {
+      "b02rem": "색선불량",
+      "itdsc": "KH 215/45 R17 XLLPS71V6",
+      "itbcd": "5701",
+      "itchk": "",
+      "bfrcod": "E22",
+      "bfrsno": "15B09172B",
+      "b02day": "20261217"
+    },
+    {
+      "b02rem": "BEAD CRACK 압반",
+      "itdsc": "KH 195/60 R16 XLLHA323M",
+      "itbcd": "6536",
+      "itchk": "",
+      "bfrcod": "E26",
+      "bfrsno": "16A09073B",
+      "b02day": "20261217"
+    },
+    {
+      "b02rem": "하",
+      "itdsc": "KH 205/55 R17 XLLHA323M",
+      "itbcd": "6616",
+      "itchk": "",
+      "bfrcod": "E30",
+      "bfrsno": "16A05089B",
+      "b02day": "20261217"
+    },
+    {
+      "b02rem": "S/J BARE 압",
+      "itdsc": "KH 215/55 R18 04LPS71H7",
+      "itbcd": "6668",
+      "itchk": "",
+      "bfrcod": "S09",
+      "bfrsno": "15A12415C",
+      "b02day": "20261217"
+    },
+    {
+      "b02rem": "BEAD CRACK 압",
+      "itdsc": "KH 205/60 R16 04LES31A4",
+      "itbcd": "6940",
+      "itchk": "",
+      "bfrcod": "E26",
+      "bfrsno": "16D08073B",
+      "b02day": "20261217"
+    },
+    {
+      "b02rem": "BEAD이물 하",
+      "itdsc": "KH 205/55 R16 04LHS52VV",
+      "itbcd": "5881",
+      "itchk": "",
+      "bfrcod": "E27",
+      "bfrsno": "16D06070B",
+      "b02day": "20261217"
+    },
+    {
+      "b02rem": "S/J BARE 압",
+      "itdsc": "KH 215/55 R18 04LPS71H7",
+      "itbcd": "6668",
+      "itchk": "",
+      "bfrcod": "S09",
+      "bfrsno": "15A12411C",
+      "b02day": "20261217"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 205/65 R16 04LTA31H6",
+      "itbcd": "6674",
+      "itchk": "",
+      "bfrcod": "T03",
+      "bfrsno": "15E05123B",
+      "b02day": "20261217"
+    }
+  ]
 }
