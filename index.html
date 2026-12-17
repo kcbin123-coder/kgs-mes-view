@@ -45,7 +45,7 @@
 </style>
 </head>
 <body>
-<nav style="display:flex;gap:6px;align-items:center;background:#1f3a5f;padding:9px 14px;font-size:14px;"><span style="color:#fff;font-weight:bold;background:#3f6fb5;padding:4px 12px;border-radius:4px;">불량</span><a href="scrap.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">스크랩</a><a href="personnel.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">인원</a></nav>
+<nav style="display:flex;gap:6px;align-items:center;background:#1f3a5f;padding:9px 14px;font-size:14px;"><span style="color:#fff;font-weight:bold;background:#3f6fb5;padding:4px 12px;border-radius:4px;">불량</span><a href="scrap.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">스크랩</a><a href="personnel.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">인원</a><a href="uf.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">성능추적</a></nav>
 <header>
   <h1>제조3-2파트 불량 현황</h1>
   <div class="meta">기준 날짜: <b id="baseDate">-</b> · 생성 시각: <b id="genAt">-</b></div>
@@ -59,33 +59,31 @@
 <main>
   <div class="kpis">
     <div class="kpi main"><div class="kpi-label">제조3-2 PCR 총본수</div><div class="kpi-value" id="kpi32">-</div></div>
-    <div class="kpi"><div class="kpi-label">전 파트 PCR 합계</div><div class="kpi-value" id="kpiPcr">-</div></div>
-    <div class="kpi"><div class="kpi-label">전 파트 TBR 합계</div><div class="kpi-value" id="kpiTbr">-</div></div>
-    <div class="kpi"><div class="kpi-label">삭제 상세 건수</div><div class="kpi-value" id="kpiDel">-</div></div>
+    <div class="kpi"><div class="kpi-label">제조3-2 삭제 건수</div><div class="kpi-value" id="kpiDel">-</div></div>
   </div>
 
   <section>
-    <h2>파트별 불량 현황 <span class="sub">QAAS560W · 본수</span></h2>
+    <h2>제조3-2파트 불량 현황 <span class="sub">QAAS560W · 본수</span></h2>
     <div class="tbl-wrap"><table id="partTable"></table></div>
   </section>
 
   <section>
-    <h2>불량항목별 집계 <span class="sub">삭제 상세(QAAS250W) 기준</span></h2>
+    <h2>불량항목별 집계 <span class="sub">제조3-2파트 · 삭제 상세(QAAS250W) 기준</span></h2>
     <div class="tbl-wrap"><table id="codeTable"></table></div>
   </section>
 
   <section>
-    <h2>호기별 집계 <span class="sub">삭제 상세 기준 · 성형사No로 분류</span></h2>
+    <h2>호기별 집계 <span class="sub">제조3-2파트 · 삭제 상세 기준 · 성형사No로 분류</span></h2>
     <div class="tbl-wrap"><table id="machineTable"></table></div>
   </section>
 
   <section>
-    <h2>규격별 집계 <span class="sub">삭제 상세 기준</span></h2>
+    <h2>규격별 집계 <span class="sub">제조3-2파트 · 삭제 상세 기준</span></h2>
     <div class="tbl-wrap"><table id="specTable"></table></div>
   </section>
 
   <section>
-    <h2>삭제 상세 <span class="sub">QAAS250W</span></h2>
+    <h2>삭제 상세 <span class="sub">제조3-2파트 · QAAS250W</span></h2>
     <div class="tbl-wrap"><table id="detailTable"></table></div>
   </section>
 
@@ -186,30 +184,28 @@ function render(data) {
 
   var s = data.summary || {};
   document.getElementById("kpi32").textContent = fmtNum(s.dept993_pcrtot);
-  document.getElementById("kpiPcr").textContent = fmtNum(s.pcr_total_all_parts);
-  document.getElementById("kpiTbr").textContent = fmtNum(s.tbr_total_all_parts);
-  document.getElementById("kpiDel").textContent = fmtNum(s.qaas250_rows);
 
-  var rows560 = data.qaas560_rows || [];
-  var rows250 = data.qaas250_rows || [];
+  // 이 페이지는 제조3-2파트만 표시한다: 560W는 dept 993 행만,
+  // 250W 삭제 상세는 3-2 호기 25대(성형사No 기준)만 남긴다.
+  var rows560 = (data.qaas560_rows || []).filter(function (r) { return r.dept === "993"; });
+  var rows250 = (data.qaas250_rows || []).filter(function (r) {
+    return !!MACHINES_32[machineOf(r.bfrsno)];
+  });
+  document.getElementById("kpiDel").textContent = fmtNum(rows250.length);
 
   // ---- 파트별 표 (QAAS560W) ----
   var cols = ["pcraa", "pcrbb", "pcrcc", "pcrtot", "tbraa", "tbrbb", "tbrcc", "tbrtot"];
   var html = "<thead><tr><th>파트</th><th class='num'>PCR A반</th><th class='num'>PCR B반</th>" +
     "<th class='num'>PCR C반</th><th class='num'>PCR 합계</th><th class='num'>TBR A반</th>" +
     "<th class='num'>TBR B반</th><th class='num'>TBR C반</th><th class='num'>TBR 합계</th></tr></thead><tbody>";
-  var sums = [0, 0, 0, 0, 0, 0, 0, 0];
   rows560.forEach(function (r) {
-    html += "<tr" + (r.dept === "993" ? " class='hl'" : "") + "><td>" + esc(r.deptn) + "</td>";
-    cols.forEach(function (c, i) {
+    html += "<tr class='hl'><td>" + esc(r.deptn) + "</td>";
+    cols.forEach(function (c) {
       html += "<td class='num'>" + fmtNum(r[c]) + "</td>";
-      sums[i] += Number(r[c]) || 0;
     });
     html += "</tr>";
   });
-  html += "</tbody><tfoot><tr><td>합계</td>";
-  sums.forEach(function (v) { html += "<td class='num'>" + fmtNum(v) + "</td>"; });
-  html += "</tr></tfoot>";
+  html += "</tbody>";
   document.getElementById("partTable").innerHTML =
     rows560.length ? html : "<tbody><tr><td class='empty'>데이터가 없습니다.</td></tr></tbody>";
 
@@ -226,12 +222,9 @@ function render(data) {
     total ? html : "<tbody><tr><td class='empty'>삭제 상세 데이터가 없습니다.</td></tr></tbody>";
 
   // ---- 호기별 집계 ----
-  html = "<thead><tr><th>호기</th><th class='num'>건수</th><th>구분</th></tr></thead><tbody>";
+  html = "<thead><tr><th>호기</th><th class='num'>건수</th></tr></thead><tbody>";
   countBy(rows250, function (r) { return machineOf(r.bfrsno); }).forEach(function (kv) {
-    var in32 = !!MACHINES_32[kv[0]];
-    html += "<tr><td>" + esc(kv[0] || "-") + "</td><td class='num'>" + kv[1] + "</td><td>" +
-      (in32 ? "<span class='badge'>3-2파트</span>" : "<span class='badge out'>대상 외</span>") +
-      "</td></tr>";
+    html += "<tr><td>" + esc(kv[0] || "-") + "</td><td class='num'>" + kv[1] + "</td></tr>";
   });
   html += "</tbody>";
   document.getElementById("machineTable").innerHTML =
