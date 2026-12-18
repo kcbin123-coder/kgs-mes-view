@@ -1,17 +1,17 @@
 {
   "kind": "defect_3-2",
   "date": "20261218",
-  "generated_at": "2026-12-18 13:05:11",
+  "generated_at": "2026-12-18 14:05:15",
   "summary": {
     "qaas560_rows": 6,
     "qaas250_rows": 0,
-    "dept993_pcrtot": 19.0,
-    "pcr_total_all_parts": 53.0,
-    "tbr_total_all_parts": 5.0
+    "dept993_pcrtot": 26.0,
+    "pcr_total_all_parts": 64.0,
+    "tbr_total_all_parts": 3.0
   },
   "qaas560_rows": [
     {
-      "tbraa": "5.0",
+      "tbraa": "3.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "0.0",
@@ -19,7 +19,7 @@
       "pcrcc": "0.0",
       "pl07": "4",
       "deptn": "제조1-3파트(G)",
-      "tbrtot": "5.0",
+      "tbrtot": "3.0",
       "dept": "985",
       "pcrtot": "0.0"
     },
@@ -27,14 +27,14 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "5.0",
+      "pcraa": "6.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "16",
       "deptn": "제조2-1파트(G)",
       "tbrtot": "0.0",
       "dept": "991",
-      "pcrtot": "5.0"
+      "pcrtot": "6.0"
     },
     {
       "tbraa": "0.0",
@@ -53,52 +53,52 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "11.0",
+      "pcraa": "13.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-1파트(G)",
       "tbrtot": "0.0",
       "dept": "992",
-      "pcrtot": "11.0"
+      "pcrtot": "13.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "19.0",
+      "pcraa": "26.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "19.0"
+      "pcrtot": "26.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "17.0",
+      "pcraa": "18.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "17.0"
+      "pcrtot": "18.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "841",
+      "tbraa": "987",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "8475",
+      "pcraa": "9873",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "841",
-      "pcrtotal": "8475"
+      "tbrtotal": "987",
+      "pcrtotal": "9873"
     }
   ],
   "qaas250_rows": []
