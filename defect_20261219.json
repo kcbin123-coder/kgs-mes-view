@@ -1,12 +1,12 @@
 {
   "kind": "defect_3-2",
   "date": "20261219",
-  "generated_at": "2026-12-19 09:05:10",
+  "generated_at": "2026-12-19 10:05:10",
   "summary": {
     "qaas560_rows": 5,
     "qaas250_rows": 0,
-    "dept993_pcrtot": 5.0,
-    "pcr_total_all_parts": 19.0,
+    "dept993_pcrtot": 9.0,
+    "pcr_total_all_parts": 31.0,
     "tbr_total_all_parts": 1.0
   },
   "qaas560_rows": [
@@ -27,14 +27,27 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "1.0",
+      "pcraa": "4.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "16",
       "deptn": "제조2-1파트(G)",
       "tbrtot": "0.0",
       "dept": "991",
-      "pcrtot": "1.0"
+      "pcrtot": "4.0"
+    },
+    {
+      "tbraa": "0.0",
+      "tbrbb": "0.0",
+      "tbrcc": "0.0",
+      "pcraa": "13.0",
+      "pcrbb": "0.0",
+      "pcrcc": "0.0",
+      "pl07": "25",
+      "deptn": "제조3-1파트(G)",
+      "tbrtot": "0.0",
+      "dept": "992",
+      "pcrtot": "13.0"
     },
     {
       "tbraa": "0.0",
@@ -44,9 +57,9 @@
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
-      "deptn": "제조3-1파트(G)",
+      "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
-      "dept": "992",
+      "dept": "993",
       "pcrtot": "9.0"
     },
     {
@@ -56,36 +69,23 @@
       "pcraa": "5.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
-      "pl07": "25",
-      "deptn": "제조3-2파트(G)",
-      "tbrtot": "0.0",
-      "dept": "993",
-      "pcrtot": "5.0"
-    },
-    {
-      "tbraa": "0.0",
-      "tbrbb": "0.0",
-      "tbrcc": "0.0",
-      "pcraa": "4.0",
-      "pcrbb": "0.0",
-      "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "4.0"
+      "pcrtot": "5.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "286",
+      "tbraa": "426",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "3001",
+      "pcraa": "4481",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "286",
-      "pcrtotal": "3001"
+      "tbrtotal": "426",
+      "pcrtotal": "4481"
     }
   ],
   "qaas250_rows": []
