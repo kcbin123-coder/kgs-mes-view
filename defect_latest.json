@@ -1,12 +1,12 @@
 {
   "kind": "defect_3-2",
   "date": "20261220",
-  "generated_at": "2026-12-20 08:05:15",
+  "generated_at": "2026-12-20 13:05:15",
   "summary": {
     "qaas560_rows": 4,
-    "qaas250_rows": 0,
-    "dept993_pcrtot": 3.0,
-    "pcr_total_all_parts": 11.0,
+    "qaas250_rows": 1,
+    "dept993_pcrtot": 8.0,
+    "pcr_total_all_parts": 39.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -14,66 +14,76 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "1.0",
+      "pcraa": "5.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "16",
       "deptn": "제조2-1파트(G)",
       "tbrtot": "0.0",
       "dept": "991",
-      "pcrtot": "1.0"
+      "pcrtot": "5.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "4.0",
+      "pcraa": "14.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-1파트(G)",
       "tbrtot": "0.0",
       "dept": "992",
-      "pcrtot": "4.0"
+      "pcrtot": "14.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "3.0",
+      "pcraa": "8.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "3.0"
+      "pcrtot": "8.0"
     },
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "3.0",
+      "pcraa": "12.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "32",
       "deptn": "제조3-3파트(G)",
       "tbrtot": "0.0",
       "dept": "995",
-      "pcrtot": "3.0"
+      "pcrtot": "12.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "116",
+      "tbraa": "650",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "1522",
+      "pcraa": "8726",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "116",
-      "pcrtotal": "1522"
+      "tbrtotal": "650",
+      "pcrtotal": "8726"
     }
   ],
-  "qaas250_rows": []
+  "qaas250_rows": [
+    {
+      "b02rem": "하",
+      "itdsc": "KH 185/65 R15 04LHS52H7",
+      "itbcd": "6556",
+      "itchk": "",
+      "bfrcod": "E30",
+      "bfrsno": "20D10041D",
+      "b02day": "20261220"
+    }
+  ]
 }
