@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261221",
-  "generated_at": "2026-12-22 05:05:07",
+  "generated_at": "2026-12-22 06:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 37,
-    "qaas260_rows": 50,
-    "qaas260_bon": 50.0,
-    "dept993_pcrtot": 50.0,
-    "pcr_total_all_parts": 50.0,
+    "qaas260_rows": 52,
+    "qaas260_bon": 52.0,
+    "dept993_pcrtot": 52.0,
+    "pcr_total_all_parts": 52.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "11.0",
       "pcrbb": "15.0",
-      "pcrcc": "24.0",
+      "pcrcc": "26.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "50.0"
+      "pcrtot": "52.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "823",
       "tbrbb": "736",
-      "tbrcc": "764",
+      "tbrcc": "910",
       "pcraa": "8094",
       "pcrbb": "8853",
-      "pcrcc": "9094",
-      "tbrtotal": "2323",
-      "pcrtotal": "26041"
+      "pcrcc": "10580",
+      "tbrtotal": "2469",
+      "pcrtotal": "27527"
     }
   ],
   "qaas250_rows": [
@@ -612,6 +612,30 @@
       "b02sno": "20C04337C",
       "b02sho": "C04",
       "b02rem": "바코드 이물, S/D",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261221",
+      "b02tim": "0507",
+      "b02itdsc": "AR 235/40 R18 XLLKU393E",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "21D02004D",
+      "b02sho": "D02",
+      "b02rem": "반",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261221",
+      "b02tim": "0541",
+      "b02itdsc": "KH 195/55 R16 XLLHS523V",
+      "b02cod": "T15",
+      "a06bna": "TREAD OFF CENTER",
+      "b02bon": "1",
+      "b02sno": "21E08109B",
+      "b02sho": "E08",
+      "b02rem": "",
       "deptn": "제조3-2파트(G)"
     },
     {
