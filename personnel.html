@@ -1,54 +1,168 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>제조3-2파트 인원현황</title>
 <style>
-  body { font-family: sans-serif; margin: 16px; color: #222; }
-  h1 { font-size: 20px; } h2 { font-size: 16px; margin-top: 28px; }
-  table { border-collapse: collapse; margin: 8px 0; }
-  th, td { border: 1px solid #bbb; padding: 4px 8px; font-size: 13px; }
-  th { background: #eef2ee; }
-  .meta { color: #555; font-size: 13px; }
-  .err { color: #b00; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+         background: #f1f4f8; color: #1c2733; }
+  header { background: #1f3a5f; color: #fff; padding: 16px 20px 14px; }
+  header h1 { margin: 0 0 6px; font-size: 20px; }
+  header .meta { font-size: 13px; color: #c9d6e8; margin-bottom: 10px; }
+  header .meta b { color: #fff; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; }
+  .controls input[type="date"] { padding: 5px 8px; border: 1px solid #9db2cc; border-radius: 4px; font-size: 13px; }
+  .controls button { padding: 6px 14px; border: 0; border-radius: 4px; background: #3f6fb5; color: #fff;
+                     font-size: 13px; cursor: pointer; }
+  .controls .msg { color: #ffd479; font-size: 13px; }
+  main { max-width: 1080px; margin: 0 auto; padding: 16px 14px 30px; }
+  section { background: #fff; border: 1px solid #d7dee8; border-radius: 8px;
+            padding: 14px 16px; margin-bottom: 16px; }
+  section h2 { margin: 0 0 10px; font-size: 15px; color: #1f3a5f; }
+  section h2 .sub { font-size: 12px; color: #7a8a9e; font-weight: 400; }
+  section h3 { margin: 14px 0 6px; font-size: 14px; color: #1f3a5f; }
+  .tbl-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border: 1px solid #dde3ec; padding: 6px 8px; text-align: left; white-space: nowrap; }
+  th { background: #eef2f7; color: #33475e; font-weight: 600; }
+  td.num, th.num { text-align: right; }
+  td.names { white-space: normal; line-height: 1.6; }
+  tbody tr:nth-child(even) { background: #f8fafc; }
+  td.short { color: #b3261e; font-weight: 700; }
+  .empty { color: #8a99ac; font-size: 13px; padding: 8px 0; }
+  footer.note { font-size: 12px; color: #7a8a9e; line-height: 1.6; }
 </style>
 </head>
 <body>
 <nav style="display:flex;gap:6px;align-items:center;background:#1f3a5f;padding:9px 14px;font-size:14px;"><a href="index.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">불량</a><a href="scrap.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">스크랩</a><span style="color:#fff;font-weight:bold;background:#3f6fb5;padding:4px 12px;border-radius:4px;">인원</span><a href="uf.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">성능추적</a></nav>
-<h1>제조3-2파트(G) 인원현황 (GER3150W · GER3180W)</h1>
-<p class="meta">기준 시각: <span id="gen">-</span> · 날짜: <span id="date">-</span></p>
-<p id="err" class="err"></p>
-<p class="meta">주의: 이 페이지에는 투입명단(이름)이 포함될 수 있습니다. 공개 범위를 확인하고 사용하세요.</p>
+<header>
+  <h1>제조3-2파트 인원현황</h1>
+  <div class="meta">기준 날짜: <b id="baseDate">-</b> · 생성 시각: <b id="genAt">-</b></div>
+  <div class="controls">
+    <label>날짜 <input type="date" id="dateInput"></label>
+    <button id="loadDateBtn" type="button">조회</button>
+    <button id="loadLatestBtn" type="button">최신 보기</button>
+    <span id="msg" class="msg"></span>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>일 투입인원 현황 <span class="sub">제조3-2파트 · 교대별 · 필요 인원 33명 기준</span></h2>
+    <div class="tbl-wrap"><table id="shiftTable"></table></div>
+  </section>
 
-<h2>GER3150W 원본 행</h2>
-<div id="ger3150"></div>
+  <section>
+    <h2>교대별 명단 <span class="sub">휴근·잔업·조출·년차 등</span></h2>
+    <div id="roster"></div>
+  </section>
 
-<h2>GER3180W 교대별 투입명단</h2>
-<div id="ger3180"></div>
+  <footer class="note">
+    전반 = 현재원 + 앞 교대 잔업, 후반 = 현재원 + 뒷 교대 조출로 계산합니다.
+    부족은 필요 인원 33명에서 전반·후반을 뺀 값입니다. 현재원에는 휴근이 이미 포함돼 있습니다.
+    날짜를 고르면 그날 투입인원 현황을 볼 수 있습니다.
+  </footer>
+</main>
 
 <script>
-function tableFromRows(list) {
-  if (!list || !list.length) return '<p>데이터 없음</p>';
-  var keys = Object.keys(list[0]);
-  var h = '<table><tr>' + keys.map(function(k){ return '<th>' + k + '</th>'; }).join('') + '</tr>';
-  list.forEach(function(r){
-    h += '<tr>' + keys.map(function(k){ return '<td>' + (r[k]==null?'':r[k]) + '</td>'; }).join('') + '</tr>';
-  });
-  return h + '</table>';
+"use strict";
+
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
 }
-fetch('personnel_latest.json?t=' + Date.now()).then(function(r){ return r.json(); }).then(function(d){
-  document.getElementById('gen').textContent = d.generated_at || '-';
-  document.getElementById('date').textContent = d.date || '-';
-  document.getElementById('ger3150').innerHTML = tableFromRows(d.ger3150_rows);
-  var names = {'1':'오전','2':'오후','3':'야간'};
-  var h = '';
-  ['1','2','3'].forEach(function(s){
-    var list = (d.ger3180_by_shift||{})[s];
-    h += '<h3>' + s + '교대 (' + (names[s]||'') + ') - ' + (list ? list.length : 0) + '행</h3>' + tableFromRows(list);
+function num(v) {
+  var n = Number(v);
+  return isNaN(n) ? 0 : n;
+}
+function fmt(v) {
+  var n = num(v);
+  return Number.isInteger(n) ? String(n) : String(Math.round(n * 10) / 10);
+}
+function fmtDate(s) {
+  s = String(s || "");
+  return s.length === 8 ? s.slice(0, 4) + "-" + s.slice(4, 6) + "-" + s.slice(6, 8) : s;
+}
+function setMsg(t) { document.getElementById("msg").textContent = t || ""; }
+
+var SHIFT_NAME = { "1": "오전", "2": "오후", "3": "야간" };
+
+function render(data) {
+  document.getElementById("baseDate").textContent = fmtDate(data.date);
+  document.getElementById("genAt").textContent = data.generated_at || "-";
+  if (data.date) document.getElementById("dateInput").value = fmtDate(data.date);
+
+  var r = (data.ger3150_rows || [])[0] || {};
+  // 접미사 2 = 제조3-2파트(4파트), 마지막 숫자 1/2/3 = 오전/오후/야간
+  function f(prefix, shift) { return num(r[prefix + "2" + shift]); }
+
+  var html = "<thead><tr><th>교대</th><th>조</th><th class='num'>현재원</th>" +
+    "<th class='num'>전반</th><th class='num'>후반</th><th class='num'>부족(전반)</th>" +
+    "<th class='num'>부족(후반)</th><th class='num'>휴근</th><th class='num'>잔업</th>" +
+    "<th class='num'>조출</th><th class='num'>년차</th><th class='num'>반차</th>" +
+    "<th class='num'>유휴</th><th class='num'>산재공상</th></tr></thead><tbody>";
+  ["1", "2", "3"].forEach(function (s) {
+    var prev = s === "1" ? "3" : String(Number(s) - 1);
+    var next = s === "3" ? "1" : String(Number(s) + 1);
+    var now = f("nowp", s);
+    var first = now + f("etwp", prev);   // 전반: 앞 교대 잔업
+    var second = now + f("earp", next);  // 후반: 뒷 교대 조출
+    var short1 = Math.max(0, 33 - first);
+    var short2 = Math.max(0, 33 - second);
+    html += "<tr><td>" + SHIFT_NAME[s] + "</td><td>" + esc(r["gswork" + s] || "-") + "조</td>" +
+      "<td class='num'>" + fmt(now) + "</td><td class='num'>" + fmt(first) +
+      "</td><td class='num'>" + fmt(second) + "</td>" +
+      "<td class='num" + (short1 > 0 ? " short" : "") + "'>" + fmt(short1) + "</td>" +
+      "<td class='num" + (short2 > 0 ? " short" : "") + "'>" + fmt(short2) + "</td>" +
+      "<td class='num'>" + fmt(f("holp", s)) + "</td><td class='num'>" + fmt(f("etwp", s)) +
+      "</td><td class='num'>" + fmt(f("earp", s)) + "</td><td class='num'>" + fmt(f("yerp", s)) +
+      "</td><td class='num'>" + fmt(num(r["ban22" + s])) + "</td><td class='num'>" +
+      fmt(f("uhu", s)) + "</td><td class='num'>" + fmt(f("nwrk", s)) + "</td></tr>";
   });
-  document.getElementById('ger3180').innerHTML = h;
-}).catch(function(e){ document.getElementById('err').textContent = 'personnel_latest.json을 읽지 못했습니다: ' + e; });
+  html += "</tbody>";
+  document.getElementById("shiftTable").innerHTML = html;
+
+  var out = "";
+  ["1", "2", "3"].forEach(function (s) {
+    var list = ((data.ger3180_by_shift || {})[s] || []).filter(function (x) {
+      return num(x.gwcnt) > 0;
+    });
+    out += "<h3>" + SHIFT_NAME[s] + " (" + esc(r["gswork" + s] || "-") + "조)</h3>";
+    if (!list.length) { out += "<p class='empty'>명단이 없습니다.</p>"; return; }
+    out += "<div class='tbl-wrap'><table><thead><tr><th>구분</th><th class='num'>인원</th><th>명단</th></tr></thead><tbody>";
+    list.forEach(function (x) {
+      out += "<tr><td>" + esc(String(x.gwgubnstr || "").replace(/\s+/g, "")) +
+        "</td><td class='num'>" + fmt(x.gwcnt) + "</td><td class='names'>" +
+        esc(String(x.gwname || "").trim().split(/\s+/).join(", ")) + "</td></tr>";
+    });
+    out += "</tbody></table></div>";
+  });
+  document.getElementById("roster").innerHTML = out;
+}
+
+function load(file) {
+  setMsg("불러오는 중...");
+  fetch(file, { cache: "no-store" })
+    .then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    })
+    .then(function (data) { render(data); setMsg(""); })
+    .catch(function () { setMsg("해당 날짜 데이터가 없습니다."); });
+}
+
+document.getElementById("loadLatestBtn").addEventListener("click", function () {
+  load("personnel_latest.json");
+});
+document.getElementById("loadDateBtn").addEventListener("click", function () {
+  var v = document.getElementById("dateInput").value;
+  if (!v) { setMsg("날짜를 선택하세요."); return; }
+  load("personnel_" + v.replace(/-/g, "") + ".json");
+});
+
+load("personnel_latest.json");
 </script>
 </body>
 </html>

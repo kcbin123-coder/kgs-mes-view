@@ -68,23 +68,28 @@
   </section>
 
   <section>
-    <h2>불량항목별 집계 <span class="sub">제조3-2파트 · 삭제 상세(QAAS250W) 기준</span></h2>
+    <h2>불량항목별 집계 <span class="sub">제조3-2파트 · 미삭제 상세(QAAS260W) 기준</span></h2>
     <div class="tbl-wrap"><table id="codeTable"></table></div>
   </section>
 
   <section>
-    <h2>호기별 집계 <span class="sub">제조3-2파트 · 삭제 상세 기준 · 성형사No로 분류</span></h2>
+    <h2>호기별 집계 <span class="sub">제조3-2파트 · 미삭제 상세 기준 · 성형호기</span></h2>
     <div class="tbl-wrap"><table id="machineTable"></table></div>
   </section>
 
   <section>
-    <h2>조별 집계 <span class="sub">제조3-2파트 · 삭제 상세 기준 · 만든일+조 근무표로 교대 계산</span></h2>
+    <h2>조별 집계 <span class="sub">제조3-2파트 · 미삭제 상세 기준 · 만든일+조 근무표로 교대 계산</span></h2>
     <div class="tbl-wrap"><table id="teamTable"></table></div>
   </section>
 
   <section>
-    <h2>규격별 집계 <span class="sub">제조3-2파트 · 삭제 상세 기준</span></h2>
+    <h2>규격별 집계 <span class="sub">제조3-2파트 · 미삭제 상세 기준</span></h2>
     <div class="tbl-wrap"><table id="specTable"></table></div>
+  </section>
+
+  <section>
+    <h2>미삭제 상세 <span class="sub">제조3-2파트 · QAAS260W · 부서+성형호기 기준</span></h2>
+    <div class="tbl-wrap"><table id="bulTable"></table></div>
   </section>
 
   <section>
@@ -93,7 +98,7 @@
   </section>
 
   <footer class="note">
-    데이터 출처: QAAS560W(파트별 불량 집계), QAAS250W(삭제 상세). 제조3-2파트는 PCR만 있고 TBR은 없습니다.
+    데이터 출처: QAAS560W(파트별 불량 집계), QAAS260W(미삭제 상세, 부서+성형호기 기준), QAAS250W(삭제 상세). 제조3-2파트는 PCR만 있고 TBR은 없습니다.
     날짜는 가동일 기준(오전 7시~다음날 오전 6시 59분 59초)입니다. 호기는 성형사No의 3~5자리로 분류하고,
     18C04121B는 실제 호기인 D04로 표기합니다. 제조3-2파트 호기 25대: C02·C03·C04·C05, D01~D12, E01·E04~E11.
   </footer>
@@ -190,10 +195,10 @@ function shiftOfTeam(dateObj, team) {
 // 성형사No 앞 2자리 = 만든 날의 일. 삭제일(b02day) 이하에서 그 일자에
 // 맞는 가장 최근 날짜를 만든일(가동일)로 보고, 조 근무표로 교대를 정한다.
 function shiftOfRow(r) {
-  var sno = String(r.bfrsno || "");
+  var sno = String(r.sno || r.bfrsno || "");
   var team = teamOf(sno);
   var madeDay = parseInt(sno.substring(0, 2), 10);
-  var del = String(r.b02day || "");
+  var del = String(r.day || r.b02day || "");
   if (!team || isNaN(madeDay) || del.length !== 8) return "";
   var base = new Date(Date.UTC(+del.slice(0, 4), +del.slice(4, 6) - 1,
     +del.slice(6, 8)));
@@ -208,7 +213,7 @@ function countBy(rows, keyfn) {
   var map = {};
   rows.forEach(function (r) {
     var k = keyfn(r);
-    map[k] = (map[k] || 0) + 1;
+    map[k] = (map[k] || 0) + (Number(r.bon) || 1);
   });
   return Object.keys(map).map(function (k) { return [k, map[k]]; })
     .sort(function (a, b) { return b[1] - a[1] || (a[0] < b[0] ? -1 : 1); });
@@ -235,6 +240,22 @@ function render(data) {
   });
   document.getElementById("kpiDel").textContent = fmtNum(rows250.length);
 
+  // 집계 기준 행: 미삭제 상세(QAAS260W)가 있으면 그걸 쓰고,
+  // 없는 구파일은 삭제 상세로 대신한다.
+  var rows260 = (data.qaas260_rows || []).filter(function (r) {
+    return r.deptn === "제조3-2파트(G)" &&
+      (!!MACHINES_32[r.b02sho] || !!MACHINES_32[machineOf(r.b02sno)]);
+  });
+  var agg = rows260.length ? rows260.map(function (r) {
+    return { cod: r.b02cod || "", name: r.a06bna || "", spec: r.b02itdsc || "",
+             sno: r.b02sno || "", machine: r.b02sho || machineOf(r.b02sno),
+             bon: Number(r.b02bon) || 1, day: r.b02day || "" };
+  }) : rows250.map(function (r) {
+    return { cod: r.bfrcod || "", name: "", spec: r.itdsc || "",
+             sno: r.bfrsno || "", machine: machineOf(r.bfrsno),
+             bon: 1, day: r.b02day || "" };
+  });
+
   // ---- 파트별 표 (QAAS560W) ----
   // 제조3-2파트는 PCR만 있고 TBR은 없다.
   var cols = ["pcraa", "pcrbb", "pcrcc", "pcrtot"];
@@ -252,10 +273,16 @@ function render(data) {
     rows560.length ? html : "<tbody><tr><td class='empty'>데이터가 없습니다.</td></tr></tbody>";
 
   // ---- 불량항목별 집계 ----
-  var total = rows250.length;
+  var total = agg.reduce(function (a, r) { return a + (Number(r.bon) || 1); }, 0);
   html = "<thead><tr><th>불량코드</th><th>불량명</th><th class='num'>건수</th><th class='num'>비율</th></tr></thead><tbody>";
-  countBy(rows250, function (r) { return r.bfrcod || ""; }).forEach(function (kv) {
-    html += "<tr><td>" + esc(kv[0]) + "</td><td>" + esc(codeName(kv[0])) + "</td>" +
+  countBy(agg, function (r) { return r.cod || ""; }).forEach(function (kv) {
+    var nm = codeName(kv[0]);
+    if (nm === "미확인") {
+      for (var i = 0; i < agg.length; i++) {
+        if (agg[i].cod === kv[0] && agg[i].name) { nm = agg[i].name; break; }
+      }
+    }
+    html += "<tr><td>" + esc(kv[0]) + "</td><td>" + esc(nm) + "</td>" +
       "<td class='num'>" + kv[1] + "</td><td class='num'>" +
       (total ? (kv[1] / total * 100).toFixed(1) + "%" : "-") + "</td></tr>";
   });
@@ -265,7 +292,7 @@ function render(data) {
 
   // ---- 호기별 집계 ----
   html = "<thead><tr><th>호기</th><th class='num'>건수</th></tr></thead><tbody>";
-  countBy(rows250, function (r) { return machineOf(r.bfrsno); }).forEach(function (kv) {
+  countBy(agg, function (r) { return r.machine; }).forEach(function (kv) {
     html += "<tr><td>" + esc(kv[0] || "-") + "</td><td class='num'>" + kv[1] + "</td></tr>";
   });
   html += "</tbody>";
@@ -277,12 +304,13 @@ function render(data) {
   ["A", "B", "C", "D"].forEach(function (t) {
     teamCounts[t] = { "오전": 0, "오후": 0, "야간": 0, "휴무": 0, "합계": 0 };
   });
-  rows250.forEach(function (r) {
-    var t = teamOf(r.bfrsno);
+  agg.forEach(function (r) {
+    var t = teamOf(r.sno);
     if (!teamCounts[t]) return;
     var sh = shiftOfRow(r);
-    if (teamCounts[t].hasOwnProperty(sh)) teamCounts[t][sh] += 1;
-    teamCounts[t]["합계"] += 1;
+    var w = Number(r.bon) || 1;
+    if (teamCounts[t].hasOwnProperty(sh)) teamCounts[t][sh] += w;
+    teamCounts[t]["합계"] += w;
   });
   html = "<thead><tr><th>조</th><th class='num'>오전</th><th class='num'>오후</th>" +
     "<th class='num'>야간</th><th class='num'>휴무</th><th class='num'>합계</th></tr></thead><tbody>";
@@ -298,12 +326,27 @@ function render(data) {
 
   // ---- 규격별 집계 ----
   html = "<thead><tr><th>규격</th><th class='num'>건수</th></tr></thead><tbody>";
-  countBy(rows250, function (r) { return r.itdsc || ""; }).forEach(function (kv) {
+  countBy(agg, function (r) { return r.spec || ""; }).forEach(function (kv) {
     html += "<tr><td>" + esc(kv[0]) + "</td><td class='num'>" + kv[1] + "</td></tr>";
   });
   html += "</tbody>";
   document.getElementById("specTable").innerHTML =
     total ? html : "<tbody><tr><td class='empty'>삭제 상세 데이터가 없습니다.</td></tr></tbody>";
+
+  // ---- 미삭제 상세 ----
+  html = "<thead><tr><th>일자</th><th>시각</th><th>규격</th><th>호기</th><th>조</th><th>교대</th><th>불량</th>" +
+    "<th>성형사No</th><th>비고</th></tr></thead><tbody>";
+  rows260.forEach(function (r) {
+    var norm = { sno: r.b02sno || "", day: r.b02day || "" };
+    html += "<tr><td>" + esc(fmtDate(r.b02day)) + "</td><td>" + esc(r.b02tim) + "</td><td>" +
+      esc(r.b02itdsc) + "</td><td>" + esc(r.b02sho || machineOf(r.b02sno)) + "</td><td>" +
+      esc(teamOf(r.b02sno)) + "</td><td>" + esc(shiftOfRow(norm)) + "</td><td>" +
+      esc((r.b02cod || "") + " " + (r.a06bna || codeName(r.b02cod || ""))) + "</td><td>" +
+      esc(r.b02sno) + "</td><td>" + esc(r.b02rem) + "</td></tr>";
+  });
+  html += "</tbody>";
+  document.getElementById("bulTable").innerHTML =
+    rows260.length ? html : "<tbody><tr><td class='empty'>미삭제 상세 데이터가 없습니다.</td></tr></tbody>";
 
   // ---- 삭제 상세 ----
   html = "<thead><tr><th>삭제일자</th><th>규격</th><th>호기</th><th>조</th><th>교대</th><th>불량</th>" +
