@@ -1,228 +1,42 @@
 {
   "kind": "defect_3-2",
   "date": "20261220",
-  "generated_at": "2026-12-20 22:28:17",
+  "generated_at": "2026-12-21 14:25:45",
   "summary": {
-    "qaas560_rows": 7,
-    "qaas250_rows": 29,
-    "dept993_pcrtot": 18.0,
-    "pcr_total_all_parts": 82.0,
-    "tbr_total_all_parts": 5.0
+    "qaas560_rows": 1,
+    "qaas250_rows": 6,
+    "dept993_pcrtot": 34.0,
+    "pcr_total_all_parts": 34.0,
+    "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
     {
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "0.0",
-      "pcrbb": "1.0",
-      "pcrcc": "0.0",
-      "pl07": "2",
-      "deptn": "제조1-1파트(G)",
-      "tbrtot": "0.0",
-      "dept": "980",
-      "pcrtot": "1.0"
-    },
-    {
-      "tbraa": "0.0",
-      "tbrbb": "5.0",
-      "tbrcc": "0.0",
-      "pcraa": "0.0",
-      "pcrbb": "0.0",
-      "pcrcc": "0.0",
-      "pl07": "4",
-      "deptn": "제조1-3파트(G)",
-      "tbrtot": "5.0",
-      "dept": "985",
-      "pcrtot": "0.0"
-    },
-    {
-      "tbraa": "0.0",
-      "tbrbb": "0.0",
-      "tbrcc": "0.0",
-      "pcraa": "6.0",
-      "pcrbb": "11.0",
-      "pcrcc": "0.0",
-      "pl07": "16",
-      "deptn": "제조2-1파트(G)",
-      "tbrtot": "0.0",
-      "dept": "991",
-      "pcrtot": "17.0"
-    },
-    {
-      "tbraa": "0.0",
-      "tbrbb": "0.0",
-      "tbrcc": "0.0",
-      "pcraa": "1.0",
-      "pcrbb": "1.0",
-      "pcrcc": "0.0",
-      "pl07": "4",
-      "deptn": "제조2-2파트(G)",
-      "tbrtot": "0.0",
-      "dept": "990",
-      "pcrtot": "2.0"
-    },
-    {
-      "tbraa": "0.0",
-      "tbrbb": "0.0",
-      "tbrcc": "0.0",
-      "pcraa": "4.0",
-      "pcrbb": "24.0",
-      "pcrcc": "0.0",
-      "pl07": "25",
-      "deptn": "제조3-1파트(G)",
-      "tbrtot": "0.0",
-      "dept": "992",
-      "pcrtot": "28.0"
-    },
-    {
-      "tbraa": "0.0",
-      "tbrbb": "0.0",
-      "tbrcc": "0.0",
       "pcraa": "7.0",
-      "pcrbb": "11.0",
-      "pcrcc": "0.0",
+      "pcrbb": "12.0",
+      "pcrcc": "15.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "18.0"
-    },
-    {
-      "tbraa": "0.0",
-      "tbrbb": "0.0",
-      "tbrcc": "0.0",
-      "pcraa": "5.0",
-      "pcrbb": "11.0",
-      "pcrcc": "0.0",
-      "pl07": "32",
-      "deptn": "제조3-3파트(G)",
-      "tbrtot": "0.0",
-      "dept": "995",
-      "pcrtot": "16.0"
+      "pcrtot": "34.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "890",
-      "tbrbb": "810",
-      "tbrcc": "0",
-      "pcraa": "11557",
-      "pcrbb": "10560",
-      "pcrcc": "0",
-      "tbrtotal": "1700",
-      "pcrtotal": "22117"
+      "tbraa": "882",
+      "tbrbb": "890",
+      "tbrcc": "849",
+      "pcraa": "11537",
+      "pcrbb": "11297",
+      "pcrcc": "11204",
+      "tbrtotal": "2621",
+      "pcrtotal": "34038"
     }
   ],
   "qaas250_rows": [
-    {
-      "b02rem": "crack 압",
-      "itdsc": "KH 215/55 R18 04LPS71H7",
-      "itbcd": "6668",
-      "itchk": "",
-      "bfrcod": "S09",
-      "bfrsno": "19A12243C",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "seg",
-      "itdsc": "KH 215/55 R18 04LPS71H7",
-      "itbcd": "6668",
-      "itchk": "",
-      "bfrcod": "T04",
-      "bfrsno": "19A12314A",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "seg",
-      "itdsc": "KH 215/55 R18 04LPS71H7",
-      "itbcd": "6668",
-      "itchk": "",
-      "bfrcod": "T04",
-      "bfrsno": "19A12316A",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "EPI양상",
-      "itdsc": "KH 225/40 R18 XLLHS52V4",
-      "itbcd": "5795",
-      "itchk": "",
-      "bfrcod": "I03",
-      "bfrsno": "19B11104C",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "EPI양상",
-      "itdsc": "KH 225/40 R18 XLLHS52V4",
-      "itbcd": "5795",
-      "itchk": "",
-      "bfrcod": "I03",
-      "bfrsno": "19B11138C",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "T/D굴곡",
-      "itdsc": "KH 225/50 R18 04LHS52VV",
-      "itbcd": "6185",
-      "itchk": "",
-      "bfrcod": "B13",
-      "bfrsno": "19B07327C",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "T/D굴곡",
-      "itdsc": "KH 225/50 R18 04LHS52VV",
-      "itbcd": "6185",
-      "itchk": "",
-      "bfrcod": "B13",
-      "bfrsno": "19B07235C",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "하",
-      "itdsc": "KH 195/55 R15 04LHS523V",
-      "itbcd": "5899",
-      "itchk": "",
-      "bfrcod": "E30",
-      "bfrsno": "19A04126C",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "하",
-      "itdsc": "KH 215/55 R18 04LPS71H7",
-      "itbcd": "6668",
-      "itchk": "",
-      "bfrcod": "S03",
-      "bfrsno": "19A12332C",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "FOLDING",
-      "itdsc": "KH 225/55 R17 XLLPS723Y",
-      "itbcd": "6371",
-      "itchk": "",
-      "bfrcod": "C07",
-      "bfrsno": "19A06168D",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "EPI양상",
-      "itdsc": "KH 225/40 R18 XLLHS52V4",
-      "itbcd": "5795",
-      "itchk": "",
-      "bfrcod": "I03",
-      "bfrsno": "19B11099C",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "FOLDING",
-      "itdsc": "KH 225/55 R17 XLLPS723Y",
-      "itbcd": "6371",
-      "itchk": "",
-      "bfrcod": "C07",
-      "bfrsno": "19A06170D",
-      "b02day": "20261220"
-    },
     {
       "b02rem": "하",
       "itdsc": "KH 185/65 R15 04LHS52H7",
@@ -230,15 +44,6 @@
       "itchk": "",
       "bfrcod": "E30",
       "bfrsno": "20D10041D",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "하",
-      "itdsc": "KH 195/55 R15 04LHS523V",
-      "itbcd": "5899",
-      "itchk": "",
-      "bfrcod": "E30",
-      "bfrsno": "20A04023D",
       "b02day": "20261220"
     },
     {
@@ -251,42 +56,6 @@
       "b02day": "20261220"
     },
     {
-      "b02rem": "T/D굴곡",
-      "itdsc": "KH 225/50 R18 04LHS52VV",
-      "itbcd": "6185",
-      "itchk": "",
-      "bfrcod": "B13",
-      "bfrsno": "19B07059C",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "T/D끝,하.",
-      "itdsc": "KH 205/60 R16 04LKH27WV",
-      "itbcd": "7964",
-      "itchk": "",
-      "bfrcod": "S15",
-      "bfrsno": "20A09143D",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "T/D끝,수리불가.",
-      "itdsc": "KH 205/60 R16 04LKH27WV",
-      "itbcd": "7964",
-      "itchk": "",
-      "bfrcod": "S15",
-      "bfrsno": "20A09154D",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "T/D끝,하.",
-      "itdsc": "KH 205/60 R16 04LKH27WV",
-      "itbcd": "7964",
-      "itchk": "",
-      "bfrcod": "S15",
-      "bfrsno": "20A09182D",
-      "b02day": "20261220"
-    },
-    {
       "b02rem": "",
       "itdsc": "KH 235/55 R19 04LHP71A7",
       "itbcd": "6446",
@@ -296,39 +65,12 @@
       "b02day": "20261220"
     },
     {
-      "b02rem": "1.09",
-      "itdsc": "KH 175/65 R14 XLLKH27AT",
-      "itbcd": "6922",
-      "itchk": "",
-      "bfrcod": "P09",
-      "bfrsno": "18B04057C",
-      "b02day": "20261220"
-    },
-    {
       "b02rem": "1.06",
       "itdsc": "KH 175/65 R14 XLLKH27AT",
       "itbcd": "6922",
       "itchk": "",
       "bfrcod": "P09",
       "bfrsno": "19D04017C",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "1.06",
-      "itdsc": "KH 175/60 R14 XLLTA51AT",
-      "itbcd": "6832",
-      "itchk": "",
-      "bfrcod": "P09",
-      "bfrsno": "19B04125D",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "1.07",
-      "itdsc": "KH 185/65 R15 04LES31BT",
-      "itbcd": "7098",
-      "itchk": "",
-      "bfrcod": "P10",
-      "bfrsno": "19B02035C",
       "b02day": "20261220"
     },
     {
@@ -347,33 +89,6 @@
       "itchk": "",
       "bfrcod": "P09",
       "bfrsno": "19E05151A",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "G -11.9",
-      "itdsc": "KH 185/65 R15 04LES31VH",
-      "itbcd": "7155",
-      "itchk": "",
-      "bfrcod": "P05",
-      "bfrsno": "19B03150D",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "(E) L:58.6",
-      "itdsc": "KH 225/55 R17 XLLPS723Y",
-      "itbcd": "6371",
-      "itchk": "",
-      "bfrcod": "P06",
-      "bfrsno": "19A06181D",
-      "b02day": "20261220"
-    },
-    {
-      "b02rem": "14.0",
-      "itdsc": "KH 215/50 R19 XLLHA32VH",
-      "itbcd": "5592",
-      "itchk": "",
-      "bfrcod": "P03",
-      "bfrsno": "18C07171C",
       "b02day": "20261220"
     }
   ]
