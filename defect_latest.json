@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261221",
-  "generated_at": "2026-12-22 04:05:06",
+  "generated_at": "2026-12-22 05:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 37,
-    "qaas260_rows": 47,
-    "qaas260_bon": 47.0,
-    "dept993_pcrtot": 47.0,
-    "pcr_total_all_parts": 47.0,
+    "qaas260_rows": 50,
+    "qaas260_bon": 50.0,
+    "dept993_pcrtot": 50.0,
+    "pcr_total_all_parts": 50.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "11.0",
       "pcrbb": "15.0",
-      "pcrcc": "21.0",
+      "pcrcc": "24.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "47.0"
+      "pcrtot": "50.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "823",
       "tbrbb": "736",
-      "tbrcc": "626",
+      "tbrcc": "764",
       "pcraa": "8094",
       "pcrbb": "8853",
-      "pcrcc": "7650",
-      "tbrtotal": "2185",
-      "pcrtotal": "24597"
+      "pcrcc": "9094",
+      "tbrtotal": "2323",
+      "pcrtotal": "26041"
     }
   ],
   "qaas250_rows": [
@@ -604,6 +604,18 @@
     },
     {
       "b02day": "20261221",
+      "b02tim": "0408",
+      "b02itdsc": "KH 255/35 R19 XLLPS723X",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "20C04337C",
+      "b02sho": "C04",
+      "b02rem": "바코드 이물, S/D",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261221",
       "b02tim": "0901",
       "b02itdsc": "KH 205/55 R16 04LHS52V3",
       "b02cod": "P10",
@@ -936,6 +948,30 @@
       "b02sno": "20C05210D",
       "b02sho": "C05",
       "b02rem": "G 11.06",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261221",
+      "b02tim": "0448",
+      "b02itdsc": "KH 205/55 R19 XLLHS523V",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "20C05239D",
+      "b02sho": "C05",
+      "b02rem": "16.4",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261221",
+      "b02tim": "0509",
+      "b02itdsc": "KH 235/55 R19 04LHP71H7",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "21C05121D",
+      "b02sho": "C05",
+      "b02rem": "G12.8",
       "deptn": "제조3-2파트(G)"
     }
   ]
