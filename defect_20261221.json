@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261221",
-  "generated_at": "2026-12-21 18:05:13",
+  "generated_at": "2026-12-21 19:05:13",
   "summary": {
     "qaas560_rows": 1,
-    "qaas250_rows": 0,
-    "qaas260_rows": 37,
-    "qaas260_bon": 37.0,
-    "dept993_pcrtot": 37.0,
-    "pcr_total_all_parts": 37.0,
+    "qaas250_rows": 10,
+    "qaas260_rows": 41,
+    "qaas260_bon": 41.0,
+    "dept993_pcrtot": 41.0,
+    "pcr_total_all_parts": 41.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,28 +17,119 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "26.0",
-      "pcrbb": "11.0",
+      "pcrbb": "15.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "37.0"
+      "pcrtot": "41.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "823",
-      "tbrbb": "134",
+      "tbrbb": "258",
       "tbrcc": "0",
       "pcraa": "8094",
-      "pcrbb": "1616",
+      "pcrbb": "3050",
       "pcrcc": "0",
-      "tbrtotal": "957",
-      "pcrtotal": "9710"
+      "tbrtotal": "1081",
+      "pcrtotal": "11144"
     }
   ],
-  "qaas250_rows": [],
+  "qaas250_rows": [
+    {
+      "b02rem": "",
+      "itdsc": "KH 235/45 R19 XLFTA91H3",
+      "itbcd": "5500",
+      "itchk": "",
+      "bfrcod": "E29",
+      "bfrsno": "12C03048A",
+      "b02day": "20261221"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 185/65 R15 04LHS52H7",
+      "itbcd": "6556",
+      "itchk": "",
+      "bfrcod": "E29",
+      "bfrsno": "07D09048C",
+      "b02day": "20261221"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 185/65 R15 04LES31VH",
+      "itbcd": "7155",
+      "itchk": "",
+      "bfrcod": "E29",
+      "bfrsno": "18D09185D",
+      "b02day": "20261221"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 185/65 R15 04LHS52H7",
+      "itbcd": "6556",
+      "itchk": "",
+      "bfrcod": "E29",
+      "bfrsno": "07D09042C",
+      "b02day": "20261221"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 185/65 R15 04LHS52H7",
+      "itbcd": "6556",
+      "itchk": "",
+      "bfrcod": "E29",
+      "bfrsno": "07D09046C",
+      "b02day": "20261221"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 185/65 R15 04LHS52H7",
+      "itbcd": "6556",
+      "itchk": "",
+      "bfrcod": "E29",
+      "bfrsno": "07D09148C",
+      "b02day": "20261221"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 185/65 R15 04LES31VH",
+      "itbcd": "7155",
+      "itchk": "",
+      "bfrcod": "E29",
+      "bfrsno": "15D09113C",
+      "b02day": "20261221"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 185/65 R15 04LHS52H7",
+      "itbcd": "6556",
+      "itchk": "",
+      "bfrcod": "E29",
+      "bfrsno": "07D09171C",
+      "b02day": "20261221"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 185/65 R15 04LES31VH",
+      "itbcd": "7155",
+      "itchk": "",
+      "bfrcod": "E29",
+      "bfrsno": "18D09247D",
+      "b02day": "20261221"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "KH 185/65 R15 04LES31VH",
+      "itbcd": "7155",
+      "itchk": "",
+      "bfrcod": "E29",
+      "bfrsno": "18D09175D",
+      "b02day": "20261221"
+    }
+  ],
   "qaas260_rows": [
     {
       "b02day": "20261221",
@@ -134,6 +225,18 @@
       "b02sno": "21C03044D",
       "b02sho": "C03",
       "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261221",
+      "b02tim": "1834",
+      "b02itdsc": "KH 235/40 R19 XLLHA323Y",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "20C04344B",
+      "b02sho": "C04",
+      "b02rem": "바코드 이물",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -482,6 +585,42 @@
       "b02sno": "21D02067D",
       "b02sho": "D02",
       "b02rem": "(E) S/T:1378",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261221",
+      "b02tim": "1834",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
+      "b02cod": "P09",
+      "a06bna": "BULGE",
+      "b02bon": "1",
+      "b02sno": "20E07097C",
+      "b02sho": "E07",
+      "b02rem": "0.97",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261221",
+      "b02tim": "1848",
+      "b02itdsc": "KH 185/65 R15 04LES31VH",
+      "b02cod": "P08",
+      "a06bna": "LRO",
+      "b02bon": "1",
+      "b02sno": "20D09165D",
+      "b02sho": "D09",
+      "b02rem": "1.65",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261221",
+      "b02tim": "1849",
+      "b02itdsc": "KH 185/65 R15 04LES31VH",
+      "b02cod": "P08",
+      "a06bna": "LRO",
+      "b02bon": "1",
+      "b02sno": "20D09167D",
+      "b02sho": "D09",
+      "b02rem": "1.63",
       "deptn": "제조3-2파트(G)"
     }
   ]

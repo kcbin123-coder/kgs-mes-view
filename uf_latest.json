@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21 18:06:06",
+  "generated_at": "2026-12-21 19:06:16",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) · 제조3-2 25대",
   "machines_32": [
     "C02",
@@ -30,11 +30,11 @@
     "E11"
   ],
   "summary": {
-    "records": 7676,
+    "records": 7680,
     "pairs": 392,
     "flagged": 54,
     "dispersion": 23,
-    "improving": 19
+    "improving": 20
   },
   "worsening": [
     {
@@ -2875,83 +2875,28 @@
       "key": [
         "C02",
         "",
-        "BAL"
-      ],
-      "machine": "C02",
-      "spec": "",
-      "metric": "BAL",
-      "n": 150,
-      "recent": 0.28,
-      "baseline": 0.29,
-      "pct": -2.5,
-      "spike_pct": 78.7,
-      "exceed_recent": 0.0,
-      "exceed_base": 0.0,
-      "exceed_rise_pp": 0.0,
-      "show": true,
-      "form": "급격 악화",
-      "form_detail": "최근 1개 +78.7% 급등",
-      "slope_per10_pct": 4.4,
-      "mk_significant": false,
-      "ewma_ucl": 0.47,
-      "improving": false,
-      "dispersion": null,
-      "last10": [
-        0.23,
-        0.11,
-        0.5,
-        0.13,
-        0.11,
-        0.41,
-        0.51,
-        0.14,
-        0.19,
-        0.52
-      ],
-      "last10_dates": [
-        "2026-12-18",
-        "2026-12-18",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-19",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-20",
-        "2026-12-20",
-        "2026-12-21"
-      ],
-      "last_date": "2026-12-21",
-      "first_date": "2026-10-18",
-      "changepoint_date": "2026-12-19",
-      "main_spec": null
-    },
-    {
-      "key": [
-        "C02",
-        "",
         "LRO"
       ],
       "machine": "C02",
       "spec": "",
       "metric": "LRO",
-      "n": 150,
-      "recent": 0.66,
+      "n": 151,
+      "recent": 0.72,
       "baseline": 0.6,
-      "pct": 10.3,
-      "spike_pct": 33.9,
+      "pct": 20.6,
+      "spike_pct": 8.9,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
-      "form": "급격 악화",
-      "form_detail": "최근 1개 +33.9% 급등",
-      "slope_per10_pct": 4.4,
+      "form": "악화",
+      "form_detail": "",
+      "slope_per10_pct": 2.1,
       "mk_significant": false,
       "ewma_ucl": 0.73,
       "improving": false,
       "dispersion": null,
       "last10": [
-        0.51,
         0.43,
         0.73,
         0.55,
@@ -2960,18 +2905,19 @@
         0.73,
         0.47,
         0.71,
-        0.8
+        0.8,
+        0.65
       ],
       "last10_dates": [
         "2026-12-18",
         "2026-12-18",
-        "2026-12-18",
         "2026-12-19",
         "2026-12-19",
         "2026-12-19",
         "2026-12-20",
         "2026-12-20",
         "2026-12-20",
+        "2026-12-21",
         "2026-12-21"
       ],
       "last_date": "2026-12-21",
@@ -13058,10 +13004,10 @@
       "spec": "235/60 R18 04LKL333H",
       "metric": "LFV",
       "n": 22,
-      "recent": 3.98,
+      "recent": 4.09,
       "baseline": 3.6,
-      "pct": 10.7,
-      "spike_pct": -22.8,
+      "pct": 13.8,
+      "spike_pct": -13.7,
       "exceed_recent": 0.0,
       "exceed_base": 1.3,
       "exceed_rise_pp": -1.3,
@@ -13083,7 +13029,7 @@
         5.57,
         4.13,
         5.04,
-        2.77
+        3.1
       ],
       "last10_dates": [
         "2026-12-11",
@@ -13111,10 +13057,10 @@
           "spec": "235/60 R18 04LKL333H",
           "metric": "LFV",
           "n": 22,
-          "recent": 3.98,
+          "recent": 4.09,
           "baseline": 3.6,
-          "pct": 10.7,
-          "spike_pct": -22.8,
+          "pct": 13.8,
+          "spike_pct": -13.7,
           "exceed_recent": 0.0,
           "exceed_base": 1.3,
           "exceed_rise_pp": -1.3,
@@ -13136,7 +13082,7 @@
             5.57,
             4.13,
             5.04,
-            2.77
+            3.1
           ],
           "last10_dates": [
             "2026-12-11",
@@ -15807,6 +15753,59 @@
     }
   ],
   "improving": [
+    {
+      "key": [
+        "C02",
+        "255/40 R20 XLLTA923K",
+        "LFV"
+      ],
+      "machine": "C02",
+      "spec": "255/40 R20 XLLTA923K",
+      "metric": "LFV",
+      "n": 17,
+      "recent": 2.94,
+      "baseline": 3.41,
+      "pct": -13.9,
+      "spike_pct": -17.4,
+      "exceed_recent": 0.0,
+      "exceed_base": 0.0,
+      "exceed_rise_pp": 0.0,
+      "show": false,
+      "form": null,
+      "form_detail": "",
+      "slope_per10_pct": -12.1,
+      "mk_significant": true,
+      "ewma_ucl": 3.72,
+      "improving": true,
+      "dispersion": null,
+      "last10": [
+        3.54,
+        3.28,
+        3.15,
+        3.6,
+        2.81,
+        3.53,
+        3.36,
+        2.81,
+        3.19,
+        2.82
+      ],
+      "last10_dates": [
+        "2026-10-26",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-13",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "last_date": "2026-12-21",
+      "first_date": "2026-10-18",
+      "changepoint_date": "2026-12-19"
+    },
     {
       "key": [
         "D10",
