@@ -78,6 +78,11 @@
   </section>
 
   <section>
+    <h2>조별 집계 <span class="sub">제조3-2파트 · 삭제 상세 기준 · 만든일+조 근무표로 교대 계산</span></h2>
+    <div class="tbl-wrap"><table id="teamTable"></table></div>
+  </section>
+
+  <section>
     <h2>규격별 집계 <span class="sub">제조3-2파트 · 삭제 상세 기준</span></h2>
     <div class="tbl-wrap"><table id="specTable"></table></div>
   </section>
@@ -88,7 +93,8 @@
   </section>
 
   <footer class="note">
-    데이터 출처: QAAS560W(파트별 불량 집계), QAAS250W(삭제 상세). 호기는 성형사No의 3~5자리로 분류하고,
+    데이터 출처: QAAS560W(파트별 불량 집계), QAAS250W(삭제 상세). 제조3-2파트는 PCR만 있고 TBR은 없습니다.
+    날짜는 가동일 기준(오전 7시~다음날 오전 6시 59분 59초)입니다. 호기는 성형사No의 3~5자리로 분류하고,
     18C04121B는 실제 호기인 D04로 표기합니다. 제조3-2파트 호기 25대: C02·C03·C04·C05, D01~D12, E01·E04~E11.
   </footer>
 </main>
@@ -162,6 +168,42 @@ function teamOf(sno) {
   return sno ? sno.charAt(sno.length - 1) : "";
 }
 
+// 근무표 20일 주기 (기준일 2026-11-01, 순서 A,B,C,D / 전=오전,후=오후,야=야간,휴=휴무)
+var ROTATION = [
+  "야,전,휴,후", "야,휴,전,후", "휴,야,전,후", "휴,야,전,후", "후,야,전,휴",
+  "후,야,전,휴", "후,야,휴,전", "후,휴,야,전", "후,휴,야,전", "휴,후,야,전",
+  "휴,후,야,전", "전,후,야,휴", "전,후,휴,야", "전,후,휴,야", "전,휴,후,야",
+  "전,휴,후,야", "휴,전,후,야", "야,전,후,휴", "야,전,후,휴", "야,전,휴,후"
+];
+var SHIFT_NAME = { "전": "오전", "후": "오후", "야": "야간", "휴": "휴무" };
+
+function shiftOfTeam(dateObj, team) {
+  var ti = "ABCD".indexOf(team);
+  if (ti < 0 || !dateObj) return "";
+  var anchor = Date.UTC(2026, 10, 1);
+  var days = Math.round((Date.UTC(dateObj.getUTCFullYear(),
+    dateObj.getUTCMonth(), dateObj.getUTCDate()) - anchor) / 86400000);
+  var idx = ((days % 20) + 20) % 20;
+  return SHIFT_NAME[ROTATION[idx].split(",")[ti]] || "";
+}
+
+// 성형사No 앞 2자리 = 만든 날의 일. 삭제일(b02day) 이하에서 그 일자에
+// 맞는 가장 최근 날짜를 만든일(가동일)로 보고, 조 근무표로 교대를 정한다.
+function shiftOfRow(r) {
+  var sno = String(r.bfrsno || "");
+  var team = teamOf(sno);
+  var madeDay = parseInt(sno.substring(0, 2), 10);
+  var del = String(r.b02day || "");
+  if (!team || isNaN(madeDay) || del.length !== 8) return "";
+  var base = new Date(Date.UTC(+del.slice(0, 4), +del.slice(4, 6) - 1,
+    +del.slice(6, 8)));
+  for (var back = 0; back < 62; back++) {
+    var d = new Date(base.getTime() - back * 86400000);
+    if (d.getUTCDate() === madeDay) return shiftOfTeam(d, team);
+  }
+  return "";
+}
+
 function countBy(rows, keyfn) {
   var map = {};
   rows.forEach(function (r) {
@@ -194,10 +236,10 @@ function render(data) {
   document.getElementById("kpiDel").textContent = fmtNum(rows250.length);
 
   // ---- 파트별 표 (QAAS560W) ----
-  var cols = ["pcraa", "pcrbb", "pcrcc", "pcrtot", "tbraa", "tbrbb", "tbrcc", "tbrtot"];
+  // 제조3-2파트는 PCR만 있고 TBR은 없다.
+  var cols = ["pcraa", "pcrbb", "pcrcc", "pcrtot"];
   var html = "<thead><tr><th>파트</th><th class='num'>PCR A반</th><th class='num'>PCR B반</th>" +
-    "<th class='num'>PCR C반</th><th class='num'>PCR 합계</th><th class='num'>TBR A반</th>" +
-    "<th class='num'>TBR B반</th><th class='num'>TBR C반</th><th class='num'>TBR 합계</th></tr></thead><tbody>";
+    "<th class='num'>PCR C반</th><th class='num'>PCR 합계</th></tr></thead><tbody>";
   rows560.forEach(function (r) {
     html += "<tr class='hl'><td>" + esc(r.deptn) + "</td>";
     cols.forEach(function (c) {
@@ -230,6 +272,30 @@ function render(data) {
   document.getElementById("machineTable").innerHTML =
     total ? html : "<tbody><tr><td class='empty'>삭제 상세 데이터가 없습니다.</td></tr></tbody>";
 
+  // ---- 조별 집계 (A/B/C/D × 오전/오후/야간, 0건 포함) ----
+  var teamCounts = {};
+  ["A", "B", "C", "D"].forEach(function (t) {
+    teamCounts[t] = { "오전": 0, "오후": 0, "야간": 0, "휴무": 0, "합계": 0 };
+  });
+  rows250.forEach(function (r) {
+    var t = teamOf(r.bfrsno);
+    if (!teamCounts[t]) return;
+    var sh = shiftOfRow(r);
+    if (teamCounts[t].hasOwnProperty(sh)) teamCounts[t][sh] += 1;
+    teamCounts[t]["합계"] += 1;
+  });
+  html = "<thead><tr><th>조</th><th class='num'>오전</th><th class='num'>오후</th>" +
+    "<th class='num'>야간</th><th class='num'>휴무</th><th class='num'>합계</th></tr></thead><tbody>";
+  ["A", "B", "C", "D"].forEach(function (t) {
+    var c = teamCounts[t];
+    html += "<tr><td>" + t + "조</td><td class='num'>" + c["오전"] +
+      "</td><td class='num'>" + c["오후"] + "</td><td class='num'>" + c["야간"] +
+      "</td><td class='num'>" + c["휴무"] + "</td><td class='num'>" + c["합계"] +
+      "</td></tr>";
+  });
+  html += "</tbody>";
+  document.getElementById("teamTable").innerHTML = html;
+
   // ---- 규격별 집계 ----
   html = "<thead><tr><th>규격</th><th class='num'>건수</th></tr></thead><tbody>";
   countBy(rows250, function (r) { return r.itdsc || ""; }).forEach(function (kv) {
@@ -240,11 +306,12 @@ function render(data) {
     total ? html : "<tbody><tr><td class='empty'>삭제 상세 데이터가 없습니다.</td></tr></tbody>";
 
   // ---- 삭제 상세 ----
-  html = "<thead><tr><th>삭제일자</th><th>규격</th><th>호기</th><th>조</th><th>불량</th>" +
+  html = "<thead><tr><th>삭제일자</th><th>규격</th><th>호기</th><th>조</th><th>교대</th><th>불량</th>" +
     "<th>성형사No</th><th>비고</th></tr></thead><tbody>";
   rows250.forEach(function (r) {
     html += "<tr><td>" + esc(fmtDate(r.b02day)) + "</td><td>" + esc(r.itdsc) + "</td><td>" +
       esc(machineOf(r.bfrsno)) + "</td><td>" + esc(teamOf(r.bfrsno)) + "</td><td>" +
+      esc(shiftOfRow(r)) + "</td><td>" +
       esc((r.bfrcod || "") + " " + codeName(r.bfrcod || "")) + "</td><td>" + esc(r.bfrsno) +
       "</td><td>" + esc(r.b02rem) + "</td></tr>";
   });
