@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261221",
-  "generated_at": "2026-12-21 20:05:08",
+  "generated_at": "2026-12-21 21:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 22,
-    "qaas260_rows": 34,
-    "qaas260_bon": 34.0,
-    "dept993_pcrtot": 34.0,
-    "pcr_total_all_parts": 34.0,
+    "qaas260_rows": 36,
+    "qaas260_bon": 36.0,
+    "dept993_pcrtot": 36.0,
+    "pcr_total_all_parts": 36.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "14.0",
-      "pcrbb": "20.0",
+      "pcrbb": "22.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "34.0"
+      "pcrtot": "36.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "823",
-      "tbrbb": "374",
+      "tbrbb": "488",
       "tbrcc": "0",
       "pcraa": "8094",
-      "pcrbb": "4479",
+      "pcrbb": "5955",
       "pcrcc": "0",
-      "tbrtotal": "1197",
-      "pcrtotal": "12573"
+      "tbrtotal": "1311",
+      "pcrtotal": "14049"
     }
   ],
   "qaas250_rows": [
@@ -321,6 +321,30 @@
       "b02sno": "21D02079D",
       "b02sho": "D02",
       "b02rem": "반",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261221",
+      "b02tim": "2026",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "21D12275D",
+      "b02sho": "D12",
+      "b02rem": "바코드 위치불량",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261221",
+      "b02tim": "2044",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
+      "b02cod": "F04",
+      "a06bna": "면사/코드사이물",
+      "b02bon": "1",
+      "b02sno": "21E07112D",
+      "b02sho": "E07",
+      "b02rem": "S/D 면사",
       "deptn": "제조3-2파트(G)"
     },
     {
