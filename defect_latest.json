@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261221",
-  "generated_at": "2026-12-21 22:05:12",
+  "generated_at": "2026-12-21 23:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 22,
-    "qaas260_rows": 38,
-    "qaas260_bon": 38.0,
-    "dept993_pcrtot": 38.0,
-    "pcr_total_all_parts": 38.0,
+    "qaas260_rows": 39,
+    "qaas260_bon": 39.0,
+    "dept993_pcrtot": 39.0,
+    "pcr_total_all_parts": 39.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "14.0",
-      "pcrbb": "24.0",
+      "pcrbb": "25.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "38.0"
+      "pcrtot": "39.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "823",
-      "tbrbb": "626",
-      "tbrcc": "0",
+      "tbrbb": "736",
+      "tbrcc": "18",
       "pcraa": "8094",
-      "pcrbb": "7472",
-      "pcrcc": "0",
-      "tbrtotal": "1449",
-      "pcrtotal": "15566"
+      "pcrbb": "8853",
+      "pcrcc": "147",
+      "tbrtotal": "1577",
+      "pcrtotal": "17094"
     }
   ],
   "qaas250_rows": [
@@ -369,6 +369,18 @@
       "b02sno": "20C04357C",
       "b02sho": "C04",
       "b02rem": "바코드 이물",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261221",
+      "b02tim": "2205",
+      "b02itdsc": "KH 215/55 R18 XLLPS71EE",
+      "b02cod": "C16",
+      "a06bna": "CAPPLY(PLY JOINT)겹침",
+      "b02bon": "1",
+      "b02sno": "21E11015B",
+      "b02sho": "E11",
+      "b02rem": "",
       "deptn": "제조3-2파트(G)"
     },
     {
