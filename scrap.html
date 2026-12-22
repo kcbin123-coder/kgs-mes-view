@@ -1,70 +1,282 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>제조3-2파트 스크랩현황</title>
 <style>
-  body { font-family: sans-serif; margin: 16px; color: #222; }
-  h1 { font-size: 20px; } h2 { font-size: 16px; margin-top: 28px; }
-  table { border-collapse: collapse; margin: 8px 0; }
-  th, td { border: 1px solid #bbb; padding: 4px 8px; font-size: 13px; text-align: right; }
-  th { background: #eef2ee; }
-  td.l, th.l { text-align: left; }
-  .meta { color: #555; font-size: 13px; }
-  .err { color: #b00; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+         background: #f1f4f8; color: #1c2733; }
+  header { background: #1f3a5f; color: #fff; padding: 16px 20px 14px; }
+  header h1 { margin: 0 0 6px; font-size: 20px; }
+  header .meta { font-size: 13px; color: #c9d6e8; margin-bottom: 10px; }
+  header .meta b { color: #fff; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; }
+  .controls input[type="date"] { padding: 5px 8px; border: 1px solid #9db2cc; border-radius: 4px; font-size: 13px; }
+  .controls button { padding: 6px 14px; border: 0; border-radius: 4px; background: #3f6fb5; color: #fff;
+                     font-size: 13px; cursor: pointer; }
+  .controls button.mode { background: transparent; border: 1px solid #9db2cc; color: #c9d6e8; }
+  .controls button.mode.on { background: #3f6fb5; border-color: #3f6fb5; color: #fff; font-weight: 700; }
+  .controls .msg { color: #ffd479; font-size: 13px; }
+  main { max-width: 1080px; margin: 0 auto; padding: 16px 14px 30px; }
+  .kpis { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+  .kpi { flex: 1 1 180px; background: #fff; border: 1px solid #d7dee8; border-radius: 8px;
+         padding: 12px 16px; }
+  .kpi .kpi-label { font-size: 12px; color: #5a6b80; margin-bottom: 4px; }
+  .kpi .kpi-value { font-size: 26px; font-weight: 700; color: #1f3a5f; }
+  .kpi.main { border-color: #3f6fb5; background: #eef4fc; }
+  section { background: #fff; border: 1px solid #d7dee8; border-radius: 8px;
+            padding: 14px 16px; margin-bottom: 16px; }
+  section h2 { margin: 0 0 10px; font-size: 15px; color: #1f3a5f; }
+  section h2 .sub { font-size: 12px; color: #7a8a9e; font-weight: 400; }
+  .tbl-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border: 1px solid #dde3ec; padding: 6px 8px; text-align: left; white-space: nowrap; }
+  th { background: #eef2f7; color: #33475e; font-weight: 600; }
+  td.num, th.num { text-align: right; }
+  tbody tr:nth-child(even) { background: #f8fafc; }
+  .empty { color: #8a99ac; font-size: 13px; padding: 8px 0; }
+  footer.note { font-size: 12px; color: #7a8a9e; line-height: 1.6; }
 </style>
 </head>
 <body>
-<nav style="display:flex;gap:6px;align-items:center;background:#1f3a5f;padding:9px 14px;font-size:14px;"><a href="index.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">불량</a><span style="color:#fff;font-weight:bold;background:#3f6fb5;padding:4px 12px;border-radius:4px;">스크랩</span><a href="personnel.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">인원</a><a href="uf.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">성능추적</a></nav>
-<h1>제조3-2파트(G) 스크랩현황 (Green Case · GTLD030W)</h1>
-<p class="meta">기준 시각: <span id="gen">-</span> · 기간: <span id="period">-</span></p>
-<p id="err" class="err"></p>
+<nav style="display:flex;gap:6px;align-items:center;background:#1f3a5f;padding:9px 14px;font-size:14px;"><a href="index.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">불량</a><span style="color:#fff;font-weight:bold;background:#3f6fb5;padding:4px 12px;border-radius:4px;">스크랩</span><a href="personnel.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">인원</a><a href="uf.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">성능추적</a><a href="con.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">CON</a></nav>
+<header>
+  <h1>제조3-2파트 스크랩현황</h1>
+  <div class="meta">조회 범위: <b id="rangeLabel">-</b> · 생성 시각: <b id="genAt">-</b></div>
+  <div class="controls">
+    <button id="modeDay" class="mode on" type="button">일별</button>
+    <button id="modePeriod" class="mode" type="button">기간</button>
+    <span id="dayBox"><label>날짜 <input type="date" id="dayInput"></label></span>
+    <span id="periodBox" style="display:none">
+      <label>시작 <input type="date" id="startInput"></label>
+      <label>종료 <input type="date" id="endInput"></label>
+    </span>
+    <button id="searchBtn" type="button">조회</button>
+    <button id="latestBtn" type="button">최신 보기</button>
+    <span id="msg" class="msg"></span>
+  </div>
+</header>
+<main>
+  <div class="kpis">
+    <div class="kpi main"><div class="kpi-label">제조3-2 스크랩 합계 (본)</div><div class="kpi-value" id="kpiTotal">-</div></div>
+    <div class="kpi"><div class="kpi-label">전체 스크랩 (전 라인, 월 기준)</div><div class="kpi-value" id="kpiAll">-</div></div>
+  </div>
 
-<h2>요약</h2>
-<table>
-  <tr><th class="l">항목</th><th>수량</th></tr>
-  <tr><td class="l">전체 스크랩 (전 라인, 사유별 합계)</td><td id="totalAll">-</td></tr>
-  <tr><td class="l">3-2파트 상세 합계 (전 사유 팝업, 25대 호기)</td><td id="total32">-</td></tr>
-</table>
+  <section>
+    <h2>사유별 <span class="sub">제조3-2파트 · 조회 범위 기준</span></h2>
+    <div class="tbl-wrap"><table id="reasonTable"></table></div>
+  </section>
 
-<h2>사유별 (전 라인)</h2>
-<table id="reason"><tr><th class="l">코드</th><th class="l">사유</th><th>전체</th><th>3-2파트</th></tr></table>
+  <section>
+    <h2>호기별 <span class="sub">제조3-2파트 25대</span></h2>
+    <div class="tbl-wrap"><table id="machineTable"></table></div>
+  </section>
 
-<h2>호기별 (3-2파트 25대, 전 사유 상세 합산)</h2>
-<table id="machine"><tr><th class="l">호기</th><th>수량</th></tr></table>
+  <section>
+    <h2>규격별 <span class="sub">제조3-2파트 · 상위 30</span></h2>
+    <div class="tbl-wrap"><table id="specTable"></table></div>
+  </section>
 
-<h2>규격별 (3-2파트, 상위 30)</h2>
-<table id="spec"><tr><th class="l">규격</th><th>수량</th></tr></table>
+  <section>
+    <h2>호기 × 규격 <span class="sub">상위 30</span></h2>
+    <div class="tbl-wrap"><table id="crossTable"></table></div>
+  </section>
 
-<h2>호기 × 규격 (상위 30)</h2>
-<table id="cross"><tr><th class="l">호기</th><th class="l">규격</th><th>수량</th></tr></table>
+  <section>
+    <h2>일별 <span class="sub">제조3-2파트 · 조회 범위 안</span></h2>
+    <div class="tbl-wrap"><table id="dateTable"></table></div>
+  </section>
 
-<h2>일별 (3-2파트)</h2>
-<table id="date"><tr><th class="l">날짜</th><th>수량</th></tr></table>
-
-<h2>주별 (월~일, 3-2파트)</h2>
-<table id="week"><tr><th class="l">주</th><th>수량</th></tr></table>
+  <footer class="note">
+    일별은 하루, 기간은 시작~종료 날짜로 조회합니다. 월을 넘기는 기간도 됩니다.
+    사유·호기·규격 집계는 제조3-2파트 25대 호기 상세 기준이고, 전체 스크랩은 월 합계입니다.
+  </footer>
+</main>
 
 <script>
-function rows(id, html) { document.getElementById(id).insertAdjacentHTML('beforeend', html); }
-function tr(cells) { return '<tr>' + cells.join('') + '</tr>'; }
-function td(v, left) { return '<td' + (left ? ' class="l"' : '') + '>' + v + '</td>'; }
-fetch('scrap_latest.json?t=' + Date.now()).then(function(r){ return r.json(); }).then(function(d){
-  document.getElementById('gen').textContent = d.generated_at || '-';
-  document.getElementById('period').textContent = (d.sdate||'') + ' ~ ' + (d.edate||'');
-  document.getElementById('totalAll').textContent = d.total_all_lines;
-  document.getElementById('total32').textContent = d.total_3_2_detail;
-  (d.by_reason||[]).forEach(function(x){
-    var p = (d.per_reason_3_2||{})[x.code];
-    rows('reason', tr([td(x.code,1), td(x.name,1), td(x.total), td(p && p.total_3_2!=null ? p.total_3_2 : '-')]));
+"use strict";
+
+var mode = "day";
+var latest = null;
+var monthCache = {};
+
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+function fmtDate(s) {
+  s = String(s || "");
+  return s.length === 8 ? s.slice(0, 4) + "-" + s.slice(4, 6) + "-" + s.slice(6, 8) : s;
+}
+function setMsg(t) { document.getElementById("msg").textContent = t || ""; }
+
+function countBy(rows, keyfn) {
+  var map = {};
+  rows.forEach(function (r) {
+    var k = keyfn(r);
+    map[k] = (map[k] || 0) + (Number(r.qty) || 0);
   });
-  (d.by_machine||[]).forEach(function(x){ rows('machine', tr([td(x.machine,1), td(x.qty)])); });
-  (d.by_spec||[]).slice(0,30).forEach(function(x){ rows('spec', tr([td(x.spec,1), td(x.qty)])); });
-  (d.by_machine_spec||[]).slice(0,30).forEach(function(x){ rows('cross', tr([td(x.machine,1), td(x.spec,1), td(x.qty)])); });
-  (d.by_date||[]).forEach(function(x){ rows('date', tr([td(x.date,1), td(x.qty)])); });
-  (d.by_week||[]).forEach(function(x){ rows('week', tr([td(x.week,1), td(x.qty)])); });
-}).catch(function(e){ document.getElementById('err').textContent = 'scrap_latest.json을 읽지 못했습니다: ' + e; });
+  return Object.keys(map).map(function (k) { return [k, map[k]]; })
+    .sort(function (a, b) { return b[1] - a[1] || (a[0] < b[0] ? -1 : 1); });
+}
+
+function table(id, head, rowsHtml) {
+  document.getElementById(id).innerHTML = rowsHtml
+    ? "<thead><tr>" + head + "</tr></thead><tbody>" + rowsHtml + "</tbody>"
+    : "<tbody><tr><td class='empty'>데이터가 없습니다.</td></tr></tbody>";
+}
+
+function render(detail, reasonNames, rangeLabel, genAt, totalAll) {
+  document.getElementById("rangeLabel").textContent = rangeLabel;
+  document.getElementById("genAt").textContent = genAt || "-";
+  var total = detail.reduce(function (a, r) { return a + (Number(r.qty) || 0); }, 0);
+  document.getElementById("kpiTotal").textContent = total;
+  document.getElementById("kpiAll").textContent =
+    totalAll == null ? "-" : totalAll;
+
+  table("reasonTable", "<th>코드</th><th>사유</th><th class='num'>본수</th>",
+    countBy(detail, function (r) { return r.reason || ""; }).map(function (kv) {
+      return "<tr><td>" + esc(kv[0]) + "</td><td>" + esc(reasonNames[kv[0]] || "") +
+        "</td><td class='num'>" + kv[1] + "</td></tr>";
+    }).join(""));
+
+  table("machineTable", "<th>호기</th><th class='num'>본수</th>",
+    countBy(detail, function (r) { return r.machine || ""; }).map(function (kv) {
+      return "<tr><td>" + esc(kv[0]) + "</td><td class='num'>" + kv[1] + "</td></tr>";
+    }).join(""));
+
+  table("specTable", "<th>규격</th><th class='num'>본수</th>",
+    countBy(detail, function (r) { return r.spec || ""; }).slice(0, 30)
+      .map(function (kv) {
+        return "<tr><td>" + esc(kv[0]) + "</td><td class='num'>" + kv[1] + "</td></tr>";
+      }).join(""));
+
+  table("crossTable", "<th>호기</th><th>규격</th><th class='num'>본수</th>",
+    countBy(detail, function (r) { return (r.machine || "") + "\t" + (r.spec || ""); })
+      .slice(0, 30).map(function (kv) {
+        var p = kv[0].split("\t");
+        return "<tr><td>" + esc(p[0]) + "</td><td>" + esc(p[1]) +
+          "</td><td class='num'>" + kv[1] + "</td></tr>";
+      }).join(""));
+
+  var byDate = countBy(detail, function (r) { return r.date || ""; })
+    .sort(function (a, b) { return a[0] < b[0] ? -1 : 1; });
+  table("dateTable", "<th>날짜</th><th class='num'>본수</th>",
+    byDate.map(function (kv) {
+      return "<tr><td>" + esc(fmtDate(kv[0])) + "</td><td class='num'>" + kv[1] + "</td></tr>";
+    }).join(""));
+}
+
+function reasonNamesOf(months) {
+  var names = {};
+  months.forEach(function (d) {
+    (d.by_reason || []).forEach(function (x) { names[x.code] = x.name; });
+  });
+  return names;
+}
+
+function monthsBetween(start, end) {
+  var out = [];
+  var y = +start.slice(0, 4), m = +start.slice(4, 6);
+  var ey = +end.slice(0, 4), em = +end.slice(4, 6);
+  while (y < ey || (y === ey && m <= em)) {
+    out.push("" + y + (m < 10 ? "0" : "") + m);
+    m += 1;
+    if (m > 12) { m = 1; y += 1; }
+  }
+  return out;
+}
+
+function loadMonth(yyyymm) {
+  if (monthCache[yyyymm]) return Promise.resolve(monthCache[yyyymm]);
+  return fetch("scrap_" + yyyymm + ".json", { cache: "no-store" })
+    .then(function (res) {
+      if (!res.ok) throw new Error(yyyymm);
+      return res.json();
+    })
+    .then(function (d) { monthCache[yyyymm] = d; return d; });
+}
+
+function search(start, end) {
+  setMsg("불러오는 중...");
+  var months = monthsBetween(start, end);
+  Promise.all(months.map(loadMonth)).then(function (datas) {
+    var detail = [];
+    datas.forEach(function (d) {
+      (d.detail_3_2 || []).forEach(function (r) {
+        if (r.date >= start && r.date <= end) detail.push(r);
+      });
+    });
+    if (!datas.some(function (d) { return (d.detail_3_2 || []).length; })) {
+      setMsg("상세 데이터가 아직 없습니다. 수집기를 한 번 실행해 주세요.");
+    } else {
+      setMsg("");
+    }
+    var gen = datas.map(function (d) { return d.generated_at || ""; }).sort().pop();
+    render(detail, reasonNamesOf(datas),
+      fmtDate(start) + (start === end ? "" : " ~ " + fmtDate(end)),
+      gen, datas.length === 1 ? datas[0].total_all_lines : null);
+  }).catch(function () {
+    setMsg("해당 기간 데이터 파일이 없습니다.");
+  });
+}
+
+function setMode(m) {
+  mode = m;
+  document.getElementById("modeDay").className = "mode" + (m === "day" ? " on" : "");
+  document.getElementById("modePeriod").className = "mode" + (m === "period" ? " on" : "");
+  document.getElementById("dayBox").style.display = m === "day" ? "" : "none";
+  document.getElementById("periodBox").style.display = m === "period" ? "" : "none";
+}
+
+document.getElementById("modeDay").addEventListener("click", function () { setMode("day"); });
+document.getElementById("modePeriod").addEventListener("click", function () { setMode("period"); });
+document.getElementById("searchBtn").addEventListener("click", function () {
+  if (mode === "day") {
+    var v = document.getElementById("dayInput").value;
+    if (!v) { setMsg("날짜를 선택하세요."); return; }
+    var d = v.replace(/-/g, "");
+    search(d, d);
+  } else {
+    var s = document.getElementById("startInput").value;
+    var e = document.getElementById("endInput").value;
+    if (!s || !e) { setMsg("시작·종료 날짜를 선택하세요."); return; }
+    if (s > e) { var t = s; s = e; e = t; }
+    search(s.replace(/-/g, ""), e.replace(/-/g, ""));
+  }
+});
+document.getElementById("latestBtn").addEventListener("click", function () {
+  if (!latest) return;
+  var today = (latest.generated_at || "").slice(0, 10);
+  document.getElementById("dayInput").value = today;
+  document.getElementById("startInput").value = fmtDate(latest.sdate);
+  document.getElementById("endInput").value = today;
+  search(latest.sdate, today.replace(/-/g, ""));
+});
+
+fetch("scrap_latest.json", { cache: "no-store" })
+  .then(function (res) { return res.json(); })
+  .then(function (d) {
+    latest = d;
+    monthCache[String(d.sdate).slice(0, 6)] = d;
+    var today = (d.generated_at || "").slice(0, 10);
+    document.getElementById("dayInput").value = today;
+    document.getElementById("startInput").value = fmtDate(d.sdate);
+    document.getElementById("endInput").value = today;
+    if ((d.detail_3_2 || []).length) {
+      search(today.replace(/-/g, ""), today.replace(/-/g, ""));
+    } else {
+      // 구파일(상세 없음): 월 집계 그대로 표시
+      setMsg("상세 데이터가 아직 없습니다. 수집기를 한 번 실행하면 일/기간 조회가 됩니다.");
+      render([], reasonNamesOf([d]), fmtDate(d.sdate) + " ~ " + fmtDate(d.edate),
+        d.generated_at, d.total_all_lines);
+      document.getElementById("kpiTotal").textContent = d.total_3_2_detail;
+    }
+  })
+  .catch(function () { setMsg("scrap_latest.json을 읽지 못했습니다."); });
 </script>
 </body>
 </html>
