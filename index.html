@@ -34,6 +34,7 @@
   th, td { border: 1px solid #dde3ec; padding: 6px 8px; text-align: left; white-space: nowrap; }
   th { background: #eef2f7; color: #33475e; font-weight: 600; }
   td.num, th.num { text-align: right; }
+  td.wrap { white-space: normal; line-height: 1.6; min-width: 180px; }
   tbody tr:nth-child(even) { background: #f8fafc; }
   tr.hl td { background: #fff3d6; font-weight: 700; }
   tfoot td { background: #eef2f7; font-weight: 700; }
@@ -272,32 +273,46 @@ function render(data) {
   document.getElementById("partTable").innerHTML =
     rows560.length ? html : "<tbody><tr><td class='empty'>데이터가 없습니다.</td></tr></tbody>";
 
-  // ---- 불량항목별 집계 ----
+  // ---- 불량항목별 집계 (본수 · 규격 · 호기별 본수) ----
   var total = agg.reduce(function (a, r) { return a + (Number(r.bon) || 1); }, 0);
-  html = "<thead><tr><th>불량코드</th><th>불량명</th><th class='num'>건수</th><th class='num'>비율</th></tr></thead><tbody>";
+  function shortMachine(m) {
+    // D07 -> D7, D12 -> D12 (사용자 표기 예: D7(3))
+    return String(m || "").replace(/^([A-Z])0(\d)$/, "$1$2");
+  }
+  function breakdown(rows, keyfn, fmtKey) {
+    return countBy(rows, keyfn).map(function (kv) {
+      return esc(fmtKey ? fmtKey(kv[0]) : kv[0]) + "(" + fmtNum(kv[1]) + ")";
+    }).join(", ");
+  }
+  html = "<thead><tr><th>불량코드</th><th>불량명</th><th class='num'>본수</th>" +
+    "<th class='num'>비율</th><th>규격</th><th>호기별 본수</th></tr></thead><tbody>";
   countBy(agg, function (r) { return r.cod || ""; }).forEach(function (kv) {
+    var rows = agg.filter(function (r) { return (r.cod || "") === kv[0]; });
     var nm = codeName(kv[0]);
     if (nm === "미확인") {
-      for (var i = 0; i < agg.length; i++) {
-        if (agg[i].cod === kv[0] && agg[i].name) { nm = agg[i].name; break; }
+      for (var i = 0; i < rows.length; i++) {
+        if (rows[i].name) { nm = rows[i].name; break; }
       }
     }
     html += "<tr><td>" + esc(kv[0]) + "</td><td>" + esc(nm) + "</td>" +
-      "<td class='num'>" + kv[1] + "</td><td class='num'>" +
-      (total ? (kv[1] / total * 100).toFixed(1) + "%" : "-") + "</td></tr>";
+      "<td class='num'>" + fmtNum(kv[1]) + "</td><td class='num'>" +
+      (total ? (kv[1] / total * 100).toFixed(1) + "%" : "-") + "</td>" +
+      "<td class='wrap'>" + breakdown(rows, function (r) { return r.spec || "-"; }) + "</td>" +
+      "<td class='wrap'>" + breakdown(rows, function (r) { return r.machine || "-"; },
+        shortMachine) + "</td></tr>";
   });
   html += "</tbody>";
   document.getElementById("codeTable").innerHTML =
-    total ? html : "<tbody><tr><td class='empty'>삭제 상세 데이터가 없습니다.</td></tr></tbody>";
+    total ? html : "<tbody><tr><td class='empty'>상세 데이터가 없습니다.</td></tr></tbody>";
 
   // ---- 호기별 집계 ----
-  html = "<thead><tr><th>호기</th><th class='num'>건수</th></tr></thead><tbody>";
+  html = "<thead><tr><th>호기</th><th class='num'>본수</th></tr></thead><tbody>";
   countBy(agg, function (r) { return r.machine; }).forEach(function (kv) {
     html += "<tr><td>" + esc(kv[0] || "-") + "</td><td class='num'>" + kv[1] + "</td></tr>";
   });
   html += "</tbody>";
   document.getElementById("machineTable").innerHTML =
-    total ? html : "<tbody><tr><td class='empty'>삭제 상세 데이터가 없습니다.</td></tr></tbody>";
+    total ? html : "<tbody><tr><td class='empty'>상세 데이터가 없습니다.</td></tr></tbody>";
 
   // ---- 조별 집계 (A/B/C/D × 오전/오후/야간, 0건 포함) ----
   var teamCounts = {};
@@ -325,13 +340,13 @@ function render(data) {
   document.getElementById("teamTable").innerHTML = html;
 
   // ---- 규격별 집계 ----
-  html = "<thead><tr><th>규격</th><th class='num'>건수</th></tr></thead><tbody>";
+  html = "<thead><tr><th>규격</th><th class='num'>본수</th></tr></thead><tbody>";
   countBy(agg, function (r) { return r.spec || ""; }).forEach(function (kv) {
     html += "<tr><td>" + esc(kv[0]) + "</td><td class='num'>" + kv[1] + "</td></tr>";
   });
   html += "</tbody>";
   document.getElementById("specTable").innerHTML =
-    total ? html : "<tbody><tr><td class='empty'>삭제 상세 데이터가 없습니다.</td></tr></tbody>";
+    total ? html : "<tbody><tr><td class='empty'>상세 데이터가 없습니다.</td></tr></tbody>";
 
   // ---- 미삭제 상세 ----
   html = "<thead><tr><th>일자</th><th>시각</th><th>규격</th><th>호기</th><th>조</th><th>교대</th><th>불량</th>" +
@@ -346,7 +361,7 @@ function render(data) {
   });
   html += "</tbody>";
   document.getElementById("bulTable").innerHTML =
-    rows260.length ? html : "<tbody><tr><td class='empty'>미삭제 상세 데이터가 없습니다.</td></tr></tbody>";
+    rows260.length ? html : "<tbody><tr><td class='empty'>미상세 데이터가 없습니다.</td></tr></tbody>";
 
   // ---- 삭제 상세 ----
   html = "<thead><tr><th>삭제일자</th><th>규격</th><th>호기</th><th>조</th><th>교대</th><th>불량</th>" +
@@ -360,7 +375,7 @@ function render(data) {
   });
   html += "</tbody>";
   document.getElementById("detailTable").innerHTML =
-    total ? html : "<tbody><tr><td class='empty'>삭제 상세 데이터가 없습니다.</td></tr></tbody>";
+    total ? html : "<tbody><tr><td class='empty'>상세 데이터가 없습니다.</td></tr></tbody>";
 }
 
 function load(file) {
