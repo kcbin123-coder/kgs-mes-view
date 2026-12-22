@@ -110,6 +110,7 @@
 
 // 불량코드 -> 불량명 (Auto_Update.ps1의 $CodeName 표와 동일, 52종)
 var CODE_NAME = {
+  "B11": "BEAD BASE AIR",
   "B05": "BEAD LONG TOE", "B08": "BEAD위치불량",
   "C05": "PLY JOINT OPEN(재단)", "C06": "PLY JOINT OPEN(성형)",
   "C07": "TURN UP불량(CORD FOLDING)", "C11": "WIRE/CORD사　이탈（성형）", "C17": "TURN UP AIR",
@@ -135,6 +136,12 @@ var MACHINES_32 = {};
 ["C02","C03","C04","C05",
  "D01","D02","D03","D04","D05","D06","D07","D08","D09","D10","D11","D12",
  "E01","E04","E05","E06","E07","E08","E09","E10","E11"].forEach(function (m) { MACHINES_32[m] = true; });
+
+
+// 성형(공정 260) 불량코드 (사용자 목록 2026-12-22). 삭제이력에는 부서가
+// 없어서, 이 코드 + 우리 25대 호기인 것만 제조3-2로 본다.
+var CODES_260 = {};
+("B06 B11 B17 C01 C03 C04 C06 C07 C08 C11 C12 C14 C15 C16 C17 C18 E14 E26 E30 F04 F07 F08 F16 I01 I02 I05 I07 I08 I10 I11 I12 I14 P01 P02 P03 P04 P05 P06 P07 P08 P09 P10 S01 S02 S09 S11 S13 S19 S20 S25 T01 T02 T08 T11 T12 T13 T15 T16 T18 T19 T21").split(" ").forEach(function (c) { CODES_260[c] = true; });
 
 // 성형사No 예외: 규칙상 C04지만 실제 호기는 D04 (사용자 지정)
 var MACHINE_OVERRIDE = { "18C04121B": "D04" };
@@ -237,7 +244,8 @@ function render(data) {
   // 250W 삭제 상세는 3-2 호기 25대(성형사No 기준)만 남긴다.
   var rows560 = (data.qaas560_rows || []).filter(function (r) { return r.dept === "993"; });
   var rows250 = (data.qaas250_rows || []).filter(function (r) {
-    return !!MACHINES_32[machineOf(r.bfrsno)];
+    return !!MACHINES_32[machineOf(r.bfrsno)] &&
+      !!CODES_260[String(r.bfrcod || "").trim()];
   });
   document.getElementById("kpiDel").textContent = fmtNum(rows250.length);
 
