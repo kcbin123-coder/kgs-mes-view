@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제조3-2파트 CON 현황</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+         background: #f1f4f8; color: #1c2733; }
+  header { background: #1f3a5f; color: #fff; padding: 16px 20px 14px; }
+  header h1 { margin: 0 0 6px; font-size: 20px; }
+  header .meta { font-size: 13px; color: #c9d6e8; margin-bottom: 10px; }
+  header .meta b { color: #fff; }
+  main { max-width: 1080px; margin: 0 auto; padding: 16px 14px 30px; }
+  .kpis { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+  .kpi { flex: 1 1 180px; background: #fff; border: 1px solid #d7dee8; border-radius: 8px;
+         padding: 12px 16px; }
+  .kpi .kpi-label { font-size: 12px; color: #5a6b80; margin-bottom: 4px; }
+  .kpi .kpi-value { font-size: 26px; font-weight: 700; color: #1f3a5f; }
+  .kpi.main { border-color: #3f6fb5; background: #eef4fc; }
+  section { background: #fff; border: 1px solid #d7dee8; border-radius: 8px;
+            padding: 14px 16px; margin-bottom: 16px; }
+  section h2 { margin: 0 0 10px; font-size: 15px; color: #1f3a5f; }
+  section h2 .sub { font-size: 12px; color: #7a8a9e; font-weight: 400; }
+  .card { border: 1px solid #d98a8a; background: #fdf3f3; border-radius: 8px;
+          padding: 10px 12px; margin-bottom: 10px; }
+  .card h3 { margin: 0 0 4px; font-size: 14px; }
+  .card .nums { font-size: 13px; color: #33475e; line-height: 1.7; }
+  .card .vals { font-size: 12px; color: #5a6b80; margin-top: 4px; word-break: break-all; }
+  .trend { margin-top: 6px; }
+  .trend svg { width: 100%; height: auto; display: block; }
+  .trend .legend { font-size: 11px; color: #7a8a9e; margin-top: 2px; }
+  .tag { display: inline-block; padding: 1px 8px; border-radius: 9px; font-size: 11px;
+         background: #f6d9d9; color: #8f1d1d; font-weight: 700; }
+  .tag.alarm { background: #b3261e; color: #fff; }
+  .empty { color: #8a99ac; font-size: 13px; padding: 8px 0; line-height: 1.7; }
+  .rules { font-size: 12px; color: #5a6b80; line-height: 1.7; }
+  .tblwrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border: 1px solid #dde3ec; padding: 6px 8px; text-align: left;
+           vertical-align: top; }
+  th { background: #eef2f7; color: #1f3a5f; }
+  td .bad { color: #b3261e; font-weight: 700; }
+  td .warn { color: #b26a00; font-weight: 700; }
+  footer.note { font-size: 12px; color: #7a8a9e; line-height: 1.6; }
+</style>
+</head>
+<body>
+<nav style="display:flex;gap:6px;align-items:center;background:#1f3a5f;padding:9px 14px;font-size:14px;flex-wrap:wrap;"><a href="index.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">불량</a><a href="scrap.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">스크랩</a><a href="personnel.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">인원</a><a href="uf.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">성능추적</a><span style="color:#fff;font-weight:bold;background:#3f6fb5;padding:4px 12px;border-radius:4px;">CON</span></nav>
+<header>
+  <h1>제조3-2파트 CON 현황</h1>
+  <div class="meta"><b id="baseDate">-</b> · 기준 시각: <b id="genAt">-</b> · 알람 기준 ±6 4건↑ 또는 ±10 1건↑</div>
+  <div class="meta" id="srcLine">데이터: QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON 수집 대기 중</div>
+</header>
+<main>
+  <div class="kpis">
+    <div class="kpi main"><div class="kpi-label">이상 지속 (호기·규격)</div><div class="kpi-value" id="kpiFlag">-</div></div>
+    <div class="kpi"><div class="kpi-label">±10 이상 (기준일 샘플)</div><div class="kpi-value" id="kpiGe10">-</div></div>
+    <div class="kpi"><div class="kpi-label">±6 이상 (기준일 샘플)</div><div class="kpi-value" id="kpiGe6">-</div></div>
+    <div class="kpi"><div class="kpi-label">샘플 본수 (누적)</div><div class="kpi-value" id="kpiTires">-</div></div>
+    <div class="kpi"><div class="kpi-label">현재 가동중 (GWK 추정)</div><div class="kpi-value" id="kpiOperating">-</div></div>
+  </div>
+
+  <section>
+    <h2>CON 불량 이력 <span class="sub">판정 규칙</span></h2>
+    <div class="rules">
+      규칙: 규격별 최근 2회 테스트의 구간 절댓값 평균 중앙값 5 이상 또는 전수 절댓값 평균 중앙값 3.75 이상(후반 상승)이면 표시 ·
+      구간 4 미만·전수 3 미만 연속 2회 시 해제 · 간격 7일 이상 1개월 이내 런은 단독 판정
+      (1개월 넘게 비었다 복귀한 런은 단독 판정 제외) · 표시는 최근 7일 생산 규격만 (호기 전부 표기 · 샘플 최대 4개) ·
+      테스트 줄 끝의 형태(전반 상승형·후반 상승형·소수 극값형·방향 편중형)는 전수값 기준(전수 없으면 샘플 기준) ·
+      ±10이상은 전수 기준 병기 · 그래프는 전수(옅은 회색)를 함께 그리고 샘플 구간을 겹쳐 표시합니다.<br>
+      원본과 다른 점(데이터 없음): 센터조정 정보가 없어 "구간"은 센터 조정 전 구간이 아니라 샘플 본 구간(절댓값 평균)이고,
+      교체 생산분 런 대신 성형교대 테스트로 묶습니다. 전수는 이상 후보 호기·규격만 QTAT 일반데이터를 조회한 값입니다.
+      교체완 시각·이전 생산·센터조정 열은 데이터가 없어 "-"로 표시합니다.<br>
+      현재 가동 규격 배지: QABB 최신 행(없으면 샘플 본 최신 성형) 기준 현재 규격과 비교하고, 가동 여부는 GWK1460W
+      현재 교대 실적·생산종료시각으로 추정합니다. 검사 지연으로 교체 직후에는 늦게 반영될 수 있습니다.<br>
+      (+CON)/(-CON)은 가류 방향 뒤집힘을 반영한 실제 방향입니다. 뒤집힌 샘플은 "(+CON·뒤집힘)"처럼 표시됩니다.
+    </div>
+  </section>
+
+  <section>
+    <h2>이상 지속 중 <span class="sub">최근 7일 생산 규격</span></h2>
+    <div id="flagged"><div class="empty">데이터가 아직 없습니다.</div></div>
+  </section>
+
+  <section>
+    <h2>축 판정 <span class="sub">최근 3일 생산분</span></h2>
+    <div id="axis"><div class="empty">데이터가 아직 없습니다.</div></div>
+  </section>
+
+  <section>
+    <h2>오전 (1교대) <span class="sub" id="dateAm"></span></h2>
+    <div id="shiftAm"><div class="empty">데이터가 아직 없습니다.</div></div>
+  </section>
+
+  <section>
+    <h2>오후 (2교대) <span class="sub" id="datePm"></span></h2>
+    <div id="shiftPm"><div class="empty">데이터가 아직 없습니다.</div></div>
+  </section>
+
+  <section>
+    <h2>야간 (3교대) <span class="sub" id="dateNight"></span></h2>
+    <div id="shiftNight"><div class="empty">데이터가 아직 없습니다.</div></div>
+  </section>
+
+  <footer class="note">
+    데이터 출처: QABB480W(성형 4Tire 검사 Data 현황)에서 호기와 대표 TestNo를 가져와,
+    QTAT1K0W(규격별 UNIFORMITY 현황)에서 TestNo와 성형호기로 검색한 샘플 본 기록입니다.
+    제조3-2파트 호기 25대: C02·C03·C04·C05, D01~D12, E01·E04~E11.
+    아직 데이터가 없으면 회사 PC 수집기 폴더에서 collect_and_publish.bat를 한 번 실행해 주세요.
+  </footer>
+</main>
+
+<script>
+"use strict";
+
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+function fmt(v, digits) {
+  if (v === null || v === undefined) return "-";
+  return Number(v).toFixed(digits == null ? 2 : digits);
+}
+function signed(v) {
+  if (v === null || v === undefined) return "-";
+  return (v > 0 ? "+" : "") + Number(v).toFixed(2);
+}
+function dirLabel(v, flipped) {
+  var n = Number(v);
+  if (flipped) n = -n;
+  if (n > 0) return flipped ? "(+CON·뒤집힘)" : "(+CON)";
+  if (n < 0) return flipped ? "(-CON·뒤집힘)" : "(-CON)";
+  return flipped ? "(뒤집힘)" : "";
+}
+function withDir(v, flipped) { return signed(v) + dirLabel(v, flipped); }
+function sampleVal(x) {
+  // recent10 items are {value, flipped}; old JSON had plain numbers.
+  if (x !== null && typeof x === "object") return x;
+  return { value: x, flipped: false };
+}
+function valClass(v) {
+  var a = Math.abs(Number(v));
+  if (a >= 10) return "bad";
+  if (a >= 6) return "warn";
+  return "";
+}
+
+function currentBadge(x) {
+  if (!x || !x.current_status) return "";
+  var cls = x.current_status === "현재 가동 규격" ? "tag alarm" : "tag";
+  var txt = x.current_status +
+    (x.current_status === "이전 규격" && x.current_spec
+      ? " (현재: " + x.current_spec + ")" : "");
+  return ' <span class="' + cls + '">' + esc(txt) + "</span>";
+}
+
+function graphSVG(card) {
+  var pts = (card && card.series) || [];
+  var full = (card && card.full_series) || [];
+  if (!pts.length && !full.length) return "";
+  var W = 640, H = 130, L = 34, R = 8, T = 8, B = 18;
+  var all = full.concat(pts);
+  var vals = all.map(function (p) { return Number(p.value); });
+  var ymax = Math.max(11, Math.max.apply(null, vals));
+  var ymin = Math.min(-11, Math.min.apply(null, vals));
+  var pad = (ymax - ymin) * 0.05;
+  ymax += pad; ymin -= pad;
+  var times = all.map(function (p) { return String(p.dt || ""); })
+    .filter(function (d) { return d.length >= 12; }).sort();
+  var t0 = times.length ? times[0] : "", t1 = times.length ? times[times.length - 1] : "";
+  function X(p, i, n) {
+    var d = String(p.dt || "");
+    if (t0 && t1 && t0 !== t1 && d.length >= 12) {
+      var a = Date.UTC(+t0.slice(0,4), +t0.slice(4,6)-1, +t0.slice(6,8),
+                       +t0.slice(8,10), +t0.slice(10,12));
+      var b = Date.UTC(+t1.slice(0,4), +t1.slice(4,6)-1, +t1.slice(6,8),
+                       +t1.slice(8,10), +t1.slice(10,12));
+      var c = Date.UTC(+d.slice(0,4), +d.slice(4,6)-1, +d.slice(6,8),
+                       +d.slice(8,10), +d.slice(10,12));
+      if (b > a) return L + (W - L - R) * (c - a) / (b - a);
+    }
+    return n === 1 ? (L + W - R) / 2 : L + (W - L - R) * i / (n - 1);
+  }
+  function Y(v) { return T + (H - T - B) * (ymax - v) / (ymax - ymin); }
+  function hline(v, color, dash, label) {
+    if (v < ymin || v > ymax) return "";
+    return '<line x1="' + L + '" y1="' + Y(v).toFixed(1) + '" x2="' + (W - R) +
+      '" y2="' + Y(v).toFixed(1) + '" stroke="' + color + '" stroke-width="1"' +
+      (dash ? ' stroke-dasharray="5,4"' : "") + '/>' +
+      '<text x="2" y="' + (Y(v) + 3).toFixed(1) +
+      '" font-size="9" fill="' + color + '">' + label + "</text>";
+  }
+  function poly(arr, color, width) {
+    if (arr.length < 2) return "";
+    return '<polyline fill="none" stroke="' + color + '" stroke-width="' +
+      width + '" points="' + arr.map(function (p, i) {
+        return X(p, i, arr.length).toFixed(1) + "," +
+          Y(Number(p.value)).toFixed(1);
+      }).join(" ") + '"/>';
+  }
+  var fullCircles = full.map(function (p, i) {
+    return '<circle cx="' + X(p, i, full.length).toFixed(1) + '" cy="' +
+      Y(Number(p.value)).toFixed(1) + '" r="1.6" fill="#c3ccd9"/>';
+  }).join("");
+  var circles = pts.map(function (p, i) {
+    var v = Number(p.value), a = Math.abs(v);
+    var color = a >= 10 ? "#b3261e" : (a >= 6 ? "#e08a00" : "#33475e");
+    var r = a >= 6 ? 3.2 : 2.4;
+    return '<circle cx="' + X(p, i, pts.length).toFixed(1) + '" cy="' +
+      Y(v).toFixed(1) + '" r="' + r + '" fill="' + color + '"' +
+      (p.flipped ? ' stroke="#222" stroke-width="1.5"' : "") + '/>';
+  }).join("");
+  function dateLabel(d) {
+    return d && d.length >= 8 ? d.slice(4, 6) + "-" + d.slice(6, 8) : "";
+  }
+  var svg = '<svg viewBox="0 0 ' + W + " " + H + '" role="img">' +
+    hline(10, "#b3261e", true, "+10") + hline(6, "#e08a00", true, "+6") +
+    hline(0, "#5a6b80", false, "0") +
+    hline(-6, "#e08a00", true, "-6") + hline(-10, "#b3261e", true, "-10") +
+    poly(full, "#d5dce6", 1) + fullCircles +
+    poly(pts, "#7d90ab", 1.5) + circles +
+    '<text x="' + L + '" y="' + (H - 4) + '" font-size="9" fill="#7a8a9e">' +
+    esc(dateLabel(t0)) + "</text>" +
+    '<text x="' + (W - R - 30) + '" y="' + (H - 4) +
+    '" font-size="9" fill="#7a8a9e">' + esc(dateLabel(t1)) +
+    "</text></svg>";
+  return '<div class="trend">' + svg +
+    '<div class="legend">옅은 회색 = 전수 · 진한 점 = 샘플 구간 · 실선 0 · 주황 점선 ±6 · 빨간 점선 ±10 · 검은 테두리 점 = 뒤집힘</div></div>';
+}
+
+function mmdd(date) {
+  var d = String(date || "");
+  return d.length >= 10 ? d.slice(5, 7) + "/" + d.slice(8, 10) : d;
+}
+
+function testLine(f, t) {
+  var full = null;
+  (f.full_tests || []).forEach(function (x) {
+    if (x.date === t.date && x.shift === t.shift) full = x;
+  });
+  var testnos = (t.testnos || []).join(",") ||
+    (full && (full.testnos || []).join(",")) || "-";
+  var samples = (t.samples || []).slice(-4).map(function (s) {
+    return withDir(s.value, s.flipped) + (s.time ? " " + esc(s.time) : "");
+  }).join(" · ");
+  var s = "Test " + esc(testnos) + " · " + esc(mmdd(t.date)) + " · " +
+    esc(f.machine) + " · 판정 구간(샘플) " + t.n + "개 · 절댓값 평균 " +
+    fmt(t.abs_mean) +
+    (full ? " · 전수 평균 " + fmt(full.abs_mean) + " (" + full.n + "본)"
+          : " · 전수 -") +
+    " · 평균 " + signed(full ? full.mean : t.mean) +
+    (f.form ? " · " + esc(f.form) : "") +
+    (full && full.count_ge10
+      ? " · ±10이상: " + full.count_ge10 + "건" +
+        (full.max_sample
+          ? " (" + withDir(full.max_sample.value, full.max_sample.flipped) + ")"
+          : "")
+      : (t.count_ge10 ? " · ±10이상(샘플): " + t.count_ge10 + "건" : ""));
+  if (samples) s += "<br>샘플 " + samples;
+  return s;
+}
+
+function cardHTML(f) {
+  var tags = currentBadge(f);
+  if (f.alarm) tags += ' <span class="tag alarm">알람</span>';
+  var judge = f.solo
+    ? "단독 판정 (최근 런 구간 " + fmt(f.latest_seg) + " · 전수 " +
+      fmt(f.latest_full) + ")"
+    : "최근 2회 중앙값 구간 " + fmt(f.median_seg_last2 != null
+        ? f.median_seg_last2 : f.median_abs_last2) + " · 전수 " +
+      fmt(f.median_full_last2);
+  var tests = (f.tests || []).map(function (t) {
+    return testLine(f, t);
+  }).join("<br>");
+  var fullNote = "";
+  if (!(f.full_tests || []).length && f.full_error)
+    fullNote = "<br>전수 조회 실패 또는 대기 중 — 샘플 구간만 표시합니다.";
+  return '<div class="card"><h3>' + esc(f.spec) + " · " + esc(f.machine) +
+    " · 이상 지속 중 (연속 낮음 " + (f.low_streak || 0) + "/2) · " +
+    esc(judge) + (f.basis ? " · " + esc(f.basis) : "") + tags +
+    '</h3><div class="nums">' + tests + fullNote + "</div>" +
+    graphSVG(f) + "</div>";
+}
+
+function flaggedHTML(flagged) {
+  if (!flagged.length)
+    return '<div class="empty">이상 지속 항목이 없습니다.</div>';
+  var html = "", cur = null;
+  flagged.forEach(function (f) {
+    if (f.last_date !== cur) {
+      cur = f.last_date;
+      html += '<h3 style="margin:14px 0 8px;font-size:14px;color:#1f3a5f;">' +
+        esc(cur) + "</h3>";
+    }
+    html += cardHTML(f);
+  });
+  return html;
+}
+
+function shiftTableHTML(rows, ge10rows) {
+  rows = rows || [];
+  var html = "";
+  if (!rows.length) {
+    html = '<div class="empty">해당없음</div>';
+  } else {
+    html = '<div class="tblwrap"><table><thead><tr>' +
+      "<th>성형호기</th><th>규격</th><th>샘플데이터</th><th>최근 10건</th><th>센터조정</th>" +
+      "</tr></thead><tbody>" + rows.map(function (r) {
+        var recent = (r.recent10 || []).map(function (x) {
+          var it = sampleVal(x);
+          var c = valClass(it.value);
+          var txt = withDir(it.value, it.flipped);
+          return c ? '<span class="' + c + '">' + txt + "</span>" : txt;
+        }).join(" · ");
+        var sampleData = (r.samples || []).slice(-4).map(function (s) {
+          return withDir(s.value, s.flipped) +
+            (s.time ? " " + esc(s.time) : "");
+        }).join("<br>");
+        if (!sampleData) sampleData = recent;
+        var status = r.operating === true ? "생산중"
+          : (r.operating === false ? "미가동" : "가동 확인 불가");
+        return "<tr><td>" + esc(r.machine) +
+          ((r.testnos || []).length
+            ? "<br>Test " + esc(r.testnos.join(",")) : "") +
+          (r.alarm ? '<br><span class="tag alarm">알람</span>' : "") +
+          "</td><td>" + esc(status) + " " + esc(r.spec) +
+          currentBadge(r) +
+          "<br>절대값 평균: " + fmt(r.abs_mean) + "kgf (샘플 " + r.n +
+          "본 · 평균 " + signed(r.mean) + ")" +
+          (r.pqty != null
+            ? "<br>실적 " + r.pqty + "본" +
+              (r.drat != null ? " · 가동률 " + fmt(r.drat, 1) + "%" : "") +
+              (r.detim ? " · 생산종료 " + esc(r.detim) : "")
+            : "") +
+          "<br>교체완: - · &lt;이전 생산&gt; 절댓값 평균: -" +
+          (r.count_pos != null
+            ? "<br>방향 (+CON) " + r.count_pos + "건 / (-CON) " +
+              r.count_neg + "건" +
+              (r.count_flipped ? " · 뒤집힘 " + r.count_flipped + "건" : "")
+            : "") +
+          "</td><td>" + sampleData +
+          "<br>±6 " + r.count_ge6 + "건 · ±10 " + r.count_ge10 +
+          "건</td><td>" + recent + "</td><td>-</td></tr>";
+      }).join("") + "</tbody></table></div>";
+  }
+  var g = ge10rows || [];
+  html += '<div class="vals" style="margin-top:8px;">±10 이상: ' +
+    (g.length ? g.map(function (x) {
+      return esc(x.machine) + " " + esc(x.spec) + " " +
+        withDir(x.value, x.flipped) +
+        (x.current_status ? " [" + esc(x.current_status) + "]" : "") +
+        (x.time ? " " + esc(x.time) : "");
+    }).join(" · ") : "없음") + "</div>";
+  return html;
+}
+
+function axisHTML(axis) {
+  if (!axis || !axis.length)
+    return '<div class="empty">최근 3일 축 의심 항목이 없습니다.</div>';
+  return axis.map(function (a) {
+    return '<div class="card"><h3>' + esc(a.kind) + '</h3>' +
+      '<div class="nums">' + esc(a.detail) + "</div></div>";
+  }).join("");
+}
+
+function render(data) {
+  var sm = data.summary || {};
+  document.getElementById("baseDate").textContent = data.date || "-";
+  document.getElementById("genAt").textContent = data.generated_at || "-";
+  if (data.source)
+    document.getElementById("srcLine").textContent = "데이터: " + data.source;
+  document.getElementById("kpiFlag").textContent = sm.flagged != null ? sm.flagged : "-";
+  document.getElementById("kpiGe10").textContent = sm.ge10_today != null ? sm.ge10_today : "-";
+  document.getElementById("kpiGe6").textContent = sm.ge6_today != null ? sm.ge6_today : "-";
+  document.getElementById("kpiTires").textContent = sm.tires != null ? sm.tires : "-";
+  var opEl = document.getElementById("kpiOperating");
+  if (opEl) opEl.textContent = sm.operating != null
+    ? sm.operating + " / " + (sm.operating_total || 25) + "대" : "-";
+  var flagged = data.flagged || [];
+  document.getElementById("flagged").innerHTML = flaggedHTML(flagged);
+  document.getElementById("axis").innerHTML = axisHTML(data.axis);
+  var shifts = data.shifts || {};
+  var ge10 = data.ge10 || [];
+  function byShift(name) {
+    return ge10.filter(function (x) { return x.shift === name; });
+  }
+  document.getElementById("dateAm").textContent = data.date || "";
+  document.getElementById("datePm").textContent = data.date || "";
+  document.getElementById("dateNight").textContent = data.date || "";
+  document.getElementById("shiftAm").innerHTML =
+    shiftTableHTML(shifts["오전"], byShift("오전"));
+  document.getElementById("shiftPm").innerHTML =
+    shiftTableHTML(shifts["오후"], byShift("오후"));
+  document.getElementById("shiftNight").innerHTML =
+    shiftTableHTML(shifts["야간"], byShift("야간"));
+}
+
+if (typeof document !== "undefined" && typeof fetch !== "undefined") {
+  fetch("con_latest.json", { cache: "no-store" })
+    .then(function (res) {
+      if (!res.ok) throw new Error("con_latest.json 없음 (HTTP " + res.status + ")");
+      return res.json();
+    })
+    .then(render)
+    .catch(function (e) {
+      document.getElementById("srcLine").textContent =
+        "데이터가 아직 없습니다. 회사 PC에서 collect_and_publish.bat를 한 번 실행해 주세요. (" +
+        e.message + ")";
+    });
+}
+</script>
+</body>
+</html>
