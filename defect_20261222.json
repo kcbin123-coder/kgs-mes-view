@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261222",
-  "generated_at": "2026-12-22 18:05:12",
+  "generated_at": "2026-12-22 20:05:09",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 18,
-    "qaas260_bon": 18.0,
-    "dept993_pcrtot": 18.0,
-    "pcr_total_all_parts": 18.0,
+    "qaas260_rows": 21,
+    "qaas260_bon": 21.0,
+    "dept993_pcrtot": 21.0,
+    "pcr_total_all_parts": 21.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "16.0",
-      "pcrbb": "2.0",
+      "pcrbb": "5.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "18.0"
+      "pcrtot": "21.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1068",
-      "tbrbb": "404",
+      "tbrbb": "694",
       "tbrcc": "0",
       "pcraa": "11544",
-      "pcrbb": "4559",
+      "pcrbb": "7514",
       "pcrcc": "0",
-      "tbrtotal": "1472",
-      "pcrtotal": "16103"
+      "tbrtotal": "1762",
+      "pcrtotal": "19058"
     }
   ],
   "qaas250_rows": [],
@@ -110,6 +110,42 @@
       "b02sno": "22D06041A",
       "b02sho": "D06",
       "b02rem": "S/D",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261222",
+      "b02tim": "1903",
+      "b02itdsc": "KH 225/40 R18 XLLPS723Y",
+      "b02cod": "C11",
+      "a06bna": "WIRE/CORD사　이탈（성형）",
+      "b02bon": "1",
+      "b02sno": "19D02089C",
+      "b02sho": "D02",
+      "b02rem": "WIRE사 이탈성형",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261222",
+      "b02tim": "1906",
+      "b02itdsc": "KH 235/45 R19 XLLTA91H3",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "22C03238A",
+      "b02sho": "C03",
+      "b02rem": "반",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261222",
+      "b02tim": "1953",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "22D07116A",
+      "b02sho": "D07",
+      "b02rem": "압",
       "deptn": "제조3-2파트(G)"
     },
     {
