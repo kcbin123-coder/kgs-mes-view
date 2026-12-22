@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261222",
-  "generated_at": "2026-12-23 05:05:07",
+  "generated_at": "2026-12-23 06:05:10",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 44,
-    "qaas260_bon": 44.0,
-    "dept993_pcrtot": 44.0,
-    "pcr_total_all_parts": 44.0,
+    "qaas260_rows": 50,
+    "qaas260_bon": 50.0,
+    "dept993_pcrtot": 50.0,
+    "pcr_total_all_parts": 50.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "16.0",
       "pcrbb": "6.0",
-      "pcrcc": "22.0",
+      "pcrcc": "28.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "44.0"
+      "pcrtot": "50.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1068",
       "tbrbb": "1125",
-      "tbrcc": "848",
+      "tbrcc": "996",
       "pcraa": "11544",
       "pcrbb": "11826",
-      "pcrcc": "8668",
-      "tbrtotal": "3041",
-      "pcrtotal": "32038"
+      "pcrcc": "10064",
+      "tbrtotal": "3189",
+      "pcrtotal": "33434"
     }
   ],
   "qaas250_rows": [],
@@ -206,6 +206,18 @@
       "b02sno": "22E09151B",
       "b02sho": "E09",
       "b02rem": "압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261222",
+      "b02tim": "0518",
+      "b02itdsc": "KH 205/55 R16 04LHS52A7",
+      "b02cod": "S01",
+      "a06bna": "SIDE AIR",
+      "b02bon": "1",
+      "b02sno": "22E05083C",
+      "b02sho": "E05",
+      "b02rem": "",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -566,6 +578,66 @@
       "b02sno": "22E07203B",
       "b02sho": "E07",
       "b02rem": "1.81",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261222",
+      "b02tim": "0542",
+      "b02itdsc": "KH 155/65 R14 04LHA323T",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "22D04189A",
+      "b02sho": "D04",
+      "b02rem": "-13.3",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261222",
+      "b02tim": "0544",
+      "b02itdsc": "KH 155/65 R14 04LHA323T",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "22D04178A",
+      "b02sho": "D04",
+      "b02rem": "-11.1",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261222",
+      "b02tim": "0559",
+      "b02itdsc": "KH 155/65 R14 04LHA323T",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "22D04163A",
+      "b02sho": "D04",
+      "b02rem": "-12.5",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261222",
+      "b02tim": "0600",
+      "b02itdsc": "KH 155/65 R14 04LHA323T",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "22D04157A",
+      "b02sho": "D04",
+      "b02rem": "-12.5",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261222",
+      "b02tim": "0601",
+      "b02itdsc": "KH 155/65 R14 04LHA323T",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "22D04164A",
+      "b02sho": "D04",
+      "b02rem": "-11.31",
       "deptn": "제조3-2파트(G)"
     }
   ]
