@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261222",
-  "generated_at": "2026-12-22 21:05:19",
+  "generated_at": "2026-12-22 22:05:17",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 21,
-    "qaas260_bon": 21.0,
-    "dept993_pcrtot": 21.0,
-    "pcr_total_all_parts": 21.0,
+    "qaas260_rows": 22,
+    "qaas260_bon": 22.0,
+    "dept993_pcrtot": 22.0,
+    "pcr_total_all_parts": 22.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "16.0",
-      "pcrbb": "5.0",
+      "pcrbb": "6.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "21.0"
+      "pcrtot": "22.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1068",
-      "tbrbb": "833",
+      "tbrbb": "991",
       "tbrcc": "0",
       "pcraa": "11544",
-      "pcrbb": "8993",
+      "pcrbb": "10467",
       "pcrcc": "0",
-      "tbrtotal": "1901",
-      "pcrtotal": "20537"
+      "tbrtotal": "2059",
+      "pcrtotal": "22011"
     }
   ],
   "qaas250_rows": [],
@@ -146,6 +146,18 @@
       "b02sno": "22D07116A",
       "b02sho": "D07",
       "b02rem": "압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261222",
+      "b02tim": "2100",
+      "b02itdsc": "KH 215/50 R18 04LES31SH",
+      "b02cod": "C17",
+      "a06bna": "TURN UP AIR",
+      "b02bon": "1",
+      "b02sno": "22E01266A",
+      "b02sho": "E01",
+      "b02rem": "반",
       "deptn": "제조3-2파트(G)"
     },
     {

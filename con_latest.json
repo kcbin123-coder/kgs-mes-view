@@ -1,9 +1,9 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22 21:06:55",
+  "generated_at": "2026-12-22 22:07:03",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 7469,
+    "tires": 7470,
     "tests": 1946,
     "flagged": 12,
     "candidates": 18,
@@ -375,6 +375,51 @@
           "dt": "20261222210645",
           "value": 7.34,
           "flipped": false
+        },
+        {
+          "dt": "20261222211813",
+          "value": 6.12,
+          "flipped": false
+        },
+        {
+          "dt": "20261222213822",
+          "value": -13.14,
+          "flipped": false
+        },
+        {
+          "dt": "20261222214432",
+          "value": 9.89,
+          "flipped": false
+        },
+        {
+          "dt": "20261222214512",
+          "value": 10.09,
+          "flipped": false
+        },
+        {
+          "dt": "20261222214756",
+          "value": -12.43,
+          "flipped": false
+        },
+        {
+          "dt": "20261222215852",
+          "value": 8.15,
+          "flipped": false
+        },
+        {
+          "dt": "20261222215932",
+          "value": 11.93,
+          "flipped": false
+        },
+        {
+          "dt": "20261222220339",
+          "value": 5.4,
+          "flipped": false
+        },
+        {
+          "dt": "20261222221025",
+          "value": 9.48,
+          "flipped": false
         }
       ],
       "full_tests": [
@@ -385,22 +430,22 @@
           "testnos": [
             "741"
           ],
-          "n": 7,
-          "mean": 0.14,
-          "abs_mean": 8.16,
-          "median_abs": 8.05,
-          "max_abs": 10.69,
-          "count_ge6": 7,
-          "count_ge10": 1,
-          "count_pos": 4,
-          "count_neg": 3,
+          "n": 16,
+          "mean": 2.28,
+          "abs_mean": 8.99,
+          "median_abs": 8.71,
+          "max_abs": 13.14,
+          "count_ge6": 15,
+          "count_ge10": 5,
+          "count_pos": 11,
+          "count_neg": 5,
           "count_flipped": 0,
           "sample_n": 3,
           "max_sample": {
-            "value": -10.69,
-            "time": "20:39",
+            "value": -13.14,
+            "time": "21:38",
             "flipped": false,
-            "bulot": "D0422A092"
+            "bulot": "D0422A088"
           }
         },
         {
@@ -443,7 +488,7 @@
       "solo": false,
       "low_streak": 1,
       "median_seg_last2": 5.62,
-      "median_full_last2": 5.46,
+      "median_full_last2": 5.87,
       "latest_seg": 2.75,
       "latest_full": 2.75,
       "form": "후반 상승형",
@@ -1082,6 +1127,56 @@
           "dt": "20261222210604",
           "value": -3.66,
           "flipped": false
+        },
+        {
+          "dt": "20261222210731",
+          "value": -3.3,
+          "flipped": false
+        },
+        {
+          "dt": "20261222212340",
+          "value": -3.56,
+          "flipped": false
+        },
+        {
+          "dt": "20261222212548",
+          "value": -1.42,
+          "flipped": false
+        },
+        {
+          "dt": "20261222212945",
+          "value": -1.11,
+          "flipped": false
+        },
+        {
+          "dt": "20261222213702",
+          "value": -3.97,
+          "flipped": false
+        },
+        {
+          "dt": "20261222214151",
+          "value": -4.58,
+          "flipped": false
+        },
+        {
+          "dt": "20261222214715",
+          "value": -3.35,
+          "flipped": false
+        },
+        {
+          "dt": "20261222215144",
+          "value": -1.72,
+          "flipped": false
+        },
+        {
+          "dt": "20261222220156",
+          "value": -3.97,
+          "flipped": false
+        },
+        {
+          "dt": "20261222220636",
+          "value": -4.88,
+          "flipped": false
         }
       ],
       "full_tests": [
@@ -1142,31 +1237,31 @@
           "testnos": [
             "752"
           ],
-          "n": 12,
-          "mean": -2.26,
-          "abs_mean": 3.15,
-          "median_abs": 3.41,
-          "max_abs": 4.17,
+          "n": 22,
+          "mean": -2.68,
+          "abs_mean": 3.16,
+          "median_abs": 3.46,
+          "max_abs": 4.88,
           "count_ge6": 0,
           "count_ge10": 0,
           "count_pos": 3,
-          "count_neg": 9,
+          "count_neg": 19,
           "count_flipped": 0,
           "sample_n": 0,
           "max_sample": {
-            "value": -4.17,
-            "time": "20:11",
+            "value": -4.88,
+            "time": "22:06",
             "flipped": false,
-            "bulot": "D1022B065"
+            "bulot": "D1022B048"
           }
         }
       ],
       "full_summary": {
         "date": "2026-12-22",
         "shift": "오후",
-        "n": 12,
-        "abs_mean": 3.15,
-        "mean": -2.26,
+        "n": 22,
+        "abs_mean": 3.16,
+        "mean": -2.68,
         "ge6": 0,
         "ge10": 0
       },
@@ -1178,10 +1273,10 @@
       "median_full_last2": 3.39,
       "latest_seg": 3.39,
       "latest_full": 3.39,
-      "form": "",
+      "form": "방향 편중형",
       "form_basis": "전수",
       "current_status": "이전 규격",
-      "current_spec": "P195/65R15 SLLKH253E",
+      "current_spec": "185/65 R15 04LHS52H7",
       "operating": true
     },
     {
@@ -1724,8 +1819,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221000602",
-          "value": 1.17,
+          "dt": "20261221000846",
+          "value": -3.61,
           "flipped": false
         },
         {
@@ -1734,8 +1829,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221001402",
-          "value": -1.09,
+          "dt": "20261221002137",
+          "value": 1.2,
           "flipped": false
         },
         {
@@ -1744,8 +1839,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221002718",
-          "value": -2.09,
+          "dt": "20261221004221",
+          "value": -1.26,
           "flipped": false
         },
         {
@@ -1754,8 +1849,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221005243",
-          "value": -1.46,
+          "dt": "20261221005552",
+          "value": -0.38,
           "flipped": false
         },
         {
@@ -1764,8 +1859,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221010248",
-          "value": 0.47,
+          "dt": "20261221010446",
+          "value": 0.85,
           "flipped": false
         },
         {
@@ -1774,8 +1869,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221020014",
-          "value": -4.37,
+          "dt": "20261221021637",
+          "value": -0.37,
           "flipped": false
         },
         {
@@ -1784,18 +1879,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221024552",
-          "value": 3.13,
-          "flipped": false
-        },
-        {
           "dt": "20261221025158",
           "value": -1.7,
           "flipped": false
         },
         {
-          "dt": "20261221030334",
-          "value": -3.28,
+          "dt": "20261221025424",
+          "value": 4.22,
           "flipped": false
         },
         {
@@ -1804,8 +1894,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221033101",
-          "value": 3.98,
+          "dt": "20261221032009",
+          "value": 3.75,
           "flipped": false
         },
         {
@@ -1814,8 +1904,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221040255",
-          "value": -1.95,
+          "dt": "20261221035036",
+          "value": -0.15,
           "flipped": false
         },
         {
@@ -1824,8 +1914,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221044907",
-          "value": 9.8,
+          "dt": "20261221041626",
+          "value": 0.14,
           "flipped": false
         },
         {
@@ -1834,8 +1924,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221051330",
-          "value": 0.35,
+          "dt": "20261221045722",
+          "value": 5.4,
           "flipped": false
         },
         {
@@ -1844,8 +1934,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221055014",
-          "value": -1.48,
+          "dt": "20261221053227",
+          "value": -1.34,
           "flipped": false
         },
         {
@@ -1919,8 +2009,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221101042",
-          "value": -5.41,
+          "dt": "20261221102227",
+          "value": 5.25,
           "flipped": false
         },
         {
@@ -1929,8 +2019,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221103435",
-          "value": -3.23,
+          "dt": "20261221103608",
+          "value": -1.83,
           "flipped": false
         },
         {
@@ -1939,8 +2029,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221110209",
-          "value": 3.18,
+          "dt": "20261221110411",
+          "value": 1.24,
           "flipped": false
         },
         {
@@ -1949,8 +2039,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221110836",
-          "value": 1.17,
+          "dt": "20261221110905",
+          "value": -3.54,
           "flipped": false
         },
         {
@@ -1959,8 +2049,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221112639",
-          "value": -7.67,
+          "dt": "20261221113407",
+          "value": -3.12,
           "flipped": false
         },
         {
@@ -1969,8 +2059,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221121829",
-          "value": 4.54,
+          "dt": "20261221122130",
+          "value": -1.84,
           "flipped": false
         },
         {
@@ -1979,8 +2069,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221124422",
-          "value": 1.28,
+          "dt": "20261221181955",
+          "value": -1.0,
           "flipped": false
         },
         {
@@ -1989,18 +2079,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221182805",
-          "value": -1.72,
-          "flipped": false
-        },
-        {
           "dt": "20261221183324",
           "value": 0.53,
           "flipped": false
         },
         {
-          "dt": "20261221184806",
-          "value": -2.29,
+          "dt": "20261221183938",
+          "value": 1.38,
           "flipped": false
         },
         {
@@ -2009,8 +2094,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221191518",
-          "value": 3.64,
+          "dt": "20261221185719",
+          "value": -0.33,
           "flipped": false
         },
         {
@@ -2019,8 +2104,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221194419",
-          "value": -0.96,
+          "dt": "20261221194307",
+          "value": -0.58,
           "flipped": false
         },
         {
@@ -2029,8 +2114,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221202641",
-          "value": 1.46,
+          "dt": "20261221200515",
+          "value": -2.0,
           "flipped": false
         },
         {
@@ -2039,8 +2124,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221203000",
-          "value": -1.6,
+          "dt": "20261221202959",
+          "value": -0.84,
           "flipped": false
         },
         {
@@ -2049,8 +2134,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221204239",
-          "value": 1.14,
+          "dt": "20261221203855",
+          "value": 3.12,
           "flipped": false
         },
         {
@@ -2069,8 +2154,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221213425",
-          "value": -3.61,
+          "dt": "20261221214718",
+          "value": -2.34,
           "flipped": false
         },
         {
@@ -2079,8 +2164,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221214928",
-          "value": -9.04,
+          "dt": "20261221221449",
+          "value": 2.24,
           "flipped": false
         },
         {
@@ -2089,8 +2174,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221222133",
-          "value": -1.39,
+          "dt": "20261221223305",
+          "value": 2.44,
           "flipped": false
         },
         {
@@ -2099,8 +2184,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221223653",
-          "value": 0.42,
+          "dt": "20261221230127",
+          "value": -2.29,
           "flipped": false
         },
         {
@@ -2109,8 +2194,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221230815",
-          "value": -3.37,
+          "dt": "20261221233316",
+          "value": 2.52,
           "flipped": false
         },
         {
@@ -2119,18 +2204,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221234825",
-          "value": -0.89,
-          "flipped": false
-        },
-        {
           "dt": "20261221234908",
           "value": 1.28,
           "flipped": false
         },
         {
-          "dt": "20261221235512",
-          "value": 2.25,
+          "dt": "20261221234941",
+          "value": -0.25,
           "flipped": false
         },
         {
@@ -2139,8 +2219,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222001626",
-          "value": 1.14,
+          "dt": "20261222000507",
+          "value": -1.09,
           "flipped": false
         },
         {
@@ -2149,8 +2229,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222003316",
-          "value": -0.73,
+          "dt": "20261222003310",
+          "value": -0.11,
           "flipped": false
         },
         {
@@ -2159,8 +2239,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222004732",
-          "value": -1.69,
+          "dt": "20261222004411",
+          "value": 1.11,
           "flipped": false
         },
         {
@@ -2169,8 +2249,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222005830",
-          "value": -1.09,
+          "dt": "20261222005824",
+          "value": -0.22,
           "flipped": false
         },
         {
@@ -2179,8 +2259,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222014155",
-          "value": -1.37,
+          "dt": "20261222012538",
+          "value": 1.36,
           "flipped": false
         },
         {
@@ -2254,8 +2334,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222035048",
-          "value": 2.56,
+          "dt": "20261222035120",
+          "value": 4.13,
           "flipped": false
         },
         {
@@ -2264,8 +2344,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222041828",
-          "value": 1.83,
+          "dt": "20261222041913",
+          "value": 5.1,
           "flipped": false
         },
         {
@@ -2274,8 +2354,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222042809",
-          "value": -1.45,
+          "dt": "20261222043203",
+          "value": 3.02,
           "flipped": false
         },
         {
@@ -2284,8 +2364,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222043814",
-          "value": -2.72,
+          "dt": "20261222044706",
+          "value": -1.52,
           "flipped": false
         },
         {
@@ -2294,8 +2374,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222045849",
-          "value": -2.09,
+          "dt": "20261222050244",
+          "value": -1.41,
           "flipped": false
         },
         {
@@ -2304,8 +2384,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222050736",
-          "value": -2.46,
+          "dt": "20261222052432",
+          "value": -0.97,
           "flipped": false
         },
         {
@@ -2314,18 +2394,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222053708",
-          "value": 2.5,
-          "flipped": false
-        },
-        {
           "dt": "20261222053816",
           "value": -0.51,
           "flipped": false
         },
         {
-          "dt": "20261222055750",
-          "value": 2.13,
+          "dt": "20261222055511",
+          "value": -0.68,
           "flipped": false
         },
         {
@@ -2334,8 +2409,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222061019",
-          "value": -2.32,
+          "dt": "20261222060459",
+          "value": -1.58,
           "flipped": false
         },
         {
@@ -2344,8 +2419,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222063910",
-          "value": -0.09,
+          "dt": "20261222063740",
+          "value": 0.04,
           "flipped": false
         },
         {
@@ -2354,8 +2429,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222070434",
-          "value": -2.27,
+          "dt": "20261222064311",
+          "value": -2.39,
           "flipped": false
         },
         {
@@ -2364,8 +2439,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222074303",
-          "value": 1.04,
+          "dt": "20261222073332",
+          "value": -1.68,
           "flipped": false
         },
         {
@@ -2374,8 +2449,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222075830",
-          "value": 0.28,
+          "dt": "20261222075422",
+          "value": 0.06,
           "flipped": false
         },
         {
@@ -2404,8 +2479,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222085543",
-          "value": -2.04,
+          "dt": "20261222090326",
+          "value": -5.75,
           "flipped": false
         },
         {
@@ -2414,8 +2489,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222091347",
-          "value": -3.61,
+          "dt": "20261222091617",
+          "value": 0.72,
           "flipped": false
         },
         {
@@ -2424,8 +2499,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222092607",
-          "value": -0.29,
+          "dt": "20261222100105",
+          "value": -1.32,
           "flipped": false
         },
         {
@@ -2434,8 +2509,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222104354",
-          "value": 3.16,
+          "dt": "20261222114441",
+          "value": -5.26,
           "flipped": false
         },
         {
@@ -2444,18 +2519,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222115404",
-          "value": -5.27,
-          "flipped": false
-        },
-        {
           "dt": "20261222115917",
           "value": -6.26,
           "flipped": false
         },
         {
-          "dt": "20261222120056",
-          "value": -4.13,
+          "dt": "20261222115956",
+          "value": -0.79,
           "flipped": false
         },
         {
@@ -2464,8 +2534,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222123316",
-          "value": -3.54,
+          "dt": "20261222123242",
+          "value": 2.03,
           "flipped": false
         },
         {
@@ -2474,8 +2544,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222124650",
-          "value": 0.67,
+          "dt": "20261222124522",
+          "value": 2.52,
           "flipped": false
         },
         {
@@ -2484,8 +2554,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222132530",
-          "value": -1.79,
+          "dt": "20261222132029",
+          "value": -2.19,
           "flipped": false
         },
         {
@@ -2494,8 +2564,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222133450",
-          "value": -2.64,
+          "dt": "20261222133421",
+          "value": -3.13,
           "flipped": false
         },
         {
@@ -2504,8 +2574,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222135851",
-          "value": -1.45,
+          "dt": "20261222135624",
+          "value": 2.68,
           "flipped": false
         },
         {
@@ -2514,8 +2584,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222141312",
-          "value": 2.17,
+          "dt": "20261222140514",
+          "value": -3.69,
           "flipped": false
         },
         {
@@ -2589,8 +2659,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222164056",
-          "value": 0.63,
+          "dt": "20261222165044",
+          "value": -1.39,
           "flipped": false
         },
         {
@@ -2599,8 +2669,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222165943",
-          "value": -0.48,
+          "dt": "20261222171300",
+          "value": -0.38,
           "flipped": false
         },
         {
@@ -2609,8 +2679,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222172119",
-          "value": -0.44,
+          "dt": "20261222172740",
+          "value": 0.11,
           "flipped": false
         },
         {
@@ -2619,8 +2689,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222173959",
-          "value": 0.21,
+          "dt": "20261222174743",
+          "value": 0.1,
           "flipped": false
         },
         {
@@ -2629,8 +2699,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222175917",
-          "value": 0.27,
+          "dt": "20261222175948",
+          "value": 0.43,
           "flipped": false
         },
         {
@@ -2639,8 +2709,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222182435",
-          "value": -0.89,
+          "dt": "20261222182506",
+          "value": -1.4,
           "flipped": false
         },
         {
@@ -2649,18 +2719,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222183836",
-          "value": -1.81,
-          "flipped": false
-        },
-        {
           "dt": "20261222185054",
           "value": 2.06,
           "flipped": false
         },
         {
-          "dt": "20261222185841",
-          "value": -1.22,
+          "dt": "20261222185159",
+          "value": 4.0,
           "flipped": false
         },
         {
@@ -2669,8 +2734,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222193242",
-          "value": 6.05,
+          "dt": "20261222192649",
+          "value": 0.41,
           "flipped": false
         },
         {
@@ -2679,8 +2744,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222200355",
-          "value": -1.83,
+          "dt": "20261222194853",
+          "value": -0.39,
           "flipped": false
         },
         {
@@ -2689,8 +2754,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222203046",
-          "value": -0.2,
+          "dt": "20261222202843",
+          "value": -1.61,
           "flipped": false
         },
         {
@@ -2699,8 +2764,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222204201",
-          "value": 4.48,
+          "dt": "20261222203933",
+          "value": -2.17,
           "flipped": false
         },
         {
@@ -2709,13 +2774,43 @@
           "flipped": false
         },
         {
-          "dt": "20261222205807",
-          "value": -0.53,
+          "dt": "20261222205047",
+          "value": 4.18,
           "flipped": false
         },
         {
           "dt": "20261222205814",
           "value": 3.88,
+          "flipped": false
+        },
+        {
+          "dt": "20261222211251",
+          "value": 0.32,
+          "flipped": false
+        },
+        {
+          "dt": "20261222213220",
+          "value": 0.29,
+          "flipped": false
+        },
+        {
+          "dt": "20261222213458",
+          "value": 1.15,
+          "flipped": false
+        },
+        {
+          "dt": "20261222213922",
+          "value": -3.13,
+          "flipped": false
+        },
+        {
+          "dt": "20261222215356",
+          "value": -0.6,
+          "flipped": false
+        },
+        {
+          "dt": "20261222220551",
+          "value": 2.61,
           "flipped": false
         }
       ],
@@ -2802,15 +2897,15 @@
           "testnos": [
             "772"
           ],
-          "n": 53,
-          "mean": -0.03,
-          "abs_mean": 2.54,
-          "median_abs": 2.23,
+          "n": 62,
+          "mean": -0.13,
+          "abs_mean": 2.42,
+          "median_abs": 2.2,
           "max_abs": 9.04,
           "count_ge6": 5,
           "count_ge10": 0,
-          "count_pos": 26,
-          "count_neg": 27,
+          "count_pos": 30,
+          "count_neg": 32,
           "count_flipped": 0,
           "sample_n": 4,
           "max_sample": {
@@ -2885,9 +2980,9 @@
       "solo": false,
       "low_streak": 0,
       "median_seg_last2": 5.86,
-      "median_full_last2": 2.13,
+      "median_full_last2": 2.07,
       "latest_seg": 4.19,
-      "latest_full": 2.54,
+      "latest_full": 2.42,
       "form": "",
       "form_basis": "전수",
       "current_status": "이전 규격",
@@ -3426,8 +3521,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221005125",
-          "value": 4.21,
+          "dt": "20261221005639",
+          "value": 5.72,
           "flipped": false
         },
         {
@@ -3446,8 +3541,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221013220",
-          "value": 4.5,
+          "dt": "20261221014228",
+          "value": 5.62,
           "flipped": false
         },
         {
@@ -3461,13 +3556,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221015503",
-          "value": 5.38,
+          "dt": "20261221015745",
+          "value": 2.94,
           "flipped": false
         },
         {
-          "dt": "20261221020625",
-          "value": 3.59,
+          "dt": "20261221020833",
+          "value": 8.57,
           "flipped": false
         },
         {
@@ -3476,13 +3571,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221022415",
-          "value": 4.02,
+          "dt": "20261221023037",
+          "value": -2.63,
           "flipped": false
         },
         {
-          "dt": "20261221023347",
-          "value": 5.57,
+          "dt": "20261221023525",
+          "value": 5.83,
           "flipped": false
         },
         {
@@ -3491,18 +3586,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221025335",
-          "value": 2.81,
+          "dt": "20261221030338",
+          "value": 3.1,
           "flipped": false
         },
         {
-          "dt": "20261221030442",
-          "value": 7.76,
-          "flipped": false
-        },
-        {
-          "dt": "20261221032032",
-          "value": 6.2,
+          "dt": "20261221031928",
+          "value": 4.54,
           "flipped": false
         },
         {
@@ -3511,18 +3601,18 @@
           "flipped": false
         },
         {
-          "dt": "20261221034715",
-          "value": 8.78,
+          "dt": "20261221033516",
+          "value": 8.53,
           "flipped": false
         },
         {
-          "dt": "20261221035829",
-          "value": 4.88,
+          "dt": "20261221034745",
+          "value": 6.8,
           "flipped": false
         },
         {
-          "dt": "20261221041801",
-          "value": 6.79,
+          "dt": "20261221035901",
+          "value": 6.65,
           "flipped": false
         },
         {
@@ -3531,13 +3621,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221043431",
-          "value": 5.29,
+          "dt": "20261221043400",
+          "value": 4.05,
           "flipped": false
         },
         {
-          "dt": "20261221045204",
-          "value": 7.93,
+          "dt": "20261221045133",
+          "value": 7.19,
           "flipped": false
         },
         {
@@ -3551,8 +3641,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221053637",
-          "value": 6.23,
+          "dt": "20261221052027",
+          "value": 7.62,
           "flipped": false
         },
         {
@@ -3566,8 +3656,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221061750",
-          "value": -4.44,
+          "dt": "20261221060704",
+          "value": 7.22,
           "flipped": false
         },
         {
@@ -3621,8 +3711,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221085409",
-          "value": -2.16,
+          "dt": "20261221085724",
+          "value": 3.79,
           "flipped": false
         },
         {
@@ -3636,8 +3726,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221091441",
-          "value": 5.44,
+          "dt": "20261221092325",
+          "value": 6.13,
           "flipped": false
         },
         {
@@ -3651,12 +3741,12 @@
           "flipped": false
         },
         {
-          "dt": "20261221093710",
-          "value": 7.08,
+          "dt": "20261221094808",
+          "value": 6.19,
           "flipped": false
         },
         {
-          "dt": "20261221095436",
+          "dt": "20261221095508",
           "value": 4.87,
           "flipped": false
         },
@@ -3666,18 +3756,18 @@
           "flipped": false
         },
         {
-          "dt": "20261221100801",
-          "value": 3.96,
+          "dt": "20261221100905",
+          "value": 5.42,
           "flipped": false
         },
         {
-          "dt": "20261221102547",
-          "value": 4.34,
+          "dt": "20261221103034",
+          "value": 5.72,
           "flipped": false
         },
         {
-          "dt": "20261221103106",
-          "value": 7.12,
+          "dt": "20261221104151",
+          "value": 6.41,
           "flipped": false
         },
         {
@@ -3686,18 +3776,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221110054",
-          "value": -0.25,
+          "dt": "20261221110620",
+          "value": 4.98,
           "flipped": false
         },
         {
-          "dt": "20261221111302",
-          "value": 3.5,
-          "flipped": false
-        },
-        {
-          "dt": "20261221112940",
-          "value": 4.93,
+          "dt": "20261221111409",
+          "value": 2.85,
           "flipped": false
         },
         {
@@ -3706,13 +3791,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221115117",
-          "value": 3.84,
+          "dt": "20261221114348",
+          "value": 7.61,
           "flipped": false
         },
         {
-          "dt": "20261221120353",
-          "value": 6.51,
+          "dt": "20261221115624",
+          "value": 5.79,
           "flipped": false
         },
         {
@@ -3721,13 +3806,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221121728",
-          "value": 6.34,
+          "dt": "20261221120920",
+          "value": 3.0,
           "flipped": false
         },
         {
-          "dt": "20261221123045",
-          "value": 2.82,
+          "dt": "20261221121759",
+          "value": 7.16,
           "flipped": false
         },
         {
@@ -3741,13 +3826,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221172341",
-          "value": 3.77,
+          "dt": "20261221170207",
+          "value": -0.46,
           "flipped": false
         },
         {
-          "dt": "20261221172445",
-          "value": 4.01,
+          "dt": "20261221172413",
+          "value": 4.49,
           "flipped": false
         },
         {
@@ -3761,8 +3846,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221175902",
-          "value": 3.57,
+          "dt": "20261221175618",
+          "value": 1.46,
           "flipped": false
         },
         {
@@ -3811,8 +3896,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221195504",
-          "value": 3.61,
+          "dt": "20261221200615",
+          "value": 3.83,
           "flipped": false
         },
         {
@@ -3831,8 +3916,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221204537",
-          "value": 3.93,
+          "dt": "20261221205409",
+          "value": 4.11,
           "flipped": false
         },
         {
@@ -3846,13 +3931,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221212039",
-          "value": 4.69,
+          "dt": "20261221212632",
+          "value": 4.29,
           "flipped": false
         },
         {
-          "dt": "20261221213330",
-          "value": 3.0,
+          "dt": "20261221213507",
+          "value": 4.36,
           "flipped": false
         },
         {
@@ -3861,13 +3946,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221215318",
-          "value": 2.66,
+          "dt": "20261221215734",
+          "value": 4.45,
           "flipped": false
         },
         {
-          "dt": "20261221215839",
-          "value": 3.36,
+          "dt": "20261221221343",
+          "value": 7.92,
           "flipped": false
         },
         {
@@ -3876,18 +3961,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221222910",
-          "value": 4.72,
+          "dt": "20261221222942",
+          "value": 4.98,
           "flipped": false
         },
         {
-          "dt": "20261221231248",
-          "value": 3.62,
-          "flipped": false
-        },
-        {
-          "dt": "20261221232302",
-          "value": 4.94,
+          "dt": "20261221231320",
+          "value": 4.73,
           "flipped": false
         },
         {
@@ -3896,18 +3976,18 @@
           "flipped": false
         },
         {
-          "dt": "20261221234430",
-          "value": 4.81,
+          "dt": "20261221234358",
+          "value": -0.62,
           "flipped": false
         },
         {
-          "dt": "20261221235235",
-          "value": 3.98,
+          "dt": "20261221234535",
+          "value": 6.18,
           "flipped": false
         },
         {
-          "dt": "20261222000141",
-          "value": 3.31,
+          "dt": "20261221235516",
+          "value": 3.83,
           "flipped": false
         },
         {
@@ -3916,13 +3996,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222002048",
-          "value": 4.07,
+          "dt": "20261222000734",
+          "value": 3.07,
           "flipped": false
         },
         {
-          "dt": "20261222003204",
-          "value": 5.73,
+          "dt": "20261222002153",
+          "value": 4.28,
           "flipped": false
         },
         {
@@ -3936,8 +4016,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222011207",
-          "value": 6.34,
+          "dt": "20261222010322",
+          "value": 5.19,
           "flipped": false
         },
         {
@@ -4006,8 +4086,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222040541",
-          "value": 3.87,
+          "dt": "20261222040856",
+          "value": 5.83,
           "flipped": false
         },
         {
@@ -4021,13 +4101,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222043706",
-          "value": 3.83,
+          "dt": "20261222044656",
+          "value": 1.89,
           "flipped": false
         },
         {
-          "dt": "20261222044905",
-          "value": 3.43,
+          "dt": "20261222050005",
+          "value": 2.65,
           "flipped": false
         },
         {
@@ -4036,13 +4116,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222051724",
-          "value": 1.53,
+          "dt": "20261222052444",
+          "value": 1.76,
           "flipped": false
         },
         {
-          "dt": "20261222052900",
-          "value": 2.6,
+          "dt": "20261222052933",
+          "value": 4.77,
           "flipped": false
         },
         {
@@ -4051,18 +4131,18 @@
           "flipped": false
         },
         {
-          "dt": "20261222055752",
-          "value": 3.68,
+          "dt": "20261222060211",
+          "value": 2.63,
           "flipped": false
         },
         {
-          "dt": "20261222060348",
-          "value": 6.01,
+          "dt": "20261222061950",
+          "value": 3.07,
           "flipped": false
         },
         {
-          "dt": "20261222062127",
-          "value": 0.33,
+          "dt": "20261222062827",
+          "value": 3.56,
           "flipped": false
         },
         {
@@ -4071,18 +4151,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222064534",
-          "value": 2.63,
+          "dt": "20261222064606",
+          "value": 5.47,
           "flipped": false
         },
         {
-          "dt": "20261222071256",
-          "value": 3.0,
-          "flipped": false
-        },
-        {
-          "dt": "20261222071716",
-          "value": -3.42,
+          "dt": "20261222071401",
+          "value": 0.43,
           "flipped": false
         },
         {
@@ -4091,13 +4166,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222073426",
-          "value": 4.44,
+          "dt": "20261222073106",
+          "value": 5.29,
           "flipped": false
         },
         {
-          "dt": "20261222075815",
-          "value": 5.0,
+          "dt": "20261222075441",
+          "value": 3.81,
           "flipped": false
         },
         {
@@ -4111,8 +4186,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222084111",
-          "value": 2.62,
+          "dt": "20261222081839",
+          "value": 4.5,
           "flipped": false
         },
         {
@@ -4126,13 +4201,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222091344",
-          "value": 2.28,
+          "dt": "20261222090058",
+          "value": 4.16,
           "flipped": false
         },
         {
-          "dt": "20261222092356",
-          "value": 7.76,
+          "dt": "20261222091905",
+          "value": 6.9,
           "flipped": false
         },
         {
@@ -4146,8 +4221,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222100135",
-          "value": 6.08,
+          "dt": "20261222095031",
+          "value": 5.67,
           "flipped": false
         },
         {
@@ -4181,8 +4256,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222111426",
-          "value": 7.66,
+          "dt": "20261222112539",
+          "value": 3.78,
           "flipped": false
         },
         {
@@ -4196,8 +4271,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222115854",
-          "value": 5.27,
+          "dt": "20261222120300",
+          "value": 5.46,
           "flipped": false
         },
         {
@@ -4216,8 +4291,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222124530",
-          "value": 3.77,
+          "dt": "20261222125231",
+          "value": 7.73,
           "flipped": false
         },
         {
@@ -4231,13 +4306,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222132327",
-          "value": 10.43,
+          "dt": "20261222132359",
+          "value": 5.96,
           "flipped": false
         },
         {
-          "dt": "20261222133438",
-          "value": 3.67,
+          "dt": "20261222134239",
+          "value": 4.55,
           "flipped": false
         },
         {
@@ -4246,18 +4321,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222140547",
-          "value": 4.42,
+          "dt": "20261222141302",
+          "value": 4.04,
           "flipped": false
         },
         {
-          "dt": "20261222141839",
-          "value": 5.63,
-          "flipped": false
-        },
-        {
-          "dt": "20261222142337",
-          "value": 4.27,
+          "dt": "20261222142305",
+          "value": 7.11,
           "flipped": false
         },
         {
@@ -4266,13 +4336,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222152010",
-          "value": -2.78,
+          "dt": "20261222144410",
+          "value": -2.5,
           "flipped": false
         },
         {
-          "dt": "20261222153440",
-          "value": 2.31,
+          "dt": "20261222152917",
+          "value": 4.01,
           "flipped": false
         },
         {
@@ -4281,18 +4351,18 @@
           "flipped": false
         },
         {
-          "dt": "20261222155033",
-          "value": 2.16,
+          "dt": "20261222154105",
+          "value": 3.97,
           "flipped": false
         },
         {
-          "dt": "20261222160201",
-          "value": 3.53,
+          "dt": "20261222155138",
+          "value": 3.26,
           "flipped": false
         },
         {
-          "dt": "20261222162011",
-          "value": 3.08,
+          "dt": "20261222161054",
+          "value": -2.23,
           "flipped": false
         },
         {
@@ -4301,13 +4371,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222164228",
-          "value": 4.21,
+          "dt": "20261222163144",
+          "value": 3.03,
           "flipped": false
         },
         {
-          "dt": "20261222164733",
-          "value": 3.94,
+          "dt": "20261222164628",
+          "value": 3.4,
           "flipped": false
         },
         {
@@ -4321,8 +4391,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222174051",
-          "value": 3.27,
+          "dt": "20261222172921",
+          "value": 5.26,
           "flipped": false
         },
         {
@@ -4391,13 +4461,38 @@
           "flipped": false
         },
         {
-          "dt": "20261222204422",
-          "value": 3.5,
+          "dt": "20261222210405",
+          "value": 3.39,
           "flipped": false
         },
         {
           "dt": "20261222210539",
           "value": 3.95,
+          "flipped": false
+        },
+        {
+          "dt": "20261222211043",
+          "value": 3.22,
+          "flipped": false
+        },
+        {
+          "dt": "20261222211916",
+          "value": 4.33,
+          "flipped": false
+        },
+        {
+          "dt": "20261222213650",
+          "value": 6.47,
+          "flipped": false
+        },
+        {
+          "dt": "20261222213755",
+          "value": 5.85,
+          "flipped": false
+        },
+        {
+          "dt": "20261222215328",
+          "value": 6.07,
           "flipped": false
         }
       ],
@@ -4484,14 +4579,14 @@
           "testnos": [
             "710"
           ],
-          "n": 93,
-          "mean": 3.85,
-          "abs_mean": 4.0,
-          "median_abs": 3.81,
+          "n": 102,
+          "mean": 3.91,
+          "abs_mean": 4.05,
+          "median_abs": 3.87,
           "max_abs": 10.19,
-          "count_ge6": 11,
+          "count_ge6": 13,
           "count_ge10": 1,
-          "count_pos": 89,
+          "count_pos": 98,
           "count_neg": 4,
           "count_flipped": 0,
           "sample_n": 0,
@@ -4506,10 +4601,10 @@
       "full_summary": {
         "date": "2026-12-21",
         "shift": "오후",
-        "n": 93,
-        "abs_mean": 4.0,
-        "mean": 3.85,
-        "ge6": 11,
+        "n": 102,
+        "abs_mean": 4.05,
+        "mean": 3.91,
+        "ge6": 13,
         "ge10": 1
       },
       "full_error": false,
@@ -4830,8 +4925,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221005549",
-          "value": -7.11,
+          "dt": "20261221010417",
+          "value": 2.91,
           "flipped": false
         },
         {
@@ -4840,13 +4935,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221012330",
-          "value": -8.37,
+          "dt": "20261221012352",
+          "value": 2.78,
           "flipped": false
         },
         {
-          "dt": "20261221013124",
-          "value": -1.55,
+          "dt": "20261221013125",
+          "value": 2.99,
           "flipped": false
         },
         {
@@ -4855,23 +4950,23 @@
           "flipped": false
         },
         {
-          "dt": "20261221014441",
-          "value": 3.68,
+          "dt": "20261221014731",
+          "value": -7.24,
           "flipped": false
         },
         {
-          "dt": "20261221015827",
-          "value": -8.08,
+          "dt": "20261221020323",
+          "value": 4.79,
           "flipped": false
         },
         {
-          "dt": "20261221020711",
-          "value": 4.76,
+          "dt": "20261221021626",
+          "value": -7.1,
           "flipped": false
         },
         {
-          "dt": "20261221022700",
-          "value": 2.68,
+          "dt": "20261221022728",
+          "value": 2.83,
           "flipped": false
         },
         {
@@ -4880,143 +4975,138 @@
           "flipped": false
         },
         {
-          "dt": "20261221024928",
-          "value": -4.52,
+          "dt": "20261221025110",
+          "value": 2.02,
           "flipped": false
         },
         {
-          "dt": "20261221030029",
-          "value": -4.31,
+          "dt": "20261221030102",
+          "value": -0.08,
           "flipped": false
         },
         {
-          "dt": "20261221031012",
-          "value": 2.5,
+          "dt": "20261221031154",
+          "value": 1.9,
           "flipped": false
         },
         {
-          "dt": "20261221032359",
-          "value": -6.92,
+          "dt": "20261221032422",
+          "value": -6.0,
           "flipped": false
         },
         {
-          "dt": "20261221033013",
-          "value": -7.22,
+          "dt": "20261221033725",
+          "value": 3.75,
           "flipped": false
         },
         {
-          "dt": "20261221040348",
-          "value": -2.01,
+          "dt": "20261221040419",
+          "value": 3.5,
           "flipped": false
         },
         {
-          "dt": "20261221041533",
-          "value": 4.61,
+          "dt": "20261221041607",
+          "value": -7.0,
           "flipped": false
         },
         {
-          "dt": "20261221042143",
-          "value": -5.63,
+          "dt": "20261221042957",
+          "value": 3.89,
           "flipped": false
         },
         {
-          "dt": "20261221043120",
-          "value": -7.67,
+          "dt": "20261221043244",
+          "value": -5.84,
           "flipped": false
         },
         {
-          "dt": "20261221043858",
-          "value": -5.05,
+          "dt": "20261221044543",
+          "value": 2.64,
           "flipped": false
         },
         {
-          "dt": "20261221045058",
-          "value": 4.23,
+          "dt": "20261221045231",
+          "value": 2.15,
           "flipped": false
         },
         {
-          "dt": "20261221051225",
-          "value": -7.56,
+          "dt": "20261221051722",
+          "value": 5.21,
           "flipped": false
         },
         {
-          "dt": "20261221052138",
-          "value": 3.21,
+          "dt": "20261221052538",
+          "value": 2.82,
           "flipped": false
         },
         {
-          "dt": "20261221053358",
-          "value": 4.97,
+          "dt": "20261221054124",
+          "value": -4.67,
           "flipped": false
         },
         {
-          "dt": "20261221054351",
-          "value": -5.77,
+          "dt": "20261221054719",
+          "value": -4.56,
           "flipped": false
         },
         {
-          "dt": "20261221054756",
-          "value": -6.19,
-          "flipped": false
-        },
-        {
-          "dt": "20261221055906",
-          "value": -4.44,
-          "flipped": false
-        },
-        {
-          "dt": "20261221060927",
-          "value": -5.24,
-          "flipped": false
-        },
-        {
-          "dt": "20261221063806",
-          "value": -8.02,
-          "flipped": false
-        },
-        {
-          "dt": "20261221064052",
-          "value": -10.34,
-          "flipped": false
-        },
-        {
-          "dt": "20261221070702",
-          "value": -8.49,
-          "flipped": false
-        },
-        {
-          "dt": "20261221071603",
-          "value": -5.21,
-          "flipped": false
-        },
-        {
-          "dt": "20261221072722",
-          "value": 1.04,
-          "flipped": false
-        },
-        {
-          "dt": "20261221074359",
-          "value": -11.03,
-          "flipped": false
-        },
-        {
-          "dt": "20261221074742",
+          "dt": "20261221055228",
           "value": 4.68,
           "flipped": false
         },
         {
-          "dt": "20261221080330",
-          "value": -6.32,
+          "dt": "20261221060759",
+          "value": 2.42,
           "flipped": false
         },
         {
-          "dt": "20261221080852",
-          "value": 0.1,
+          "dt": "20261221061652",
+          "value": 2.4,
           "flipped": false
         },
         {
-          "dt": "20261221081325",
-          "value": 3.86,
+          "dt": "20261221064019",
+          "value": -5.06,
+          "flipped": false
+        },
+        {
+          "dt": "20261221070233",
+          "value": 2.72,
+          "flipped": false
+        },
+        {
+          "dt": "20261221071456",
+          "value": -8.21,
+          "flipped": false
+        },
+        {
+          "dt": "20261221072443",
+          "value": 1.96,
+          "flipped": false
+        },
+        {
+          "dt": "20261221074250",
+          "value": 3.24,
+          "flipped": false
+        },
+        {
+          "dt": "20261221074714",
+          "value": 2.8,
+          "flipped": false
+        },
+        {
+          "dt": "20261221075835",
+          "value": 4.1,
+          "flipped": false
+        },
+        {
+          "dt": "20261221080705",
+          "value": -4.28,
+          "flipped": false
+        },
+        {
+          "dt": "20261221081226",
+          "value": 2.35,
           "flipped": false
         },
         {
@@ -5025,13 +5115,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221083625",
-          "value": -4.26,
+          "dt": "20261221083250",
+          "value": -5.16,
           "flipped": false
         },
         {
-          "dt": "20261221084610",
-          "value": 3.82,
+          "dt": "20261221084514",
+          "value": -7.08,
           "flipped": false
         },
         {
@@ -5040,8 +5130,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221085125",
-          "value": -4.83,
+          "dt": "20261221085053",
+          "value": 3.96,
           "flipped": false
         },
         {
@@ -5055,8 +5145,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221092848",
-          "value": -10.63,
+          "dt": "20261221092833",
+          "value": 3.27,
           "flipped": false
         },
         {
@@ -5080,8 +5170,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221103636",
-          "value": -7.89,
+          "dt": "20261221104050",
+          "value": -6.96,
           "flipped": false
         },
         {
@@ -5095,8 +5185,8 @@
           "flipped": false
         },
         {
-          "dt": "20261221111326",
-          "value": -0.01,
+          "dt": "20261221111511",
+          "value": 6.38,
           "flipped": false
         },
         {
@@ -5105,13 +5195,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221112512",
-          "value": 4.16,
+          "dt": "20261221113652",
+          "value": 2.22,
           "flipped": false
         },
         {
-          "dt": "20261221114226",
-          "value": 1.92,
+          "dt": "20261221114438",
+          "value": 4.5,
           "flipped": false
         },
         {
@@ -5120,168 +5210,163 @@
           "flipped": false
         },
         {
-          "dt": "20261221120426",
-          "value": -2.99,
+          "dt": "20261221121834",
+          "value": 2.45,
           "flipped": false
         },
         {
-          "dt": "20261221122517",
-          "value": 2.37,
+          "dt": "20261221122559",
+          "value": 2.61,
           "flipped": false
         },
         {
-          "dt": "20261221122957",
-          "value": -4.73,
+          "dt": "20261221123111",
+          "value": -7.0,
           "flipped": false
         },
         {
-          "dt": "20261221124556",
-          "value": -5.29,
+          "dt": "20261221124803",
+          "value": 4.41,
           "flipped": false
         },
         {
-          "dt": "20261221125545",
-          "value": 6.54,
+          "dt": "20261221125659",
+          "value": 5.37,
           "flipped": false
         },
         {
-          "dt": "20261221172119",
-          "value": 3.47,
+          "dt": "20261221172917",
+          "value": 3.96,
           "flipped": false
         },
         {
-          "dt": "20261221174209",
-          "value": -3.25,
+          "dt": "20261221174255",
+          "value": -5.74,
           "flipped": false
         },
         {
-          "dt": "20261221175213",
-          "value": 3.37,
+          "dt": "20261221175256",
+          "value": 2.75,
           "flipped": false
         },
         {
-          "dt": "20261221180605",
-          "value": -5.72,
+          "dt": "20261221181011",
+          "value": 2.59,
           "flipped": false
         },
         {
-          "dt": "20261221181304",
-          "value": -6.33,
+          "dt": "20261221181716",
+          "value": 3.71,
           "flipped": false
         },
         {
-          "dt": "20261221183836",
-          "value": 2.84,
+          "dt": "20261221184152",
+          "value": 1.38,
           "flipped": false
         },
         {
-          "dt": "20261221184554",
-          "value": -6.99,
+          "dt": "20261221184733",
+          "value": 2.9,
           "flipped": false
         },
         {
-          "dt": "20261221185903",
-          "value": -5.28,
+          "dt": "20261221192303",
+          "value": -6.03,
           "flipped": false
         },
         {
-          "dt": "20261221192605",
-          "value": -6.27,
+          "dt": "20261221193127",
+          "value": -7.08,
           "flipped": false
         },
         {
-          "dt": "20261221194159",
-          "value": 2.42,
+          "dt": "20261221195649",
+          "value": -6.68,
           "flipped": false
         },
         {
-          "dt": "20261221195756",
-          "value": -6.8,
+          "dt": "20261221200344",
+          "value": 3.93,
           "flipped": false
         },
         {
-          "dt": "20261221200443",
-          "value": -3.84,
+          "dt": "20261221200546",
+          "value": 3.72,
           "flipped": false
         },
         {
-          "dt": "20261221201300",
-          "value": -2.9,
+          "dt": "20261221201749",
+          "value": 2.5,
           "flipped": false
         },
         {
-          "dt": "20261221202716",
+          "dt": "20261221205127",
           "value": 1.97,
           "flipped": false
         },
         {
-          "dt": "20261221205843",
-          "value": -8.03,
+          "dt": "20261221210039",
+          "value": -5.81,
           "flipped": false
         },
         {
-          "dt": "20261221210522",
-          "value": -2.65,
+          "dt": "20261221211721",
+          "value": -7.88,
           "flipped": false
         },
         {
-          "dt": "20261221211950",
-          "value": 3.15,
+          "dt": "20261221212901",
+          "value": 4.88,
           "flipped": false
         },
         {
-          "dt": "20261221213612",
-          "value": 2.01,
+          "dt": "20261221213907",
+          "value": 3.63,
           "flipped": false
         },
         {
-          "dt": "20261221214037",
-          "value": 1.66,
+          "dt": "20261221214741",
+          "value": -7.21,
           "flipped": false
         },
         {
-          "dt": "20261221215119",
-          "value": 3.79,
+          "dt": "20261221220219",
+          "value": 5.55,
           "flipped": false
         },
         {
-          "dt": "20261221220323",
-          "value": 2.22,
+          "dt": "20261221220411",
+          "value": -4.41,
           "flipped": false
         },
         {
-          "dt": "20261221220559",
-          "value": 1.84,
+          "dt": "20261221221915",
+          "value": 2.56,
           "flipped": false
         },
         {
-          "dt": "20261221222057",
-          "value": -6.62,
+          "dt": "20261221222341",
+          "value": -6.28,
           "flipped": false
         },
         {
-          "dt": "20261221222553",
-          "value": -5.18,
+          "dt": "20261221223906",
+          "value": -7.78,
           "flipped": false
         },
         {
-          "dt": "20261221224257",
-          "value": 4.52,
+          "dt": "20261221230702",
+          "value": 4.0,
           "flipped": false
         },
         {
-          "dt": "20261221230735",
-          "value": 2.22,
+          "dt": "20261221231454",
+          "value": 3.43,
           "flipped": false
         },
         {
-          "dt": "20261221231703",
-          "value": 2.62,
-          "flipped": false
-        },
-        {
-          "dt": "20261221233559",
-          "value": 3.34,
+          "dt": "20261221233233",
+          "value": 4.0,
           "flipped": false
         },
         {
@@ -5290,13 +5375,13 @@
           "flipped": false
         },
         {
-          "dt": "20261221235040",
-          "value": 5.93,
+          "dt": "20261221234752",
+          "value": 4.4,
           "flipped": false
         },
         {
-          "dt": "20261222000720",
-          "value": 4.66,
+          "dt": "20261221235720",
+          "value": -6.69,
           "flipped": false
         },
         {
@@ -5305,8 +5390,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222003422",
-          "value": 4.25,
+          "dt": "20261222003231",
+          "value": -6.4,
           "flipped": false
         },
         {
@@ -5345,8 +5430,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222021433",
-          "value": -6.43,
+          "dt": "20261222021708",
+          "value": -6.97,
           "flipped": false
         },
         {
@@ -5360,8 +5445,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222025241",
-          "value": 5.07,
+          "dt": "20261222025539",
+          "value": 2.91,
           "flipped": false
         },
         {
@@ -5370,23 +5455,23 @@
           "flipped": false
         },
         {
-          "dt": "20261222031110",
-          "value": 8.49,
+          "dt": "20261222031247",
+          "value": -7.68,
           "flipped": false
         },
         {
-          "dt": "20261222032139",
-          "value": -9.03,
+          "dt": "20261222032436",
+          "value": -6.52,
           "flipped": false
         },
         {
-          "dt": "20261222033114",
-          "value": 1.59,
+          "dt": "20261222033435",
+          "value": -7.09,
           "flipped": false
         },
         {
-          "dt": "20261222034910",
-          "value": 4.29,
+          "dt": "20261222035254",
+          "value": -6.92,
           "flipped": false
         },
         {
@@ -5395,158 +5480,153 @@
           "flipped": false
         },
         {
-          "dt": "20261222042020",
-          "value": -6.43,
+          "dt": "20261222042235",
+          "value": 3.99,
           "flipped": false
         },
         {
-          "dt": "20261222042513",
-          "value": 3.92,
+          "dt": "20261222042842",
+          "value": -9.15,
           "flipped": false
         },
         {
-          "dt": "20261222043303",
-          "value": 5.49,
+          "dt": "20261222043418",
+          "value": 4.39,
           "flipped": false
         },
         {
-          "dt": "20261222044508",
-          "value": -6.6,
+          "dt": "20261222045352",
+          "value": 3.11,
           "flipped": false
         },
         {
-          "dt": "20261222050510",
-          "value": 4.8,
+          "dt": "20261222050607",
+          "value": 2.82,
           "flipped": false
         },
         {
-          "dt": "20261222051245",
-          "value": -6.85,
+          "dt": "20261222051634",
+          "value": -7.54,
           "flipped": false
         },
         {
-          "dt": "20261222052313",
-          "value": 4.2,
+          "dt": "20261222052637",
+          "value": 4.58,
           "flipped": false
         },
         {
-          "dt": "20261222053512",
-          "value": 5.1,
+          "dt": "20261222053610",
+          "value": 3.88,
           "flipped": false
         },
         {
-          "dt": "20261222054431",
-          "value": 4.48,
+          "dt": "20261222055003",
+          "value": -7.15,
           "flipped": false
         },
         {
-          "dt": "20261222060506",
-          "value": 4.53,
+          "dt": "20261222060925",
+          "value": 3.64,
           "flipped": false
         },
         {
-          "dt": "20261222061401",
-          "value": -8.48,
+          "dt": "20261222062129",
+          "value": -8.28,
           "flipped": false
         },
         {
-          "dt": "20261222062807",
-          "value": -6.36,
+          "dt": "20261222062912",
+          "value": -7.03,
           "flipped": false
         },
         {
-          "dt": "20261222063002",
-          "value": -5.77,
+          "dt": "20261222063204",
+          "value": 2.49,
           "flipped": false
         },
         {
-          "dt": "20261222064318",
-          "value": 5.58,
+          "dt": "20261222070256",
+          "value": -7.7,
           "flipped": false
         },
         {
-          "dt": "20261222070541",
-          "value": 3.53,
+          "dt": "20261222071223",
+          "value": 3.22,
           "flipped": false
         },
         {
-          "dt": "20261222071956",
-          "value": 4.83,
+          "dt": "20261222072257",
+          "value": 5.09,
           "flipped": false
         },
         {
-          "dt": "20261222073406",
-          "value": -6.55,
+          "dt": "20261222074313",
+          "value": -7.98,
           "flipped": false
         },
         {
-          "dt": "20261222074326",
-          "value": -6.82,
+          "dt": "20261222074510",
+          "value": -8.28,
           "flipped": false
         },
         {
-          "dt": "20261222075545",
-          "value": -7.77,
+          "dt": "20261222075829",
+          "value": 4.87,
           "flipped": false
         },
         {
-          "dt": "20261222075931",
-          "value": 2.18,
+          "dt": "20261222080920",
+          "value": 4.56,
           "flipped": false
         },
         {
-          "dt": "20261222081142",
-          "value": 4.78,
+          "dt": "20261222082131",
+          "value": -8.18,
           "flipped": false
         },
         {
-          "dt": "20261222082537",
-          "value": 1.76,
+          "dt": "20261222083756",
+          "value": -6.99,
           "flipped": false
         },
         {
-          "dt": "20261222084350",
-          "value": -5.13,
+          "dt": "20261222085012",
+          "value": 1.36,
           "flipped": false
         },
         {
-          "dt": "20261222085724",
-          "value": 2.45,
+          "dt": "20261222091807",
+          "value": 3.01,
           "flipped": false
         },
         {
-          "dt": "20261222092246",
-          "value": 1.64,
+          "dt": "20261222092833",
+          "value": -6.33,
           "flipped": false
         },
         {
-          "dt": "20261222093055",
-          "value": -5.62,
+          "dt": "20261222093250",
+          "value": 2.75,
           "flipped": false
         },
         {
-          "dt": "20261222093440",
-          "value": -4.81,
+          "dt": "20261222093903",
+          "value": 1.71,
           "flipped": false
         },
         {
-          "dt": "20261222094130",
-          "value": 3.49,
+          "dt": "20261222095336",
+          "value": -7.3,
           "flipped": false
         },
         {
-          "dt": "20261222095413",
-          "value": 2.43,
+          "dt": "20261222101406",
+          "value": -5.84,
           "flipped": false
         },
         {
-          "dt": "20261222101540",
-          "value": 2.33,
-          "flipped": false
-        },
-        {
-          "dt": "20261222101930",
-          "value": -5.36,
+          "dt": "20261222101856",
+          "value": -7.67,
           "flipped": false
         },
         {
@@ -5555,8 +5635,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222103952",
-          "value": -5.22,
+          "dt": "20261222103540",
+          "value": 5.07,
           "flipped": false
         },
         {
@@ -5570,8 +5650,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222114409",
-          "value": 3.14,
+          "dt": "20261222114337",
+          "value": 2.8,
           "flipped": false
         },
         {
@@ -5610,8 +5690,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222125419",
-          "value": -5.38,
+          "dt": "20261222125529",
+          "value": -5.96,
           "flipped": false
         },
         {
@@ -5620,13 +5700,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222132055",
-          "value": -3.77,
+          "dt": "20261222132140",
+          "value": -2.64,
           "flipped": false
         },
         {
-          "dt": "20261222133045",
-          "value": 2.43,
+          "dt": "20261222133459",
+          "value": 4.45,
           "flipped": false
         },
         {
@@ -5635,8 +5715,8 @@
           "flipped": false
         },
         {
-          "dt": "20261222135230",
-          "value": 3.36,
+          "dt": "20261222140134",
+          "value": 2.24,
           "flipped": false
         },
         {
@@ -5645,13 +5725,13 @@
           "flipped": false
         },
         {
-          "dt": "20261222140949",
-          "value": -3.54,
+          "dt": "20261222141800",
+          "value": 2.88,
           "flipped": false
         },
         {
-          "dt": "20261222143601",
-          "value": -5.39,
+          "dt": "20261222143710",
+          "value": -5.16,
           "flipped": false
         },
         {
@@ -5660,143 +5740,138 @@
           "flipped": false
         },
         {
-          "dt": "20261222150524",
-          "value": -5.68,
+          "dt": "20261222150723",
+          "value": 5.47,
           "flipped": false
         },
         {
-          "dt": "20261222152441",
-          "value": 2.2,
+          "dt": "20261222152530",
+          "value": -5.56,
           "flipped": false
         },
         {
-          "dt": "20261222153018",
-          "value": -6.96,
+          "dt": "20261222153339",
+          "value": -6.99,
           "flipped": false
         },
         {
-          "dt": "20261222154121",
-          "value": -8.27,
+          "dt": "20261222155015",
+          "value": -7.27,
           "flipped": false
         },
         {
-          "dt": "20261222155133",
-          "value": -4.99,
+          "dt": "20261222155732",
+          "value": -5.94,
           "flipped": false
         },
         {
-          "dt": "20261222160041",
-          "value": -5.64,
+          "dt": "20261222160057",
+          "value": 4.73,
           "flipped": false
         },
         {
-          "dt": "20261222161153",
-          "value": 1.18,
+          "dt": "20261222161230",
+          "value": 1.36,
           "flipped": false
         },
         {
-          "dt": "20261222161605",
-          "value": -5.68,
+          "dt": "20261222162424",
+          "value": -8.97,
           "flipped": false
         },
         {
-          "dt": "20261222164909",
-          "value": 2.63,
+          "dt": "20261222165405",
+          "value": -6.74,
           "flipped": false
         },
         {
-          "dt": "20261222170011",
-          "value": 2.62,
+          "dt": "20261222170915",
+          "value": -7.54,
           "flipped": false
         },
         {
-          "dt": "20261222171036",
-          "value": -7.15,
+          "dt": "20261222171231",
+          "value": 3.69,
           "flipped": false
         },
         {
-          "dt": "20261222171443",
-          "value": 3.49,
+          "dt": "20261222172209",
+          "value": 3.41,
           "flipped": false
         },
         {
-          "dt": "20261222173049",
-          "value": 3.71,
+          "dt": "20261222174006",
+          "value": -5.95,
           "flipped": false
         },
         {
-          "dt": "20261222174426",
-          "value": -6.83,
+          "dt": "20261222175451",
+          "value": 1.08,
           "flipped": false
         },
         {
-          "dt": "20261222175654",
-          "value": 5.11,
+          "dt": "20261222180002",
+          "value": -5.91,
           "flipped": false
         },
         {
-          "dt": "20261222181101",
-          "value": -6.73,
+          "dt": "20261222181826",
+          "value": -6.71,
           "flipped": false
         },
         {
-          "dt": "20261222181932",
-          "value": 0.3,
+          "dt": "20261222182341",
+          "value": -5.4,
           "flipped": false
         },
         {
-          "dt": "20261222182956",
-          "value": 3.15,
+          "dt": "20261222183818",
+          "value": -6.92,
           "flipped": false
         },
         {
-          "dt": "20261222185557",
-          "value": 2.54,
+          "dt": "20261222191214",
+          "value": -7.3,
           "flipped": false
         },
         {
-          "dt": "20261222191323",
-          "value": -7.76,
+          "dt": "20261222193231",
+          "value": 2.32,
           "flipped": false
         },
         {
-          "dt": "20261222193412",
-          "value": 2.84,
+          "dt": "20261222193937",
+          "value": 4.64,
           "flipped": false
         },
         {
-          "dt": "20261222194438",
-          "value": 5.6,
+          "dt": "20261222195611",
+          "value": 0.61,
           "flipped": false
         },
         {
-          "dt": "20261222195644",
-          "value": 3.58,
+          "dt": "20261222200134",
+          "value": -5.47,
           "flipped": false
         },
         {
-          "dt": "20261222200647",
-          "value": 2.27,
+          "dt": "20261222201908",
+          "value": 3.94,
           "flipped": false
         },
         {
-          "dt": "20261222201936",
-          "value": 5.01,
+          "dt": "20261222202526",
+          "value": -4.9,
           "flipped": false
         },
         {
-          "dt": "20261222202555",
-          "value": 4.44,
+          "dt": "20261222203831",
+          "value": -7.6,
           "flipped": false
         },
         {
-          "dt": "20261222204656",
-          "value": 2.13,
-          "flipped": false
-        },
-        {
-          "dt": "20261222205621",
-          "value": -6.78,
+          "dt": "20261222205555",
+          "value": 5.29,
           "flipped": false
         },
         {
@@ -5805,8 +5880,28 @@
           "flipped": false
         },
         {
-          "dt": "20261222210625",
-          "value": -6.13,
+          "dt": "20261222210351",
+          "value": -7.2,
+          "flipped": false
+        },
+        {
+          "dt": "20261222211620",
+          "value": 4.66,
+          "flipped": false
+        },
+        {
+          "dt": "20261222214410",
+          "value": -5.71,
+          "flipped": false
+        },
+        {
+          "dt": "20261222215237",
+          "value": 2.04,
+          "flipped": false
+        },
+        {
+          "dt": "20261222220623",
+          "value": 4.11,
           "flipped": false
         }
       ],
@@ -5918,15 +6013,15 @@
           "testnos": [
             "692"
           ],
-          "n": 213,
-          "mean": -1.29,
-          "abs_mean": 4.83,
-          "median_abs": 4.79,
+          "n": 227,
+          "mean": -1.08,
+          "abs_mean": 4.77,
+          "median_abs": 4.77,
           "max_abs": 9.22,
-          "count_ge6": 61,
+          "count_ge6": 62,
           "count_ge10": 0,
-          "count_pos": 109,
-          "count_neg": 104,
+          "count_pos": 121,
+          "count_neg": 106,
           "count_flipped": 0,
           "sample_n": 0,
           "max_sample": {
@@ -7095,6 +7190,61 @@
           "dt": "20261222205744",
           "value": -4.82,
           "flipped": false
+        },
+        {
+          "dt": "20261222210948",
+          "value": -3.86,
+          "flipped": false
+        },
+        {
+          "dt": "20261222211019",
+          "value": -3.53,
+          "flipped": false
+        },
+        {
+          "dt": "20261222212454",
+          "value": -6.06,
+          "flipped": false
+        },
+        {
+          "dt": "20261222212844",
+          "value": -6.26,
+          "flipped": false
+        },
+        {
+          "dt": "20261222212851",
+          "value": -7.94,
+          "flipped": false
+        },
+        {
+          "dt": "20261222212951",
+          "value": -4.44,
+          "flipped": false
+        },
+        {
+          "dt": "20261222213307",
+          "value": -5.86,
+          "flipped": false
+        },
+        {
+          "dt": "20261222214553",
+          "value": -4.05,
+          "flipped": false
+        },
+        {
+          "dt": "20261222215017",
+          "value": -4.91,
+          "flipped": false
+        },
+        {
+          "dt": "20261222215751",
+          "value": -4.79,
+          "flipped": false
+        },
+        {
+          "dt": "20261222220116",
+          "value": -3.68,
+          "flipped": false
         }
       ],
       "full_tests": [
@@ -7130,15 +7280,15 @@
           "testnos": [
             "874"
           ],
-          "n": 82,
-          "mean": -4.79,
-          "abs_mean": 5.09,
-          "median_abs": 5.08,
+          "n": 83,
+          "mean": -4.83,
+          "abs_mean": 5.13,
+          "median_abs": 5.09,
           "max_abs": 10.01,
-          "count_ge6": 19,
+          "count_ge6": 20,
           "count_ge10": 1,
           "count_pos": 5,
-          "count_neg": 77,
+          "count_neg": 78,
           "count_flipped": 0,
           "sample_n": 0,
           "max_sample": {
@@ -7155,15 +7305,15 @@
           "testnos": [
             "874"
           ],
-          "n": 6,
-          "mean": -4.64,
-          "abs_mean": 4.64,
-          "median_abs": 4.88,
+          "n": 16,
+          "mean": -4.71,
+          "abs_mean": 4.71,
+          "median_abs": 4.66,
           "max_abs": 8.11,
-          "count_ge6": 1,
+          "count_ge6": 3,
           "count_ge10": 0,
           "count_pos": 0,
-          "count_neg": 6,
+          "count_neg": 16,
           "count_flipped": 0,
           "sample_n": 0,
           "max_sample": {
@@ -7177,10 +7327,10 @@
       "full_summary": {
         "date": "2026-12-22",
         "shift": "오후",
-        "n": 6,
-        "abs_mean": 4.64,
-        "mean": -4.64,
-        "ge6": 1,
+        "n": 16,
+        "abs_mean": 4.71,
+        "mean": -4.71,
+        "ge6": 3,
         "ge10": 0
       },
       "full_error": false,
@@ -7408,93 +7558,88 @@
           "flipped": false
         },
         {
-          "dt": "20261221021421",
-          "value": 5.82,
+          "dt": "20261221023401",
+          "value": 6.47,
           "flipped": false
         },
         {
-          "dt": "20261221024144",
-          "value": -6.22,
+          "dt": "20261221024307",
+          "value": 8.0,
           "flipped": false
         },
         {
-          "dt": "20261221024413",
-          "value": 5.72,
+          "dt": "20261221025031",
+          "value": 5.89,
           "flipped": false
         },
         {
-          "dt": "20261221025955",
-          "value": 5.41,
+          "dt": "20261221030349",
+          "value": -7.31,
           "flipped": false
         },
         {
-          "dt": "20261221030707",
-          "value": 4.92,
+          "dt": "20261221031551",
+          "value": 5.33,
           "flipped": false
         },
         {
-          "dt": "20261221032342",
-          "value": -7.42,
+          "dt": "20261221032655",
+          "value": 4.96,
           "flipped": false
         },
         {
-          "dt": "20261221033545",
-          "value": 4.56,
+          "dt": "20261221034253",
+          "value": -6.86,
           "flipped": false
         },
         {
-          "dt": "20261221035037",
-          "value": -6.2,
+          "dt": "20261221040431",
+          "value": -6.9,
           "flipped": false
         },
         {
-          "dt": "20261221040533",
-          "value": -7.11,
+          "dt": "20261221042302",
+          "value": 5.03,
           "flipped": false
         },
         {
-          "dt": "20261221042435",
-          "value": 5.75,
+          "dt": "20261221042935",
+          "value": -7.57,
           "flipped": false
         },
         {
-          "dt": "20261221043105",
-          "value": 5.53,
+          "dt": "20261221043419",
+          "value": 4.32,
           "flipped": false
         },
         {
-          "dt": "20261221043931",
-          "value": 7.34,
+          "dt": "20261221044139",
+          "value": -7.61,
           "flipped": false
         },
         {
-          "dt": "20261221045520",
-          "value": -6.89,
+          "dt": "20261221050407",
+          "value": 2.87,
           "flipped": false
         },
         {
-          "dt": "20261221051328",
-          "value": 5.27,
+          "dt": "20261221051540",
+          "value": -6.26,
           "flipped": false
         },
         {
-          "dt": "20261221051946",
-          "value": -7.7,
+          "dt": "20261221052602",
+          "value": -5.57,
           "flipped": false
         },
         {
-          "dt": "20261221052901",
-          "value": -6.67,
+          "dt": "20261221053257",
+          "value": 2.29,
           "flipped": false
         },
         {
-          "dt": "20261221053557",
-          "value": 3.7,
-          "flipped": false
-        },
-        {
-          "dt": "20261221053803",
-          "value": 5.17,
+          "dt": "20261221053700",
+          "value": -7.3,
           "flipped": false
         },
         {
@@ -7588,93 +7733,88 @@
           "flipped": false
         },
         {
-          "dt": "20261221094745",
-          "value": 4.89,
-          "flipped": false
-        },
-        {
-          "dt": "20261221095330",
-          "value": -6.2,
-          "flipped": false
-        },
-        {
-          "dt": "20261221101704",
-          "value": -7.26,
-          "flipped": false
-        },
-        {
-          "dt": "20261221102616",
-          "value": 3.53,
-          "flipped": false
-        },
-        {
-          "dt": "20261221103302",
-          "value": 7.14,
-          "flipped": false
-        },
-        {
-          "dt": "20261221105230",
-          "value": 5.42,
-          "flipped": false
-        },
-        {
-          "dt": "20261221110936",
-          "value": 2.86,
-          "flipped": false
-        },
-        {
-          "dt": "20261221113734",
-          "value": -5.09,
-          "flipped": false
-        },
-        {
-          "dt": "20261221121534",
-          "value": -6.88,
-          "flipped": false
-        },
-        {
-          "dt": "20261221121751",
-          "value": 6.03,
-          "flipped": false
-        },
-        {
-          "dt": "20261221125918",
-          "value": -6.03,
-          "flipped": false
-        },
-        {
-          "dt": "20261221131044",
-          "value": -6.91,
-          "flipped": false
-        },
-        {
-          "dt": "20261221143630",
-          "value": -6.3,
-          "flipped": false
-        },
-        {
-          "dt": "20261221165807",
-          "value": -5.15,
-          "flipped": false
-        },
-        {
-          "dt": "20261221170805",
-          "value": 1.06,
-          "flipped": false
-        },
-        {
-          "dt": "20261221171300",
-          "value": -4.74,
-          "flipped": false
-        },
-        {
-          "dt": "20261221171347",
-          "value": 5.03,
-          "flipped": false
-        },
-        {
-          "dt": "20261221171746",
+          "dt": "20261221094847",
           "value": -5.48,
+          "flipped": false
+        },
+        {
+          "dt": "20261221101609",
+          "value": 2.24,
+          "flipped": false
+        },
+        {
+          "dt": "20261221102508",
+          "value": 3.45,
+          "flipped": false
+        },
+        {
+          "dt": "20261221102751",
+          "value": 4.68,
+          "flipped": false
+        },
+        {
+          "dt": "20261221105221",
+          "value": -6.05,
+          "flipped": false
+        },
+        {
+          "dt": "20261221105741",
+          "value": -6.48,
+          "flipped": false
+        },
+        {
+          "dt": "20261221111231",
+          "value": 6.26,
+          "flipped": false
+        },
+        {
+          "dt": "20261221115338",
+          "value": 3.68,
+          "flipped": false
+        },
+        {
+          "dt": "20261221121657",
+          "value": -5.35,
+          "flipped": false
+        },
+        {
+          "dt": "20261221124555",
+          "value": -6.4,
+          "flipped": false
+        },
+        {
+          "dt": "20261221125949",
+          "value": 6.7,
+          "flipped": false
+        },
+        {
+          "dt": "20261221142510",
+          "value": 5.96,
+          "flipped": false
+        },
+        {
+          "dt": "20261221150440",
+          "value": 8.87,
+          "flipped": false
+        },
+        {
+          "dt": "20261221170204",
+          "value": -9.36,
+          "flipped": false
+        },
+        {
+          "dt": "20261221171238",
+          "value": 7.72,
+          "flipped": false
+        },
+        {
+          "dt": "20261221171341",
+          "value": -8.27,
+          "flipped": false
+        },
+        {
+          "dt": "20261221171413",
+          "value": -4.78,
           "flipped": false
         },
         {
@@ -7768,93 +7908,88 @@
           "flipped": false
         },
         {
-          "dt": "20261221212621",
-          "value": 4.53,
+          "dt": "20261221212901",
+          "value": -6.81,
           "flipped": false
         },
         {
-          "dt": "20261221214046",
-          "value": -5.4,
+          "dt": "20261221214146",
+          "value": 2.8,
           "flipped": false
         },
         {
-          "dt": "20261221214217",
-          "value": -4.26,
+          "dt": "20261221214316",
+          "value": 4.22,
           "flipped": false
         },
         {
-          "dt": "20261221215858",
-          "value": 1.61,
+          "dt": "20261221220205",
+          "value": -4.86,
           "flipped": false
         },
         {
-          "dt": "20261221220438",
-          "value": -0.14,
+          "dt": "20261221221023",
+          "value": -6.18,
           "flipped": false
         },
         {
-          "dt": "20261221222433",
-          "value": 2.16,
+          "dt": "20261221222501",
+          "value": 3.13,
           "flipped": false
         },
         {
-          "dt": "20261221223450",
-          "value": -5.57,
+          "dt": "20261221224223",
+          "value": 5.54,
           "flipped": false
         },
         {
-          "dt": "20261221230459",
-          "value": 9.77,
+          "dt": "20261221231630",
+          "value": 4.58,
           "flipped": false
         },
         {
-          "dt": "20261221231833",
-          "value": 5.14,
+          "dt": "20261221232232",
+          "value": -7.79,
           "flipped": false
         },
         {
-          "dt": "20261221233319",
-          "value": 6.16,
+          "dt": "20261221233715",
+          "value": -5.17,
           "flipped": false
         },
         {
-          "dt": "20261221235117",
-          "value": 3.39,
+          "dt": "20261222000845",
+          "value": -6.88,
           "flipped": false
         },
         {
-          "dt": "20261222001149",
-          "value": -5.71,
+          "dt": "20261222001223",
+          "value": 5.64,
           "flipped": false
         },
         {
-          "dt": "20261222001320",
-          "value": -0.34,
+          "dt": "20261222002414",
+          "value": 2.37,
           "flipped": false
         },
         {
-          "dt": "20261222003047",
-          "value": 1.85,
+          "dt": "20261222003753",
+          "value": -3.59,
           "flipped": false
         },
         {
-          "dt": "20261222003956",
-          "value": 1.82,
+          "dt": "20261222004426",
+          "value": -4.3,
           "flipped": false
         },
         {
-          "dt": "20261222010339",
-          "value": -5.35,
+          "dt": "20261222010836",
+          "value": 3.69,
           "flipped": false
         },
         {
-          "dt": "20261222011051",
-          "value": 3.26,
-          "flipped": false
-        },
-        {
-          "dt": "20261222011855",
-          "value": -5.88,
+          "dt": "20261222011334",
+          "value": 3.3,
           "flipped": false
         },
         {
@@ -7948,93 +8083,88 @@
           "flipped": false
         },
         {
-          "dt": "20261222042914",
-          "value": 3.06,
+          "dt": "20261222043142",
+          "value": 2.43,
           "flipped": false
         },
         {
-          "dt": "20261222043246",
-          "value": -2.82,
+          "dt": "20261222043456",
+          "value": 3.75,
           "flipped": false
         },
         {
-          "dt": "20261222043548",
-          "value": -5.13,
+          "dt": "20261222045257",
+          "value": 3.54,
           "flipped": false
         },
         {
-          "dt": "20261222045746",
-          "value": 3.34,
+          "dt": "20261222045818",
+          "value": 2.5,
           "flipped": false
         },
         {
-          "dt": "20261222050307",
-          "value": 3.78,
+          "dt": "20261222050623",
+          "value": 2.46,
           "flipped": false
         },
         {
-          "dt": "20261222051452",
-          "value": 3.4,
+          "dt": "20261222052542",
+          "value": -5.61,
           "flipped": false
         },
         {
-          "dt": "20261222053339",
-          "value": 2.12,
+          "dt": "20261222053447",
+          "value": -8.05,
           "flipped": false
         },
         {
-          "dt": "20261222053928",
-          "value": 3.34,
+          "dt": "20261222054031",
+          "value": 2.73,
           "flipped": false
         },
         {
-          "dt": "20261222055004",
-          "value": 0.79,
+          "dt": "20261222055123",
+          "value": 2.5,
           "flipped": false
         },
         {
-          "dt": "20261222060153",
-          "value": 3.83,
+          "dt": "20261222060905",
+          "value": 2.86,
           "flipped": false
         },
         {
-          "dt": "20261222062059",
-          "value": -5.77,
+          "dt": "20261222062252",
+          "value": 2.59,
           "flipped": false
         },
         {
-          "dt": "20261222062550",
-          "value": -4.69,
+          "dt": "20261222062900",
+          "value": 0.8,
           "flipped": false
         },
         {
-          "dt": "20261222063313",
-          "value": -6.58,
+          "dt": "20261222063838",
+          "value": -2.32,
           "flipped": false
         },
         {
-          "dt": "20261222063931",
-          "value": -5.45,
+          "dt": "20261222070823",
+          "value": 3.72,
           "flipped": false
         },
         {
-          "dt": "20261222071715",
-          "value": 5.16,
+          "dt": "20261222071820",
+          "value": -6.65,
           "flipped": false
         },
         {
-          "dt": "20261222072445",
-          "value": -5.31,
+          "dt": "20261222072517",
+          "value": -6.63,
           "flipped": false
         },
         {
-          "dt": "20261222073654",
-          "value": 3.48,
-          "flipped": false
-        },
-        {
-          "dt": "20261222074954",
-          "value": 4.24,
+          "dt": "20261222074541",
+          "value": -4.65,
           "flipped": false
         },
         {
@@ -8128,93 +8258,88 @@
           "flipped": false
         },
         {
-          "dt": "20261222112644",
-          "value": 3.07,
+          "dt": "20261222113938",
+          "value": 4.16,
           "flipped": false
         },
         {
-          "dt": "20261222114805",
-          "value": 4.52,
+          "dt": "20261222115012",
+          "value": -5.56,
           "flipped": false
         },
         {
-          "dt": "20261222115129",
-          "value": 2.56,
+          "dt": "20261222121312",
+          "value": 4.9,
           "flipped": false
         },
         {
-          "dt": "20261222122010",
-          "value": -5.46,
+          "dt": "20261222122246",
+          "value": 4.41,
           "flipped": false
         },
         {
-          "dt": "20261222123118",
-          "value": 2.89,
+          "dt": "20261222123539",
+          "value": 4.6,
           "flipped": false
         },
         {
-          "dt": "20261222124748",
-          "value": 3.66,
+          "dt": "20261222130308",
+          "value": -4.79,
           "flipped": false
         },
         {
-          "dt": "20261222130548",
-          "value": 4.03,
+          "dt": "20261222131326",
+          "value": -4.39,
           "flipped": false
         },
         {
-          "dt": "20261222131626",
-          "value": 2.18,
+          "dt": "20261222131650",
+          "value": -6.01,
           "flipped": false
         },
         {
-          "dt": "20261222131933",
-          "value": 3.75,
+          "dt": "20261222132043",
+          "value": -6.5,
           "flipped": false
         },
         {
-          "dt": "20261222132114",
-          "value": -5.04,
+          "dt": "20261222132545",
+          "value": -5.84,
           "flipped": false
         },
         {
-          "dt": "20261222132651",
+          "dt": "20261222132751",
+          "value": -6.38,
+          "flipped": false
+        },
+        {
+          "dt": "20261222133705",
           "value": -5.29,
           "flipped": false
         },
         {
-          "dt": "20261222133230",
-          "value": 3.87,
+          "dt": "20261222134334",
+          "value": 4.27,
           "flipped": false
         },
         {
-          "dt": "20261222133939",
-          "value": 3.5,
+          "dt": "20261222135553",
+          "value": -4.26,
           "flipped": false
         },
         {
-          "dt": "20261222134528",
-          "value": 4.42,
+          "dt": "20261222141553",
+          "value": -5.76,
           "flipped": false
         },
         {
-          "dt": "20261222141446",
-          "value": -2.7,
+          "dt": "20261222142647",
+          "value": 2.03,
           "flipped": false
         },
         {
-          "dt": "20261222142209",
-          "value": -10.34,
-          "flipped": false
-        },
-        {
-          "dt": "20261222143109",
-          "value": 2.38,
-          "flipped": false
-        },
-        {
-          "dt": "20261222144029",
-          "value": 5.54,
+          "dt": "20261222143237",
+          "value": -3.05,
           "flipped": false
         },
         {
@@ -8308,53 +8433,78 @@
           "flipped": false
         },
         {
-          "dt": "20261222185718",
-          "value": -5.3,
+          "dt": "20261222190232",
+          "value": 5.06,
           "flipped": false
         },
         {
-          "dt": "20261222190259",
-          "value": 2.09,
+          "dt": "20261222190838",
+          "value": -5.55,
           "flipped": false
         },
         {
-          "dt": "20261222193345",
-          "value": 6.83,
+          "dt": "20261222195509",
+          "value": -5.16,
           "flipped": false
         },
         {
-          "dt": "20261222195540",
-          "value": -7.92,
+          "dt": "20261222195611",
+          "value": 3.03,
           "flipped": false
         },
         {
-          "dt": "20261222200024",
-          "value": 4.58,
+          "dt": "20261222200144",
+          "value": 3.17,
           "flipped": false
         },
         {
-          "dt": "20261222202837",
-          "value": -6.11,
+          "dt": "20261222203023",
+          "value": -8.04,
           "flipped": false
         },
         {
-          "dt": "20261222203353",
-          "value": 2.36,
+          "dt": "20261222203606",
+          "value": -4.65,
           "flipped": false
         },
         {
-          "dt": "20261222204012",
-          "value": -5.26,
+          "dt": "20261222204651",
+          "value": 3.45,
           "flipped": false
         },
         {
-          "dt": "20261222205349",
-          "value": 3.55,
+          "dt": "20261222210051",
+          "value": 2.69,
           "flipped": false
         },
         {
-          "dt": "20261222210126",
-          "value": 3.09,
+          "dt": "20261222212226",
+          "value": 2.91,
+          "flipped": false
+        },
+        {
+          "dt": "20261222214519",
+          "value": 4.05,
+          "flipped": false
+        },
+        {
+          "dt": "20261222215651",
+          "value": 2.77,
+          "flipped": false
+        },
+        {
+          "dt": "20261222215959",
+          "value": 2.01,
+          "flipped": false
+        },
+        {
+          "dt": "20261222220221",
+          "value": 3.58,
+          "flipped": false
+        },
+        {
+          "dt": "20261222220359",
+          "value": 2.91,
           "flipped": false
         }
       ],
@@ -8441,15 +8591,15 @@
           "testnos": [
             "874"
           ],
-          "n": 143,
-          "mean": -0.63,
-          "abs_mean": 4.91,
-          "median_abs": 4.89,
+          "n": 152,
+          "mean": -0.48,
+          "abs_mean": 4.81,
+          "median_abs": 4.79,
           "max_abs": 10.11,
-          "count_ge6": 32,
+          "count_ge6": 33,
           "count_ge10": 1,
-          "count_pos": 75,
-          "count_neg": 68,
+          "count_pos": 83,
+          "count_neg": 69,
           "count_flipped": 0,
           "sample_n": 0,
           "max_sample": {
@@ -8466,14 +8616,14 @@
           "testnos": [
             "874"
           ],
-          "n": 64,
-          "mean": -0.67,
-          "abs_mean": 3.69,
-          "median_abs": 3.32,
+          "n": 66,
+          "mean": -0.56,
+          "abs_mean": 3.66,
+          "median_abs": 3.28,
           "max_abs": 8.07,
           "count_ge6": 5,
           "count_ge10": 0,
-          "count_pos": 35,
+          "count_pos": 37,
           "count_neg": 29,
           "count_flipped": 0,
           "sample_n": 0,
@@ -8729,68 +8879,63 @@
           "flipped": false
         },
         {
-          "dt": "20261221045820",
-          "value": 2.23,
+          "dt": "20261221051649",
+          "value": -4.69,
           "flipped": false
         },
         {
-          "dt": "20261221052359",
-          "value": 3.73,
+          "dt": "20261221052506",
+          "value": -5.66,
           "flipped": false
         },
         {
-          "dt": "20261221053130",
-          "value": 3.65,
+          "dt": "20261221053458",
+          "value": 2.62,
           "flipped": false
         },
         {
-          "dt": "20261221053856",
-          "value": -6.67,
+          "dt": "20261221053932",
+          "value": -6.29,
           "flipped": false
         },
         {
-          "dt": "20261221054113",
-          "value": -0.67,
+          "dt": "20261221054115",
+          "value": 2.45,
           "flipped": false
         },
         {
-          "dt": "20261221054154",
-          "value": 3.65,
+          "dt": "20261221054224",
+          "value": 2.81,
           "flipped": false
         },
         {
-          "dt": "20261221054649",
-          "value": -5.87,
+          "dt": "20261221055727",
+          "value": -6.61,
           "flipped": false
         },
         {
-          "dt": "20261221061853",
-          "value": 1.1,
+          "dt": "20261221062018",
+          "value": 0.25,
           "flipped": false
         },
         {
-          "dt": "20261221062554",
-          "value": -5.36,
+          "dt": "20261221062701",
+          "value": 3.32,
           "flipped": false
         },
         {
-          "dt": "20261221063932",
-          "value": -5.3,
+          "dt": "20261221064002",
+          "value": -5.13,
           "flipped": false
         },
         {
-          "dt": "20261221064356",
-          "value": -7.56,
+          "dt": "20261221070414",
+          "value": -6.43,
           "flipped": false
         },
         {
-          "dt": "20261221070427",
-          "value": -7.01,
-          "flipped": false
-        },
-        {
-          "dt": "20261221070754",
-          "value": -5.98,
+          "dt": "20261221070555",
+          "value": 1.87,
           "flipped": false
         },
         {
@@ -8864,93 +9009,88 @@
           "flipped": false
         },
         {
-          "dt": "20261221182745",
-          "value": -4.53,
+          "dt": "20261221183017",
+          "value": 2.49,
           "flipped": false
         },
         {
-          "dt": "20261221183601",
-          "value": 2.44,
+          "dt": "20261221184544",
+          "value": 1.54,
           "flipped": false
         },
         {
-          "dt": "20261221185455",
-          "value": 1.97,
+          "dt": "20261221185539",
+          "value": -3.78,
           "flipped": false
         },
         {
-          "dt": "20261221185853",
-          "value": -5.33,
+          "dt": "20261221190528",
+          "value": 2.33,
           "flipped": false
         },
         {
-          "dt": "20261221191142",
-          "value": -4.49,
+          "dt": "20261221191249",
+          "value": 2.93,
           "flipped": false
         },
         {
-          "dt": "20261221193205",
-          "value": 2.1,
+          "dt": "20261221193517",
+          "value": 2.78,
           "flipped": false
         },
         {
-          "dt": "20261221193936",
-          "value": 1.56,
+          "dt": "20261221194449",
+          "value": 2.3,
           "flipped": false
         },
         {
-          "dt": "20261221195011",
-          "value": -4.72,
+          "dt": "20261221195212",
+          "value": 2.75,
           "flipped": false
         },
         {
-          "dt": "20261221195521",
-          "value": 2.42,
+          "dt": "20261221195616",
+          "value": -4.1,
           "flipped": false
         },
         {
-          "dt": "20261221200010",
-          "value": 3.4,
+          "dt": "20261221200905",
+          "value": 2.74,
           "flipped": false
         },
         {
-          "dt": "20261221201202",
-          "value": -4.0,
+          "dt": "20261221201751",
+          "value": 2.69,
           "flipped": false
         },
         {
-          "dt": "20261221202243",
-          "value": -4.99,
+          "dt": "20261221202802",
+          "value": 2.12,
           "flipped": false
         },
         {
-          "dt": "20261221203810",
-          "value": 1.53,
+          "dt": "20261221203926",
+          "value": -4.5,
           "flipped": false
         },
         {
-          "dt": "20261221204458",
-          "value": -3.95,
+          "dt": "20261221204849",
+          "value": -1.26,
           "flipped": false
         },
         {
-          "dt": "20261221205012",
-          "value": 1.59,
+          "dt": "20261221210303",
+          "value": -5.53,
           "flipped": false
         },
         {
-          "dt": "20261221210410",
-          "value": -3.34,
+          "dt": "20261221211014",
+          "value": 0.21,
           "flipped": false
         },
         {
-          "dt": "20261221211447",
-          "value": 2.27,
-          "flipped": false
-        },
-        {
-          "dt": "20261221212518",
-          "value": -3.13,
+          "dt": "20261221212150",
+          "value": 1.47,
           "flipped": false
         },
         {
@@ -8994,133 +9134,128 @@
           "flipped": false
         },
         {
-          "dt": "20261221230451",
-          "value": 0.61,
+          "dt": "20261221231131",
+          "value": 0.69,
           "flipped": false
         },
         {
-          "dt": "20261221231944",
-          "value": -5.35,
+          "dt": "20261221232614",
+          "value": 0.03,
           "flipped": false
         },
         {
-          "dt": "20261221233135",
-          "value": 2.73,
+          "dt": "20261221233530",
+          "value": 2.08,
           "flipped": false
         },
         {
-          "dt": "20261221234205",
-          "value": 4.4,
+          "dt": "20261221234344",
+          "value": 1.77,
           "flipped": false
         },
         {
-          "dt": "20261221234644",
-          "value": -0.84,
+          "dt": "20261221234858",
+          "value": -0.68,
           "flipped": false
         },
         {
-          "dt": "20261221234936",
-          "value": -3.45,
+          "dt": "20261221235032",
+          "value": -4.23,
           "flipped": false
         },
         {
-          "dt": "20261221235622",
-          "value": 2.59,
+          "dt": "20261221235916",
+          "value": -3.51,
           "flipped": false
         },
         {
-          "dt": "20261222000607",
-          "value": -4.34,
+          "dt": "20261222001821",
+          "value": 1.0,
           "flipped": false
         },
         {
-          "dt": "20261222002514",
-          "value": 2.24,
+          "dt": "20261222002527",
+          "value": 1.83,
           "flipped": false
         },
         {
-          "dt": "20261222003358",
-          "value": -3.59,
+          "dt": "20261222003456",
+          "value": 3.06,
           "flipped": false
         },
         {
-          "dt": "20261222003536",
-          "value": 2.95,
+          "dt": "20261222004540",
+          "value": 1.46,
           "flipped": false
         },
         {
-          "dt": "20261222004836",
-          "value": 3.13,
+          "dt": "20261222004935",
+          "value": -5.03,
           "flipped": false
         },
         {
-          "dt": "20261222005101",
-          "value": -3.17,
+          "dt": "20261222005159",
+          "value": -4.45,
           "flipped": false
         },
         {
-          "dt": "20261222005721",
-          "value": 2.17,
+          "dt": "20261222010310",
+          "value": 2.97,
           "flipped": false
         },
         {
-          "dt": "20261222010604",
-          "value": -2.37,
+          "dt": "20261222011230",
+          "value": 2.71,
           "flipped": false
         },
         {
-          "dt": "20261222011956",
-          "value": -4.81,
+          "dt": "20261222012913",
+          "value": 2.88,
           "flipped": false
         },
         {
-          "dt": "20261222013209",
-          "value": 2.17,
+          "dt": "20261222013632",
+          "value": -4.73,
           "flipped": false
         },
         {
-          "dt": "20261222013919",
-          "value": 3.65,
+          "dt": "20261222014745",
+          "value": -1.71,
           "flipped": false
         },
         {
-          "dt": "20261222014819",
-          "value": 3.6,
+          "dt": "20261222015400",
+          "value": 1.99,
           "flipped": false
         },
         {
-          "dt": "20261222020917",
-          "value": -3.77,
+          "dt": "20261222021206",
+          "value": -5.15,
           "flipped": false
         },
         {
-          "dt": "20261222021300",
-          "value": -0.04,
+          "dt": "20261222021629",
+          "value": 2.99,
           "flipped": false
         },
         {
-          "dt": "20261222021744",
-          "value": 2.25,
+          "dt": "20261222022101",
+          "value": -5.62,
           "flipped": false
         },
         {
-          "dt": "20261222022352",
-          "value": 1.76,
+          "dt": "20261222022911",
+          "value": -4.64,
           "flipped": false
         },
         {
-          "dt": "20261222024354",
-          "value": 3.98,
+          "dt": "20261222024845",
+          "value": -3.95,
           "flipped": false
         },
         {
-          "dt": "20261222024914",
-          "value": 3.53,
-          "flipped": false
-        },
-        {
-          "dt": "20261222025616",
-          "value": -2.63,
+          "dt": "20261222025607",
+          "value": 2.01,
           "flipped": false
         },
         {
@@ -9129,133 +9264,128 @@
           "flipped": false
         },
         {
-          "dt": "20261222030551",
-          "value": -4.52,
+          "dt": "20261222030752",
+          "value": 1.03,
           "flipped": false
         },
         {
-          "dt": "20261222031247",
-          "value": -5.66,
+          "dt": "20261222031344",
+          "value": 1.9,
           "flipped": false
         },
         {
-          "dt": "20261222032406",
-          "value": 2.5,
+          "dt": "20261222032651",
+          "value": -5.0,
           "flipped": false
         },
         {
-          "dt": "20261222033250",
-          "value": 1.83,
+          "dt": "20261222033449",
+          "value": -5.26,
           "flipped": false
         },
         {
-          "dt": "20261222033902",
-          "value": -4.25,
+          "dt": "20261222034024",
+          "value": -3.55,
           "flipped": false
         },
         {
-          "dt": "20261222034339",
-          "value": -4.05,
+          "dt": "20261222034731",
+          "value": 2.25,
           "flipped": false
         },
         {
-          "dt": "20261222040208",
-          "value": -6.24,
+          "dt": "20261222040802",
+          "value": 3.38,
           "flipped": false
         },
         {
-          "dt": "20261222041228",
-          "value": 1.47,
+          "dt": "20261222041432",
+          "value": -7.68,
           "flipped": false
         },
         {
-          "dt": "20261222041819",
-          "value": 2.18,
+          "dt": "20261222041948",
+          "value": 2.94,
           "flipped": false
         },
         {
-          "dt": "20261222042344",
-          "value": 3.25,
+          "dt": "20261222043524",
+          "value": 2.28,
           "flipped": false
         },
         {
-          "dt": "20261222043754",
-          "value": 2.2,
+          "dt": "20261222044340",
+          "value": 2.05,
           "flipped": false
         },
         {
-          "dt": "20261222044804",
-          "value": -4.31,
+          "dt": "20261222044833",
+          "value": 2.16,
           "flipped": false
         },
         {
-          "dt": "20261222050144",
-          "value": -4.54,
+          "dt": "20261222050302",
+          "value": -3.35,
           "flipped": false
         },
         {
-          "dt": "20261222050538",
-          "value": 1.69,
+          "dt": "20261222051314",
+          "value": 1.7,
           "flipped": false
         },
         {
-          "dt": "20261222051517",
-          "value": -5.99,
+          "dt": "20261222051815",
+          "value": -6.13,
           "flipped": false
         },
         {
-          "dt": "20261222052513",
-          "value": -4.57,
+          "dt": "20261222053111",
+          "value": -6.13,
           "flipped": false
         },
         {
-          "dt": "20261222053442",
-          "value": 0.91,
+          "dt": "20261222053935",
+          "value": 1.05,
           "flipped": false
         },
         {
-          "dt": "20261222054258",
-          "value": 3.14,
+          "dt": "20261222055036",
+          "value": 2.91,
           "flipped": false
         },
         {
-          "dt": "20261222055359",
-          "value": -5.06,
+          "dt": "20261222060114",
+          "value": 3.26,
           "flipped": false
         },
         {
-          "dt": "20261222060950",
-          "value": -3.1,
+          "dt": "20261222061215",
+          "value": -0.96,
           "flipped": false
         },
         {
-          "dt": "20261222061233",
-          "value": -6.73,
+          "dt": "20261222061858",
+          "value": 3.51,
           "flipped": false
         },
         {
-          "dt": "20261222061952",
-          "value": 1.88,
+          "dt": "20261222063109",
+          "value": 1.92,
           "flipped": false
         },
         {
-          "dt": "20261222063236",
-          "value": -3.37,
+          "dt": "20261222064049",
+          "value": 2.54,
           "flipped": false
         },
         {
-          "dt": "20261222064140",
-          "value": 1.91,
+          "dt": "20261222064230",
+          "value": 1.36,
           "flipped": false
         },
         {
-          "dt": "20261222070351",
-          "value": 0.82,
-          "flipped": false
-        },
-        {
-          "dt": "20261222070716",
-          "value": 1.56,
+          "dt": "20261222070616",
+          "value": -5.36,
           "flipped": false
         },
         {
@@ -9299,98 +9429,93 @@
           "flipped": false
         },
         {
-          "dt": "20261222084013",
-          "value": -5.68,
+          "dt": "20261222084237",
+          "value": 2.86,
           "flipped": false
         },
         {
-          "dt": "20261222084321",
+          "dt": "20261222084447",
+          "value": 2.24,
+          "flipped": false
+        },
+        {
+          "dt": "20261222085141",
+          "value": 2.28,
+          "flipped": false
+        },
+        {
+          "dt": "20261222085605",
+          "value": 2.48,
+          "flipped": false
+        },
+        {
+          "dt": "20261222091438",
+          "value": 0.19,
+          "flipped": false
+        },
+        {
+          "dt": "20261222092042",
+          "value": 1.04,
+          "flipped": false
+        },
+        {
+          "dt": "20261222093857",
+          "value": 2.79,
+          "flipped": false
+        },
+        {
+          "dt": "20261222094451",
+          "value": -5.58,
+          "flipped": false
+        },
+        {
+          "dt": "20261222095911",
+          "value": -4.25,
+          "flipped": false
+        },
+        {
+          "dt": "20261222100432",
+          "value": -0.03,
+          "flipped": false
+        },
+        {
+          "dt": "20261222100828",
+          "value": -0.04,
+          "flipped": false
+        },
+        {
+          "dt": "20261222102632",
           "value": 2.81,
           "flipped": false
         },
         {
-          "dt": "20261222084941",
-          "value": 1.77,
+          "dt": "20261222103540",
+          "value": -2.84,
           "flipped": false
         },
         {
-          "dt": "20261222085437",
-          "value": 1.31,
+          "dt": "20261222104346",
+          "value": 2.23,
           "flipped": false
         },
         {
-          "dt": "20261222091318",
-          "value": 2.14,
+          "dt": "20261222105339",
+          "value": -5.2,
           "flipped": false
         },
         {
-          "dt": "20261222091744",
-          "value": 1.68,
+          "dt": "20261222110135",
+          "value": 2.07,
           "flipped": false
         },
         {
-          "dt": "20261222092141",
-          "value": -3.97,
+          "dt": "20261222111748",
+          "value": -5.08,
           "flipped": false
         },
         {
-          "dt": "20261222094020",
-          "value": 1.94,
-          "flipped": false
-        },
-        {
-          "dt": "20261222094824",
-          "value": 1.47,
-          "flipped": false
-        },
-        {
-          "dt": "20261222100158",
-          "value": 2.21,
-          "flipped": false
-        },
-        {
-          "dt": "20261222100648",
-          "value": -3.56,
-          "flipped": false
-        },
-        {
-          "dt": "20261222100855",
-          "value": -0.12,
-          "flipped": false
-        },
-        {
-          "dt": "20261222103200",
-          "value": 1.63,
-          "flipped": false
-        },
-        {
-          "dt": "20261222104045",
-          "value": -1.12,
-          "flipped": false
-        },
-        {
-          "dt": "20261222104416",
-          "value": 2.1,
-          "flipped": false
-        },
-        {
-          "dt": "20261222105556",
-          "value": 0.23,
-          "flipped": false
-        },
-        {
-          "dt": "20261222110648",
-          "value": -4.21,
-          "flipped": false
-        },
-        {
-          "dt": "20261222111927",
-          "value": 2.27,
-          "flipped": false
-        },
-        {
-          "dt": "20261222112413",
-          "value": -3.84,
+          "dt": "20261222112335",
+          "value": 2.9,
           "flipped": false
         },
         {
@@ -9459,68 +9584,63 @@
           "flipped": false
         },
         {
-          "dt": "20261222133225",
-          "value": 0.27,
+          "dt": "20261222133352",
+          "value": -0.6,
           "flipped": false
         },
         {
-          "dt": "20261222133921",
-          "value": 0.96,
+          "dt": "20261222133947",
+          "value": 0.83,
           "flipped": false
         },
         {
-          "dt": "20261222135457",
-          "value": 1.48,
+          "dt": "20261222135922",
+          "value": -4.8,
           "flipped": false
         },
         {
-          "dt": "20261222140017",
-          "value": 1.41,
+          "dt": "20261222140602",
+          "value": -3.4,
           "flipped": false
         },
         {
-          "dt": "20261222140812",
-          "value": -4.35,
+          "dt": "20261222141415",
+          "value": -1.5,
           "flipped": false
         },
         {
-          "dt": "20261222141438",
-          "value": -2.88,
+          "dt": "20261222142724",
+          "value": 1.08,
           "flipped": false
         },
         {
-          "dt": "20261222142958",
-          "value": -1.83,
+          "dt": "20261222143333",
+          "value": -2.41,
           "flipped": false
         },
         {
-          "dt": "20261222143657",
-          "value": 0.96,
+          "dt": "20261222145932",
+          "value": 0.42,
           "flipped": false
         },
         {
-          "dt": "20261222150108",
-          "value": 1.63,
+          "dt": "20261222150425",
+          "value": -3.79,
           "flipped": false
         },
         {
-          "dt": "20261222150554",
-          "value": -3.62,
+          "dt": "20261222152051",
+          "value": 0.5,
           "flipped": false
         },
         {
-          "dt": "20261222152229",
-          "value": -1.8,
+          "dt": "20261222153125",
+          "value": 1.61,
           "flipped": false
         },
         {
-          "dt": "20261222153516",
-          "value": 0.32,
-          "flipped": false
-        },
-        {
-          "dt": "20261222154334",
-          "value": -3.53,
+          "dt": "20261222154329",
+          "value": -3.41,
           "flipped": false
         },
         {
@@ -9594,68 +9714,63 @@
           "flipped": false
         },
         {
-          "dt": "20261222180904",
-          "value": 1.06,
+          "dt": "20261222180938",
+          "value": 0.83,
           "flipped": false
         },
         {
-          "dt": "20261222181340",
-          "value": -5.49,
+          "dt": "20261222181554",
+          "value": -1.4,
           "flipped": false
         },
         {
-          "dt": "20261222182831",
-          "value": 0.85,
+          "dt": "20261222182951",
+          "value": -3.38,
           "flipped": false
         },
         {
-          "dt": "20261222183524",
-          "value": -3.21,
+          "dt": "20261222183816",
+          "value": -3.74,
           "flipped": false
         },
         {
-          "dt": "20261222183958",
-          "value": -3.45,
+          "dt": "20261222184017",
+          "value": 1.58,
           "flipped": false
         },
         {
-          "dt": "20261222184046",
-          "value": -3.89,
+          "dt": "20261222184218",
+          "value": -3.56,
           "flipped": false
         },
         {
-          "dt": "20261222191626",
-          "value": 1.45,
+          "dt": "20261222192354",
+          "value": -0.6,
           "flipped": false
         },
         {
-          "dt": "20261222192522",
-          "value": 1.63,
+          "dt": "20261222192559",
+          "value": -3.64,
           "flipped": false
         },
         {
-          "dt": "20261222193411",
-          "value": -3.36,
+          "dt": "20261222193504",
+          "value": 1.19,
           "flipped": false
         },
         {
-          "dt": "20261222193624",
-          "value": 1.94,
+          "dt": "20261222194704",
+          "value": 1.11,
           "flipped": false
         },
         {
-          "dt": "20261222194812",
-          "value": 0.32,
+          "dt": "20261222195020",
+          "value": -3.73,
           "flipped": false
         },
         {
-          "dt": "20261222195049",
-          "value": -3.65,
-          "flipped": false
-        },
-        {
-          "dt": "20261222200203",
-          "value": 0.35,
+          "dt": "20261222200134",
+          "value": 3.83,
           "flipped": false
         },
         {
@@ -9691,6 +9806,41 @@
         {
           "dt": "20261222210602",
           "value": -4.72,
+          "flipped": false
+        },
+        {
+          "dt": "20261222211418",
+          "value": -4.4,
+          "flipped": false
+        },
+        {
+          "dt": "20261222212500",
+          "value": 0.54,
+          "flipped": false
+        },
+        {
+          "dt": "20261222213916",
+          "value": -3.08,
+          "flipped": false
+        },
+        {
+          "dt": "20261222214343",
+          "value": 1.17,
+          "flipped": false
+        },
+        {
+          "dt": "20261222215023",
+          "value": 1.15,
+          "flipped": false
+        },
+        {
+          "dt": "20261222215302",
+          "value": 1.06,
+          "flipped": false
+        },
+        {
+          "dt": "20261222220632",
+          "value": -0.31,
           "flipped": false
         }
       ],
@@ -9777,15 +9927,15 @@
           "testnos": [
             "652"
           ],
-          "n": 176,
+          "n": 186,
           "mean": -0.51,
-          "abs_mean": 2.93,
-          "median_abs": 2.79,
+          "abs_mean": 2.9,
+          "median_abs": 2.71,
           "max_abs": 7.68,
-          "count_ge6": 6,
+          "count_ge6": 7,
           "count_ge10": 0,
-          "count_pos": 97,
-          "count_neg": 79,
+          "count_pos": 102,
+          "count_neg": 84,
           "count_flipped": 0,
           "sample_n": 0,
           "max_sample": {
@@ -9827,31 +9977,31 @@
           "testnos": [
             "652"
           ],
-          "n": 19,
-          "mean": -0.89,
-          "abs_mean": 1.66,
-          "median_abs": 1.11,
-          "max_abs": 4.41,
+          "n": 30,
+          "mean": -1.01,
+          "abs_mean": 1.94,
+          "median_abs": 1.29,
+          "max_abs": 5.97,
           "count_ge6": 0,
           "count_ge10": 0,
-          "count_pos": 8,
-          "count_neg": 11,
+          "count_pos": 14,
+          "count_neg": 16,
           "count_flipped": 0,
           "sample_n": 0,
           "max_sample": {
-            "value": -4.41,
-            "time": "21:02",
+            "value": -5.97,
+            "time": "21:08",
             "flipped": false,
-            "bulot": "D1122B010"
+            "bulot": "D1122B016"
           }
         }
       ],
       "full_summary": {
         "date": "2026-12-22",
         "shift": "오후",
-        "n": 19,
-        "abs_mean": 1.66,
-        "mean": -0.89,
+        "n": 30,
+        "abs_mean": 1.94,
+        "mean": -1.01,
         "ge6": 0,
         "ge10": 0
       },
@@ -13879,9 +14029,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 270,
-      "bbon": 285.0,
+      "bbon": 341.0,
       "drat": 85.1,
-      "detim": "21:06",
+      "detim": "22:06",
       "dstim": "15:01"
     },
     {
@@ -13893,9 +14043,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 350,
-      "bbon": 316.5,
+      "bbon": 372.5,
       "drat": 91.7,
-      "detim": "21:06",
+      "detim": "22:06",
       "dstim": "15:01"
     },
     {
@@ -13907,9 +14057,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 320,
-      "bbon": 296.7,
+      "bbon": 349.7,
       "drat": 88.8,
-      "detim": "21:06",
+      "detim": "22:06",
       "dstim": "15:00"
     },
     {
@@ -13921,9 +14071,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 350,
-      "bbon": 321.6,
+      "bbon": 377.6,
       "drat": 83.6,
-      "detim": "21:06",
+      "detim": "21:58",
       "dstim": "15:00"
     },
     {
@@ -13935,9 +14085,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 183,
-      "bbon": 81.1,
+      "bbon": 106.1,
       "drat": 72.7,
-      "detim": "21:02",
+      "detim": "22:06",
       "dstim": "16:56"
     },
     {
@@ -13949,9 +14099,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 200,
-      "bbon": 199.5,
-      "drat": 48.6,
-      "detim": "20:20",
+      "bbon": 222.2,
+      "drat": 47.6,
+      "detim": "21:37",
       "dstim": "15:02"
     },
     {
@@ -13963,9 +14113,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 245,
-      "bbon": 191.0,
-      "drat": 82.3,
-      "detim": "20:50",
+      "bbon": 229.0,
+      "drat": 78.4,
+      "detim": "21:59",
       "dstim": "15:00"
     },
     {
@@ -13977,23 +14127,23 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 230,
-      "bbon": 209.0,
+      "bbon": 230.0,
       "drat": 82.9,
-      "detim": "21:06",
+      "detim": "21:42",
       "dstim": "15:01"
     },
     {
       "machine": "D05",
-      "spec": "205/60 R16 04LES31A4",
-      "testno": "0",
+      "spec": "215/65 R16 XLLHP71A4",
+      "testno": "243",
       "date": "2026-12-22",
-      "shift": "오전",
+      "shift": "오후",
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 200,
-      "bbon": 171.0,
+      "bbon": 200.0,
       "drat": 82.7,
-      "detim": "21:06",
+      "detim": "21:50",
       "dstim": "15:00"
     },
     {
@@ -14005,9 +14155,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 230,
-      "bbon": 226.2,
-      "drat": 85.6,
-      "detim": "21:05",
+      "bbon": 240.2,
+      "drat": 77.1,
+      "detim": "22:06",
       "dstim": "15:01"
     },
     {
@@ -14019,9 +14169,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 230,
-      "bbon": 171.6,
+      "bbon": 205.6,
       "drat": 91.0,
-      "detim": "21:06",
+      "detim": "22:00",
       "dstim": "15:05"
     },
     {
@@ -14033,9 +14183,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 250,
-      "bbon": 220.5,
+      "bbon": 253.5,
       "drat": 92.6,
-      "detim": "21:05",
+      "detim": "21:58",
       "dstim": "15:00"
     },
     {
@@ -14047,23 +14197,23 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 265,
-      "bbon": 266.6,
-      "drat": 88.8,
-      "detim": "20:53",
+      "bbon": 268.6,
+      "drat": 77.3,
+      "detim": "21:49",
       "dstim": "15:01"
     },
     {
       "machine": "D10",
-      "spec": "P195/65R15 SLLKH253E",
-      "testno": "752",
+      "spec": "185/65 R15 04LHS52H7",
+      "testno": "101",
       "date": "2026-12-22",
-      "shift": "오전",
+      "shift": "오후",
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 225,
-      "bbon": 194.8,
-      "drat": 79.9,
-      "detim": "21:05",
+      "bbon": 224.8,
+      "drat": 76.7,
+      "detim": "22:05",
       "dstim": "15:00"
     },
     {
@@ -14075,9 +14225,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 210,
-      "bbon": 190.4,
-      "drat": 84.9,
-      "detim": "21:05",
+      "bbon": 211.4,
+      "drat": 80.4,
+      "detim": "22:06",
       "dstim": "15:00"
     },
     {
@@ -14089,9 +14239,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 410,
-      "bbon": 327.8,
+      "bbon": 389.8,
       "drat": 84.8,
-      "detim": "21:05",
+      "detim": "22:06",
       "dstim": "15:48"
     },
     {
@@ -14103,9 +14253,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 340,
-      "bbon": 261.3,
+      "bbon": 311.3,
       "drat": 77.5,
-      "detim": "21:06",
+      "detim": "22:04",
       "dstim": "15:00"
     },
     {
@@ -14117,9 +14267,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 210,
-      "bbon": 178.0,
+      "bbon": 210.0,
       "drat": 80.6,
-      "detim": "21:05",
+      "detim": "22:02",
       "dstim": "15:01"
     },
     {
@@ -14131,9 +14281,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 250,
-      "bbon": 182.0,
+      "bbon": 222.0,
       "drat": 83.8,
-      "detim": "21:01",
+      "detim": "22:06",
       "dstim": "15:00"
     },
     {
@@ -14145,9 +14295,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 190,
-      "bbon": 190.0,
-      "drat": 84.3,
-      "detim": "21:06",
+      "bbon": 192.0,
+      "drat": 71.8,
+      "detim": "22:06",
       "dstim": "15:05"
     },
     {
@@ -14159,9 +14309,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 230,
-      "bbon": 210.5,
-      "drat": 92.1,
-      "detim": "21:06",
+      "bbon": 233.5,
+      "drat": 88.0,
+      "detim": "22:04",
       "dstim": "15:02"
     },
     {
@@ -14173,9 +14323,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 220,
-      "bbon": 167.8,
-      "drat": 85.6,
-      "detim": "21:06",
+      "bbon": 191.8,
+      "drat": 81.7,
+      "detim": "22:06",
       "dstim": "15:08"
     },
     {
@@ -14187,9 +14337,9 @@
       "basis": "샘플 본 최신 성형",
       "operating": true,
       "pqty": 210,
-      "bbon": 206.4,
-      "drat": 70.4,
-      "detim": "21:06",
+      "bbon": 218.4,
+      "drat": 60.9,
+      "detim": "22:06",
       "dstim": "15:01"
     },
     {
@@ -14201,9 +14351,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 180,
-      "bbon": 165.7,
+      "bbon": 190.7,
       "drat": 85.8,
-      "detim": "21:05",
+      "detim": "21:56",
       "dstim": "15:01"
     },
     {
@@ -14215,9 +14365,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 170,
-      "bbon": 150.2,
-      "drat": 79.0,
-      "detim": "21:06",
+      "bbon": 180.8,
+      "drat": 70.2,
+      "detim": "22:06",
       "dstim": "15:01"
     }
   ],
@@ -14291,7 +14441,7 @@
         "operating": true,
         "pqty": 320,
         "drat": 88.8,
-        "detim": "21:06"
+        "detim": "22:06"
       },
       {
         "machine": "D01",
@@ -14350,7 +14500,7 @@
         "operating": true,
         "pqty": 183,
         "drat": 72.7,
-        "detim": "21:02"
+        "detim": "22:06"
       },
       {
         "machine": "D03",
@@ -14419,8 +14569,8 @@
         "current_spec": "P215/55R17 SLLKH253E",
         "operating": true,
         "pqty": 245,
-        "drat": 82.3,
-        "detim": "20:50"
+        "drat": 78.4,
+        "detim": "21:59"
       },
       {
         "machine": "D04",
@@ -14479,7 +14629,7 @@
         "operating": true,
         "pqty": 230,
         "drat": 82.9,
-        "detim": "21:06"
+        "detim": "21:42"
       },
       {
         "machine": "D10",
@@ -14534,11 +14684,11 @@
           }
         ],
         "current_status": "이전 규격",
-        "current_spec": "P195/65R15 SLLKH253E",
+        "current_spec": "185/65 R15 04LHS52H7",
         "operating": true,
         "pqty": 225,
-        "drat": 79.9,
-        "detim": "21:05"
+        "drat": 76.7,
+        "detim": "22:05"
       }
     ],
     "오후": [
@@ -14599,7 +14749,7 @@
         "operating": true,
         "pqty": 270,
         "drat": 85.1,
-        "detim": "21:06"
+        "detim": "22:06"
       },
       {
         "machine": "C04",
@@ -14669,7 +14819,7 @@
         "operating": true,
         "pqty": 320,
         "drat": 88.8,
-        "detim": "21:06"
+        "detim": "22:06"
       },
       {
         "machine": "D04",
@@ -14739,7 +14889,7 @@
         "operating": true,
         "pqty": 230,
         "drat": 82.9,
-        "detim": "21:06"
+        "detim": "21:42"
       },
       {
         "machine": "E06",
@@ -14747,14 +14897,14 @@
         "testnos": [
           "865"
         ],
-        "n": 2,
-        "mean": 0.21,
-        "abs_mean": 2.31,
+        "n": 3,
+        "mean": 0.94,
+        "abs_mean": 2.34,
         "count_ge6": 0,
         "count_ge10": 0,
         "count_pos": 0,
-        "count_neg": 2,
-        "count_flipped": 1,
+        "count_neg": 3,
+        "count_flipped": 2,
         "alarm": false,
         "recent10": [
           {
@@ -14763,6 +14913,10 @@
           },
           {
             "value": 2.52,
+            "flipped": true
+          },
+          {
+            "value": 2.41,
             "flipped": true
           }
         ],
@@ -14780,14 +14934,21 @@
             "bulot": "E0622B108",
             "insp": "20261222210511",
             "flipped": true
+          },
+          {
+            "value": 2.41,
+            "time": "21:19",
+            "bulot": "E0622B106",
+            "insp": "20261222211934",
+            "flipped": true
           }
         ],
         "current_status": "이전 규격",
         "current_spec": "P205/55R16 SLLKH253E",
         "operating": true,
         "pqty": 190,
-        "drat": 84.3,
-        "detim": "21:06"
+        "drat": 71.8,
+        "detim": "22:06"
       },
       {
         "machine": "E08",
@@ -14845,8 +15006,8 @@
         "current_spec": "195/55 R16 04LKH27AH",
         "operating": true,
         "pqty": 220,
-        "drat": 85.6,
-        "detim": "21:06"
+        "drat": 81.7,
+        "detim": "22:06"
       },
       {
         "machine": "E11",
@@ -14915,8 +15076,8 @@
         "current_spec": "215/55 R18 XLLPS71EE",
         "operating": true,
         "pqty": 170,
-        "drat": 79.0,
-        "detim": "21:06"
+        "drat": 70.2,
+        "detim": "22:06"
       }
     ],
     "야간": []
