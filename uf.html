@@ -30,6 +30,12 @@
   .card .nums { font-size: 13px; color: #33475e; }
   .card .vals { font-size: 12px; color: #5a6b80; margin-top: 4px; word-break: break-all; }
   .card .vals b { color: #b3261e; }
+  .trend { margin-top: 6px; }
+  .trend svg { width: 100%; height: auto; display: block; }
+  .trend .legend { font-size: 11px; color: #7a8a9e; margin-top: 2px; }
+  .subcard { border: 1px solid #e3e9f2; border-radius: 6px; padding: 8px 10px;
+             margin: 8px 0 0 14px; background: #fbfcfe; }
+  .subcard h4 { margin: 0 0 4px; font-size: 13px; }
   .tag { display: inline-block; padding: 1px 8px; border-radius: 9px; font-size: 11px;
          background: #f6d9d9; color: #8f1d1d; font-weight: 700; }
   .tag.slow { background: #fff3d6; color: #7a5b00; }
@@ -66,7 +72,9 @@
       카드에는 안 좋은 항목만 표시: 최근 평균 10% 이상 악화 · 급등 · 초과율 3%p 이상 상승.<br>
       형태 판정: 급격 악화는 EWMA 관리도 + CUSUM 시작점, 서서히 악화는 Mann-Kendall 추세 검정(유의수준 5%) + Sen 기울기.<br>
       흔들림 판정은 평균이 아니라 산포(테스트 간 편차·테스트 내 산포)가 평소 분포 상한을 넘은 경우를 호기·규격·쌍 단위로 따로 표시합니다.<br>
-      호기 카드의 주 원인 규격은 판정 창에서 그 신호의 기여가 절반 이상인 규격이고, 한 규격으로 특정되지 않으면 '여러 규격에 분산'으로 표기합니다.
+      호기 카드의 주 원인 규격은 판정 창에서 그 신호의 기여가 절반 이상인 규격이고, 한 규격으로 특정되지 않으면 '여러 규격에 분산'으로 표기합니다.<br>
+      꺾은선 그래프는 최근 테스트 추이(최대 30개)입니다. 연회색 선은 테스트별 실측값, 파란 선은 EWMA 추세선(최근 값에 가중치를 둔 평균, 가중치 0.3), 검은 점선은 기준선, 주황 점선은 EWMA 상한 관리한계, 기준선보다 20% 넘게 나쁜 구간은 빨간 선·점으로 표시합니다.<br>
+      그래프 아래에는 일별 평균(최근 10일)과 교대별 평균(최근 3일)을 함께 표시합니다.
     </div>
   </section>
 
@@ -165,12 +173,108 @@ function valsLine(j) {
       fmtDate(j.last10_dates[j.last10_dates.length - 1]) + ")" : "");
 }
 
+function trendGraph(j) {
+  var pts = (j.series || []).filter(function (p) { return p && p.value != null; });
+  if (pts.length < 2) return "";
+  var vals = pts.map(function (p) { return Number(p.value); });
+  var base = (j.baseline == null ? null : Number(j.baseline));
+  var ucl = (j.ewma_ucl == null ? null : Number(j.ewma_ucl));
+  var ewma = [], e = vals[0];
+  vals.forEach(function (v, i) {
+    e = i === 0 ? v : 0.3 * v + 0.7 * e;
+    ewma.push(e);
+  });
+  var all = vals.concat(ewma);
+  if (base != null) all.push(base);
+  if (ucl != null) all.push(ucl);
+  var ymin = Math.min.apply(null, all), ymax = Math.max.apply(null, all);
+  if (ymax <= ymin) { ymax = ymin + 1; }
+  var pad = (ymax - ymin) * 0.12;
+  ymin -= pad; ymax += pad;
+  var W = 640, H = 110, L = 42, R = 8, T = 8, B = 20;
+  function X(i) { return L + (W - L - R) * (pts.length === 1 ? 0.5 : i / (pts.length - 1)); }
+  function Y(v) { return T + (H - T - B) * (1 - (v - ymin) / (ymax - ymin)); }
+  function line(arr, color, width, dash) {
+    var d = arr.map(function (v, i) {
+      return (i === 0 ? "M" : "L") + X(i).toFixed(1) + " " + Y(v).toFixed(1);
+    }).join(" ");
+    return '<path d="' + d + '" fill="none" stroke="' + color +
+      '" stroke-width="' + width + '"' +
+      (dash ? ' stroke-dasharray="' + dash + '"' : "") + "/>";
+  }
+  function hline(v, color, dash) {
+    if (v == null) return "";
+    return '<line x1="' + L + '" y1="' + Y(v).toFixed(1) + '" x2="' + (W - R) +
+      '" y2="' + Y(v).toFixed(1) + '" stroke="' + color +
+      '" stroke-width="1.2" stroke-dasharray="' + dash + '"/>';
+  }
+  var thr = base == null ? null : base * 1.2;
+  var svg = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="추세 그래프">';
+  svg += hline(base, "#5a6b80", "5 4");
+  svg += hline(ucl, "#e08a00", "6 4");
+  svg += line(vals, "#b6c0cc", 1.6);
+  if (thr != null) {
+    for (var i = 1; i < vals.length; i++) {
+      if (vals[i] > thr) {
+        svg += '<line x1="' + X(i - 1).toFixed(1) + '" y1="' + Y(vals[i - 1]).toFixed(1) +
+          '" x2="' + X(i).toFixed(1) + '" y2="' + Y(vals[i]).toFixed(1) +
+          '" stroke="#d33a2c" stroke-width="2"/>';
+      }
+    }
+  }
+  svg += line(ewma, "#2563c9", 2.2);
+  vals.forEach(function (v, i) {
+    var bad = thr != null && v > thr;
+    svg += '<circle cx="' + X(i).toFixed(1) + '" cy="' + Y(v).toFixed(1) +
+      '" r="' + (bad ? 3.2 : 2.2) + '" fill="' + (bad ? "#d33a2c" : "#8a99ac") + '"/>';
+  });
+  svg += '<text x="2" y="' + (Y(ymax - pad) + 4).toFixed(1) +
+    '" font-size="11" fill="#7a8a9e">' + fmt(ymax - pad) + "</text>";
+  svg += '<text x="2" y="' + (Y(ymin + pad) + 4).toFixed(1) +
+    '" font-size="11" fill="#7a8a9e">' + fmt(ymin + pad) + "</text>";
+  var mid = Math.floor((pts.length - 1) / 2);
+  [[0, "start"], [mid, "middle"], [pts.length - 1, "end"]].forEach(function (pair) {
+    svg += '<text x="' + X(pair[0]).toFixed(1) + '" y="' + (H - 4) +
+      '" font-size="11" fill="#7a8a9e" text-anchor="' + pair[1] + '">' +
+      esc(fmtDate(pts[pair[0]].date)) + "</text>";
+  });
+  svg += "</svg>";
+  return '<div class="trend">' + svg +
+    '<div class="legend">회색 실측 · 파란 EWMA 추세선 · 검은 점선 기준선' +
+    (ucl != null ? " · 주황 점선 EWMA 상한" : "") +
+    " · 빨강 기준선 +20% 초과</div></div>";
+}
+function dailyLine(j) {
+  if (!j.daily || !j.daily.length) return "";
+  return '<div class="vals">일별: ' + j.daily.map(function (d) {
+    return esc(fmtDate(d.date)) + " " + fmt(d.value);
+  }).join(" · ") + "</div>";
+}
+function shiftLines(j) {
+  if (!j.shift_daily || !j.shift_daily.length) return "";
+  var byDate = {}, order = [];
+  j.shift_daily.forEach(function (d) {
+    if (!byDate[d.date]) { byDate[d.date] = []; order.push(d.date); }
+    byDate[d.date].push(d);
+  });
+  return order.map(function (date) {
+    return '<div class="vals">' + esc(fmtDate(date)) + " 교대별: " +
+      byDate[date].map(function (d) {
+        return esc(d.shift) + " " + fmt(d.value);
+      }).join(" · ") + "</div>";
+  }).join("");
+}
+function graphBlock(j) {
+  return trendGraph(j) + dailyLine(j) + shiftLines(j);
+}
+
 function card(j, title) {
   var cls = j.form && j.form.indexOf("개선") >= 0 ? "card good" : "card bad";
   var h = '<div class="' + cls + '"><h3>' + esc(title) + " " + tagFor(j.form) + "</h3>";
   if (j.form_detail) h += '<div class="nums">' + esc(j.form_detail) + "</div>";
   if (j.main_spec) h += '<div class="nums">주 원인 규격: ' + esc(j.main_spec) + "</div>";
   h += '<div class="nums">' + numsLine(j) + "</div>";
+  h += graphBlock(j);
   var vl = valsLine(j);
   if (vl) h += '<div class="vals">' + vl + "</div>";
   return h + "</div>";
@@ -202,10 +306,26 @@ function render(data) {
   renderList("fallingMachines", data.falling_machines, function (j) {
     return j.machine + " · " + j.metric;
   }, "하락 호기가 없습니다.");
-  renderList("fallingSpecs", data.falling_specs, function (j) {
-    var ms = (j.per_machine || []).map(function (p) { return p.machine; }).join("·");
-    return j.spec + (ms ? " (" + ms + ")" : "") + " · " + j.metric;
-  }, "하락 규격이 없습니다.");
+  (function () {
+    var el = document.getElementById("fallingSpecs");
+    var items = data.falling_specs || [];
+    if (!items.length) {
+      el.innerHTML = '<div class="empty">하락 규격이 없습니다.</div>';
+      return;
+    }
+    el.innerHTML = items.map(function (j) {
+      var ms = (j.per_machine || []).map(function (p) { return p.machine; }).join("·");
+      var h = card(j, j.spec + (ms ? " (" + ms + ")" : "") + " · " + j.metric);
+      if (j.per_machine && j.per_machine.length) {
+        h = h.slice(0, -6) + j.per_machine.map(function (p) {
+          return '<div class="subcard"><h4>' + esc(p.machine) + " " +
+            tagFor(p.form) + '</h4><div class="nums">' + numsLine(p) + "</div>" +
+            graphBlock(p) + "</div>";
+        }).join("") + "</div>";
+      }
+      return h;
+    }).join("");
+  })();
   renderList("dispersion", data.dispersion, function (j) {
     return j.machine + "  " + j.spec + " · " + j.metric;
   }, "산포 확대 항목이 없습니다.");
