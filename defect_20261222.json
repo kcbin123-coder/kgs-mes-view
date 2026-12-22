@@ -1,10 +1,10 @@
 {
   "kind": "defect_3-2",
   "date": "20261222",
-  "generated_at": "2026-12-22 15:05:11",
+  "generated_at": "2026-12-22 15:16:22",
   "summary": {
     "qaas560_rows": 1,
-    "qaas250_rows": 4,
+    "qaas250_rows": 0,
     "qaas260_rows": 16,
     "qaas260_bon": 16.0,
     "dept993_pcrtot": 16.0,
@@ -29,53 +29,16 @@
   "qaas560_dsOutput1": [
     {
       "tbraa": "1068",
-      "tbrbb": "10",
+      "tbrbb": "32",
       "tbrcc": "0",
       "pcraa": "11544",
-      "pcrbb": "128",
+      "pcrbb": "383",
       "pcrcc": "0",
-      "tbrtotal": "1078",
-      "pcrtotal": "11672"
+      "tbrtotal": "1100",
+      "pcrtotal": "11927"
     }
   ],
-  "qaas250_rows": [
-    {
-      "b02rem": "",
-      "itdsc": "TD 205/55 R16 04LDA323H",
-      "itbcd": "5636",
-      "itchk": "",
-      "bfrcod": "I03",
-      "bfrsno": "21E08162C",
-      "b02day": "20261222"
-    },
-    {
-      "b02rem": "",
-      "itdsc": "TD 205/55 R16 04LDA323H",
-      "itbcd": "5636",
-      "itchk": "",
-      "bfrcod": "I03",
-      "bfrsno": "21E08163C",
-      "b02day": "20261222"
-    },
-    {
-      "b02rem": "",
-      "itdsc": "KH 215/50 R18 04LES31SH",
-      "itbcd": "7173",
-      "itchk": "",
-      "bfrcod": "E04",
-      "bfrsno": "21E01048D",
-      "b02day": "20261222"
-    },
-    {
-      "b02rem": "",
-      "itdsc": "TD 205/55 R16 04LDA323H",
-      "itbcd": "5636",
-      "itchk": "",
-      "bfrcod": "I03",
-      "bfrsno": "21E08161C",
-      "b02day": "20261222"
-    }
-  ],
+  "qaas250_rows": [],
   "qaas260_rows": [
     {
       "b02day": "20261222",
