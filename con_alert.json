@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-23 12:56:04",
+  "generated_at": "2026-12-23 13:16:04",
   "threshold": 5.0,
   "source": "QABB480W(4Tire) + QTAT1K0W 샘플 본 CON · 제조3-2 25대",
-  "alerts": [],
-  "latest_alert_id": null
+  "alerts": [
+    {
+      "id": "C0223A153|20261223130112|U18",
+      "machine": "C02",
+      "spec": "255/45 R20 XLLHP71HV",
+      "value": -5.46,
+      "direction": "(+CON)·뒤집힘",
+      "flipped": true,
+      "bulot": "C0223A153",
+      "forming_date": "2026-12-23",
+      "forming_shift": "오전",
+      "forming_team": "A조",
+      "insp_dt": "2026-12-23 13:01:12",
+      "forming_dt": "2026-12-23 10:08:51",
+      "testno": "483",
+      "budate": "20261223",
+      "shift_code": "1",
+      "input_by": "조정삼",
+      "input_at": "2026-12-23 13:12:12"
+    }
+  ],
+  "latest_alert_id": "C0223A153|20261223130112|U18"
 }
