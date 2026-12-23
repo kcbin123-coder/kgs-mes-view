@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261223",
-  "generated_at": "2026-12-23 14:05:13",
+  "generated_at": "2026-12-23 15:05:10",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 1,
-    "qaas260_rows": 14,
-    "qaas260_bon": 14.0,
-    "dept993_pcrtot": 17.0,
-    "pcr_total_all_parts": 17.0,
+    "qaas260_rows": 15,
+    "qaas260_bon": 15.0,
+    "dept993_pcrtot": 18.0,
+    "pcr_total_all_parts": 18.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "17.0",
+      "pcraa": "18.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "17.0"
+      "pcrtot": "18.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "1018",
-      "tbrbb": "0",
+      "tbraa": "1158",
+      "tbrbb": "6",
       "tbrcc": "0",
-      "pcraa": "10243",
-      "pcrbb": "0",
+      "pcraa": "11545",
+      "pcrbb": "127",
       "pcrcc": "0",
-      "tbrtotal": "1018",
-      "pcrtotal": "10243"
+      "tbrtotal": "1164",
+      "pcrtotal": "11672"
     }
   ],
   "qaas250_rows": [
@@ -108,6 +108,18 @@
       "b02sno": "23D10060A",
       "b02sho": "D10",
       "b02rem": "X-RAY",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261223",
+      "b02tim": "1413",
+      "b02itdsc": "KH 205/55 R16 04LHS52A7",
+      "b02cod": "S09",
+      "a06bna": "SIDE JOINT (OPEN/CRACK)",
+      "b02bon": "1",
+      "b02sno": "22E05151B",
+      "b02sho": "E05",
+      "b02rem": "open",
       "deptn": "제조3-2파트(G)"
     },
     {
