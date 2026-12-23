@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-24 01:06:51",
+  "generated_at": "2026-12-24 02:06:05",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) · 제조3-2 25대",
   "machines_32": [
     "C02",
@@ -12376,17 +12376,17 @@
       "spec": "",
       "metric": "RFV",
       "n": 36,
-      "recent": 9.98,
+      "recent": 9.78,
       "baseline": 6.76,
-      "pct": 47.6,
-      "spike_pct": 12.3,
-      "exceed_recent": 20.0,
+      "pct": 44.6,
+      "spike_pct": 3.5,
+      "exceed_recent": 14.3,
       "exceed_base": 1.3,
-      "exceed_rise_pp": 18.7,
+      "exceed_rise_pp": 13.0,
       "show": true,
       "form": "급격 악화",
-      "form_detail": "2026-12-22부터",
-      "slope_per10_pct": 18.3,
+      "form_detail": "2026-11-27부터",
+      "slope_per10_pct": 16.4,
       "mk_significant": false,
       "ewma_ucl": 8.3,
       "improving": false,
@@ -12570,7 +12570,7 @@
           "date": "2026-12-23",
           "time": "15:00",
           "shift": "오후",
-          "value": 7.59
+          "value": 7.0
         }
       ],
       "daily": [
@@ -12612,7 +12612,7 @@
         },
         {
           "date": "2026-12-23",
-          "value": 9.24
+          "value": 8.94
         }
       ],
       "shift_daily": [
@@ -12639,7 +12639,7 @@
         {
           "date": "2026-12-23",
           "shift": "오후",
-          "value": 7.59
+          "value": 7.0
         }
       ],
       "last10": [
@@ -12652,7 +12652,7 @@
         7.02,
         11.45,
         10.89,
-        7.59
+        7.0
       ],
       "last10_dates": [
         "2026-12-11",
@@ -12668,7 +12668,7 @@
       ],
       "last_date": "2026-12-23",
       "first_date": "2026-10-21",
-      "changepoint_date": "2026-12-22",
+      "changepoint_date": "2026-11-27",
       "main_spec": "205/50 R16 04LMU11"
     },
     {
