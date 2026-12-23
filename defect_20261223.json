@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261223",
-  "generated_at": "2026-12-23 20:05:17",
+  "generated_at": "2026-12-23 21:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 1,
-    "qaas260_rows": 24,
-    "qaas260_bon": 24.0,
-    "dept993_pcrtot": 27.0,
-    "pcr_total_all_parts": 27.0,
+    "qaas260_rows": 28,
+    "qaas260_bon": 28.0,
+    "dept993_pcrtot": 32.0,
+    "pcr_total_all_parts": 32.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "18.0",
-      "pcrbb": "9.0",
+      "pcrbb": "14.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "27.0"
+      "pcrtot": "32.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1158",
-      "tbrbb": "767",
+      "tbrbb": "927",
       "tbrcc": "0",
       "pcraa": "11545",
-      "pcrbb": "7198",
+      "pcrbb": "8622",
       "pcrcc": "0",
-      "tbrtotal": "1925",
-      "pcrtotal": "18743"
+      "tbrtotal": "2085",
+      "pcrtotal": "20167"
     }
   ],
   "qaas250_rows": [
@@ -156,6 +156,30 @@
       "b02sno": "23D06035B",
       "b02sho": "D06",
       "b02rem": "반.",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261223",
+      "b02tim": "2000",
+      "b02itdsc": "TD 215/45 R17 XLLDA323W",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "23D01039B",
+      "b02sho": "D01",
+      "b02rem": "반",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261223",
+      "b02tim": "2051",
+      "b02itdsc": "KH 215/55 R17 04LPS71H7",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23D03172A",
+      "b02sho": "D03",
+      "b02rem": "RFID 이물, T/D",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -336,6 +360,30 @@
       "b02sno": "23D05082A",
       "b02sho": "D05",
       "b02rem": "G 16.4",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261223",
+      "b02tim": "2032",
+      "b02itdsc": "KH 225/55 R17 XLLPS723Y",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "22E10050C",
+      "b02sho": "E10",
+      "b02rem": "(e) S/T 1057",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261223",
+      "b02tim": "2033",
+      "b02itdsc": "KH 215/55 R17 04LPS71EE",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "22E04118C",
+      "b02sho": "E04",
+      "b02rem": "(E) L:61.4",
       "deptn": "제조3-2파트(G)"
     }
   ]
