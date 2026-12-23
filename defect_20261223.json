@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261223",
-  "generated_at": "2026-12-24 00:05:07",
+  "generated_at": "2026-12-24 01:05:11",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 1,
-    "qaas260_rows": 35,
-    "qaas260_bon": 35.0,
-    "dept993_pcrtot": 39.0,
-    "pcr_total_all_parts": 39.0,
+    "qaas260_rows": 39,
+    "qaas260_bon": 39.0,
+    "dept993_pcrtot": 43.0,
+    "pcr_total_all_parts": 43.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "18.0",
       "pcrbb": "18.0",
-      "pcrcc": "3.0",
+      "pcrcc": "7.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "39.0"
+      "pcrtot": "43.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1158",
       "tbrbb": "1217",
-      "tbrcc": "164",
+      "tbrcc": "310",
       "pcraa": "11545",
       "pcrbb": "11359",
-      "pcrcc": "1466",
-      "tbrtotal": "2539",
-      "pcrtotal": "24370"
+      "pcrcc": "2844",
+      "tbrtotal": "2685",
+      "pcrtotal": "25748"
     }
   ],
   "qaas250_rows": [
@@ -268,6 +268,30 @@
     },
     {
       "b02day": "20261223",
+      "b02tim": "0004",
+      "b02itdsc": "KH 235/60 R18 XLLHP723N",
+      "b02cod": "C06",
+      "a06bna": "PLY JOINT OPEN(성형）",
+      "b02bon": "1",
+      "b02sno": "22E01181C",
+      "b02sho": "E01",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261223",
+      "b02tim": "0014",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02226B",
+      "b02sho": "C02",
+      "b02rem": "바코드 이물",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261223",
       "b02tim": "0902",
       "b02itdsc": "KH 155/65 R14 04LHA323T",
       "b02cod": "P05",
@@ -468,6 +492,30 @@
       "b02sno": "22E04118C",
       "b02sho": "E04",
       "b02rem": "(E) L:61.4",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261223",
+      "b02tim": "0036",
+      "b02itdsc": "KH 235/55 R19 XLLVX51EE",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "05C04324A",
+      "b02sho": "C04",
+      "b02rem": "G 13.3",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261223",
+      "b02tim": "0032",
+      "b02itdsc": "KH 235/50 R19 XLLPS723L",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "22C04061A",
+      "b02sho": "C04",
+      "b02rem": "11.0 G",
       "deptn": "제조3-2파트(G)"
     }
   ]
