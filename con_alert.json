@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 07:26:04",
+  "generated_at": "2026-12-24 07:36:06",
   "threshold": 5.0,
   "source": "QABB480W(4Tire) + QTAT1K0W 샘플 본 CON · 제조3-2 25대",
   "alerts": [
@@ -78,7 +78,26 @@
       "shift_code": "3",
       "input_by": "최인작",
       "input_at": "2026-12-24 03:10:20"
+    },
+    {
+      "id": "D0423D182|20261224073749|U04",
+      "machine": "D04",
+      "spec": "P175/65R14   LKR21",
+      "value": -5.49,
+      "direction": "(-CON)",
+      "flipped": false,
+      "bulot": "D0423D182",
+      "forming_date": "2026-12-23",
+      "forming_shift": "야간",
+      "forming_team": "D조",
+      "insp_dt": "2026-12-24 07:37:49",
+      "forming_dt": "2026-12-24 04:34:08",
+      "testno": "741",
+      "budate": "20261224",
+      "shift_code": "3",
+      "input_by": null,
+      "input_at": null
     }
   ],
-  "latest_alert_id": "E0723D061|20261224024309|U13"
+  "latest_alert_id": "D0423D182|20261224073749|U04"
 }
