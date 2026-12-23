@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-23 11:16:07",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23 11:26:27",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 7541,
-    "tests": 1961,
+    "tires": 7545,
+    "tests": 1962,
     "flagged": 13,
-    "candidates": 20,
-    "alarms_today": 1,
-    "ge6_today": 9,
+    "candidates": 19,
+    "alarms_today": 0,
+    "ge6_today": 0,
     "ge10_today": 0,
     "operating": 25,
     "operating_total": 25,
-    "full_pairs": 20,
+    "full_pairs": 19,
     "full_calls": 0,
     "gwk_date": "2026-12-23",
     "gwk_shift": "오전"
@@ -5884,16 +5884,15 @@
       "machines": [
         "D10"
       ],
-      "detail": "185/60 R15 XLLKH173H: D10에서만 2개 런 발생 — 호기 축 의심"
+      "detail": "185/60 R15 XLLKH173H: D10에서만 1개 런 발생 — 호기 축 의심"
     },
     {
-      "kind": "규격 축 의심",
+      "kind": "호기 축 의심",
       "spec": "215/50 R17 RFLKU213W",
       "machines": [
-        "D01",
         "E10"
       ],
-      "detail": "215/50 R17 RFLKU213W: 2개 호기 2개 런 발생 — 규격 축 의심 (호기 무관)"
+      "detail": "215/50 R17 RFLKU213W: E10에서만 1개 런 발생 — 호기 축 의심"
     },
     {
       "kind": "호기 축 의심",
@@ -5901,7 +5900,7 @@
       "machines": [
         "E10"
       ],
-      "detail": "215/65 R17 XLLHA323V: E10에서만 3개 런 발생 — 호기 축 의심"
+      "detail": "215/65 R17 XLLHA323V: E10에서만 2개 런 발생 — 호기 축 의심"
     },
     {
       "kind": "호기 축 의심",
@@ -5909,7 +5908,7 @@
       "machines": [
         "E01"
       ],
-      "detail": "225/45 R18 XLLTA913W: E01에서만 2개 런 발생 — 호기 축 의심"
+      "detail": "225/45 R18 XLLTA913W: E01에서만 1개 런 발생 — 호기 축 의심"
     },
     {
       "kind": "호기 축 의심",
@@ -5917,7 +5916,7 @@
       "machines": [
         "C02"
       ],
-      "detail": "235/45 R20 XLLPS723L: C02에서만 3개 런 발생 — 호기 축 의심"
+      "detail": "235/45 R20 XLLPS723L: C02에서만 2개 런 발생 — 호기 축 의심"
     },
     {
       "kind": "호기 축 의심",
@@ -5946,9 +5945,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 220,
-      "bbon": 200.4,
+      "bbon": 208.4,
       "drat": 86.7,
-      "detim": "11:15",
+      "detim": "11:25",
       "dstim": "07:01"
     },
     {
@@ -5960,8 +5959,8 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 350,
-      "bbon": 185.3,
-      "drat": 66.3,
+      "bbon": 193.4,
+      "drat": 63.2,
       "detim": "11:11",
       "dstim": "07:00"
     },
@@ -5974,9 +5973,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 280,
-      "bbon": 175.3,
+      "bbon": 181.3,
       "drat": 89.7,
-      "detim": "11:11",
+      "detim": "11:26",
       "dstim": "07:01"
     },
     {
@@ -5988,9 +5987,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 310,
-      "bbon": 222.6,
+      "bbon": 229.6,
       "drat": 89.7,
-      "detim": "11:15",
+      "detim": "11:24",
       "dstim": "07:01"
     },
     {
@@ -6016,9 +6015,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 230,
-      "bbon": 145.8,
-      "drat": 83.4,
-      "detim": "10:53",
+      "bbon": 146.8,
+      "drat": 76.7,
+      "detim": "11:25",
       "dstim": "07:01"
     },
     {
@@ -6044,9 +6043,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 210,
-      "bbon": 139.0,
-      "drat": 91.9,
-      "detim": "10:52",
+      "bbon": 140.0,
+      "drat": 84.7,
+      "detim": "11:26",
       "dstim": "07:01"
     },
     {
@@ -6058,9 +6057,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 230,
-      "bbon": 123.2,
-      "drat": 92.6,
-      "detim": "10:44",
+      "bbon": 127.2,
+      "drat": 84.8,
+      "detim": "11:26",
       "dstim": "07:01"
     },
     {
@@ -6072,9 +6071,9 @@
       "basis": "샘플 본 최신 성형",
       "operating": true,
       "pqty": 200,
-      "bbon": 135.3,
-      "drat": 87.5,
-      "detim": "10:56",
+      "bbon": 141.3,
+      "drat": 83.1,
+      "detim": "11:25",
       "dstim": "07:44"
     },
     {
@@ -6086,9 +6085,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 210,
-      "bbon": 85.9,
-      "drat": 78.6,
-      "detim": "10:53",
+      "bbon": 86.9,
+      "drat": 71.9,
+      "detim": "11:25",
       "dstim": "07:08"
     },
     {
@@ -6156,9 +6155,9 @@
       "basis": "샘플 본 최신 성형",
       "operating": true,
       "pqty": 410,
-      "bbon": 245.7,
+      "bbon": 246.7,
       "drat": 88.2,
-      "detim": "11:15",
+      "detim": "11:16",
       "dstim": "07:00"
     },
     {
@@ -6170,9 +6169,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 300,
-      "bbon": 182.0,
-      "drat": 76.8,
-      "detim": "10:57",
+      "bbon": 187.3,
+      "drat": 71.9,
+      "detim": "11:23",
       "dstim": "07:00"
     },
     {
@@ -6184,9 +6183,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 180,
-      "bbon": 116.0,
-      "drat": 100.0,
-      "detim": "10:47",
+      "bbon": 122.0,
+      "drat": 93.5,
+      "detim": "11:26",
       "dstim": "07:01"
     },
     {
@@ -6198,9 +6197,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 250,
-      "bbon": 125.0,
+      "bbon": 130.0,
       "drat": 94.5,
-      "detim": "11:11",
+      "detim": "11:25",
       "dstim": "07:01"
     },
     {
@@ -6282,777 +6281,63 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 200,
-      "bbon": 120.5,
+      "bbon": 126.5,
       "drat": 92.9,
-      "detim": "11:15",
+      "detim": "11:25",
       "dstim": "07:01"
     }
   ],
   "shifts": {
     "오전": [
       {
-        "machine": "C04",
-        "spec": "235/55 R19 XLLKL213V",
-        "testnos": [
-          "512"
-        ],
-        "n": 4,
-        "mean": 2.01,
-        "abs_mean": 2.01,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 4,
-        "count_neg": 0,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": 1.41,
-            "flipped": false
-          },
-          {
-            "value": 2.98,
-            "flipped": false
-          },
-          {
-            "value": 0.23,
-            "flipped": false
-          },
-          {
-            "value": 3.41,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": 1.41,
-            "time": "13:18",
-            "bulot": "C0422A140",
-            "insp": "20261222131806",
-            "flipped": false
-          },
-          {
-            "value": 2.98,
-            "time": "13:19",
-            "bulot": "C0422A138",
-            "insp": "20261222131909",
-            "flipped": false
-          },
-          {
-            "value": 0.23,
-            "time": "13:21",
-            "bulot": "C0422A136",
-            "insp": "20261222132118",
-            "flipped": false
-          },
-          {
-            "value": 3.41,
-            "time": "13:32",
-            "bulot": "C0422A135",
-            "insp": "20261222133206",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "235/55 R19 XLLKL213E",
-        "operating": true,
-        "pqty": 280,
-        "drat": 89.7,
-        "detim": "11:11"
-      },
-      {
-        "machine": "D01",
-        "spec": "215/45 R17 XLLTA913W",
-        "testnos": [
-          "674"
-        ],
-        "n": 3,
-        "mean": -1.17,
-        "abs_mean": 1.17,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 0,
-        "count_neg": 3,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -2.19,
-            "flipped": false
-          },
-          {
-            "value": -0.72,
-            "flipped": false
-          },
-          {
-            "value": -0.59,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -2.19,
-            "time": "11:31",
-            "bulot": "D0122A040",
-            "insp": "20261222113100",
-            "flipped": false
-          },
-          {
-            "value": -0.72,
-            "time": "14:38",
-            "bulot": "D0122A041",
-            "insp": "20261222143841",
-            "flipped": false
-          },
-          {
-            "value": -0.59,
-            "time": "14:41",
-            "bulot": "D0122A035",
-            "insp": "20261222144123",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "215/45 R17 XLLDA323W",
-        "operating": true,
-        "pqty": 245,
-        "drat": 76.0,
-        "detim": "11:08"
-      },
-      {
-        "machine": "D03",
-        "spec": "215/50 R17 RFLKU213W",
-        "testnos": [
-          "874"
-        ],
-        "n": 4,
-        "mean": -0.02,
-        "abs_mean": 1.87,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 2,
-        "count_neg": 2,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -2.87,
-            "flipped": false
-          },
-          {
-            "value": -0.9,
-            "flipped": false
-          },
-          {
-            "value": 0.48,
-            "flipped": false
-          },
-          {
-            "value": 3.23,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -2.87,
-            "time": "13:09",
-            "bulot": "D0322A086",
-            "insp": "20261222130915",
-            "flipped": false
-          },
-          {
-            "value": -0.9,
-            "time": "13:11",
-            "bulot": "D0322A085",
-            "insp": "20261222131158",
-            "flipped": false
-          },
-          {
-            "value": 0.48,
-            "time": "13:23",
-            "bulot": "D0322A084",
-            "insp": "20261222132333",
-            "flipped": false
-          },
-          {
-            "value": 3.23,
-            "time": "14:20",
-            "bulot": "D0322A087",
-            "insp": "20261222142052",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "215/55 R17 04LPS71H7",
-        "operating": true,
-        "pqty": 245,
-        "drat": 97.7,
-        "detim": "11:01"
-      },
-      {
-        "machine": "D04",
-        "spec": "P175/65R14   LKR21",
-        "testnos": [
-          "741"
-        ],
-        "n": 4,
-        "mean": -0.81,
-        "abs_mean": 7.9,
-        "count_ge6": 4,
-        "count_ge10": 0,
-        "count_pos": 2,
-        "count_neg": 2,
-        "count_flipped": 0,
-        "alarm": true,
-        "recent10": [
-          {
-            "value": -8.14,
-            "flipped": false
-          },
-          {
-            "value": 8.05,
-            "flipped": false
-          },
-          {
-            "value": -9.27,
-            "flipped": false
-          },
-          {
-            "value": 6.12,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -8.14,
-            "time": "13:25",
-            "bulot": "D0422A076",
-            "insp": "20261222132522",
-            "flipped": false
-          },
-          {
-            "value": 8.05,
-            "time": "20:35",
-            "bulot": "D0422A075",
-            "insp": "20261222203520",
-            "flipped": false
-          },
-          {
-            "value": -9.27,
-            "time": "20:48",
-            "bulot": "D0422A077",
-            "insp": "20261222204825",
-            "flipped": false
-          },
-          {
-            "value": 6.12,
-            "time": "23:19",
-            "bulot": "D0422A074",
-            "insp": "20261222231930",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "155/65 R14 04LHA323T",
-        "operating": true,
-        "pqty": 210,
-        "drat": 91.9,
-        "detim": "10:52"
-      },
-      {
-        "machine": "D10",
-        "spec": "185/60 R15 XLLKH173H",
-        "testnos": [
-          "752"
-        ],
-        "n": 4,
-        "mean": -1.86,
-        "abs_mean": 3.13,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 2,
-        "count_neg": 2,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -4.37,
-            "flipped": false
-          },
-          {
-            "value": -5.6,
-            "flipped": false
-          },
-          {
-            "value": 0.2,
-            "flipped": false
-          },
-          {
-            "value": 2.34,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -4.37,
-            "time": "15:06",
-            "bulot": "D1022A164",
-            "insp": "20261222150604",
-            "flipped": false
-          },
-          {
-            "value": -5.6,
-            "time": "15:07",
-            "bulot": "D1022A162",
-            "insp": "20261222150726",
-            "flipped": false
-          },
-          {
-            "value": 0.2,
-            "time": "15:36",
-            "bulot": "D1022A163",
-            "insp": "20261222153615",
-            "flipped": false
-          },
-          {
-            "value": 2.34,
-            "time": "09:44",
-            "bulot": "D1022A161",
-            "insp": "20261223094443",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "185/65 R15 04LHS52H7",
-        "operating": true,
-        "pqty": 265,
-        "drat": 88.3,
-        "detim": "10:42"
-      }
-    ],
-    "오후": [
-      {
-        "machine": "C02",
-        "spec": "255/40 R20 XLLTA923K",
-        "testnos": [
-          "723"
-        ],
-        "n": 7,
-        "mean": -0.32,
-        "abs_mean": 3.09,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 4,
-        "count_neg": 3,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": 2.27,
-            "flipped": false
-          },
-          {
-            "value": 1.85,
-            "flipped": false
-          },
-          {
-            "value": -3.76,
-            "flipped": false
-          },
-          {
-            "value": 2.94,
-            "flipped": false
-          },
-          {
-            "value": 2.63,
-            "flipped": false
-          },
-          {
-            "value": -3.93,
-            "flipped": false
-          },
-          {
-            "value": -4.24,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": 2.94,
-            "time": "22:25",
-            "bulot": "C0222B237",
-            "insp": "20261222222523",
-            "flipped": false
-          },
-          {
-            "value": 2.63,
-            "time": "22:27",
-            "bulot": "C0222B236",
-            "insp": "20261222222729",
-            "flipped": false
-          },
-          {
-            "value": -3.93,
-            "time": "22:36",
-            "bulot": "C0222B235",
-            "insp": "20261222223615",
-            "flipped": false
-          },
-          {
-            "value": -4.24,
-            "time": "22:41",
-            "bulot": "C0222B234",
-            "insp": "20261222224102",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "255/45 R20 XLLHP71HV",
-        "operating": true,
-        "pqty": 220,
-        "drat": 86.7,
-        "detim": "11:15"
-      },
-      {
-        "machine": "C04",
-        "spec": "235/40 R19 XLLPS713Y",
-        "testnos": [
-          "509"
-        ],
-        "n": 4,
-        "mean": -0.36,
-        "abs_mean": 0.36,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 0,
-        "count_neg": 4,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -0.08,
-            "flipped": false
-          },
-          {
-            "value": -0.21,
-            "flipped": false
-          },
-          {
-            "value": -0.22,
-            "flipped": false
-          },
-          {
-            "value": -0.95,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -0.08,
-            "time": "18:50",
-            "bulot": "C0422B063",
-            "insp": "20261222185027",
-            "flipped": false
-          },
-          {
-            "value": -0.21,
-            "time": "19:35",
-            "bulot": "C0422B064",
-            "insp": "20261222193523",
-            "flipped": false
-          },
-          {
-            "value": -0.22,
-            "time": "19:38",
-            "bulot": "C0422B065",
-            "insp": "20261222193851",
-            "flipped": false
-          },
-          {
-            "value": -0.95,
-            "time": "19:44",
-            "bulot": "C0422B066",
-            "insp": "20261222194429",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "235/55 R19 XLLKL213E",
-        "operating": true,
-        "pqty": 280,
-        "drat": 89.7,
-        "detim": "11:11"
-      },
-      {
-        "machine": "D02",
-        "spec": "215/40 R18 XLLKU393Y",
-        "testnos": [
-          "881"
-        ],
-        "n": 4,
-        "mean": -0.96,
-        "abs_mean": 1.37,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 1,
-        "count_neg": 3,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": 0.81,
-            "flipped": false
-          },
-          {
-            "value": -1.07,
-            "flipped": false
-          },
-          {
-            "value": -2.21,
-            "flipped": false
-          },
-          {
-            "value": -1.38,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": 0.81,
-            "time": "05:03",
-            "bulot": "D0222B081",
-            "insp": "20261223050342",
-            "flipped": false
-          },
-          {
-            "value": -1.07,
-            "time": "05:18",
-            "bulot": "D0222B080",
-            "insp": "20261223051852",
-            "flipped": false
-          },
-          {
-            "value": -2.21,
-            "time": "05:29",
-            "bulot": "D0222B082",
-            "insp": "20261223052916",
-            "flipped": false
-          },
-          {
-            "value": -1.38,
-            "time": "05:35",
-            "bulot": "D0222B085",
-            "insp": "20261223053531",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "225/40 R18 XLLPS723Y",
-        "operating": true,
-        "pqty": 230,
-        "drat": 83.4,
-        "detim": "10:53"
-      },
-      {
-        "machine": "D04",
-        "spec": "P175/65R14   LKR21",
-        "testnos": [
-          "741"
-        ],
-        "n": 4,
-        "mean": -0.51,
-        "abs_mean": 2.75,
-        "count_ge6": 1,
-        "count_ge10": 0,
-        "count_pos": 3,
-        "count_neg": 1,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -6.51,
-            "flipped": false
-          },
-          {
-            "value": 0.82,
-            "flipped": false
-          },
-          {
-            "value": 0.71,
-            "flipped": false
-          },
-          {
-            "value": 2.96,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -6.51,
-            "time": "20:00",
-            "bulot": "D0422B114",
-            "insp": "20261222200047",
-            "flipped": false
-          },
-          {
-            "value": 0.82,
-            "time": "20:03",
-            "bulot": "D0422B117",
-            "insp": "20261222200332",
-            "flipped": false
-          },
-          {
-            "value": 0.71,
-            "time": "20:21",
-            "bulot": "D0422B116",
-            "insp": "20261222202149",
-            "flipped": false
-          },
-          {
-            "value": 2.96,
-            "time": "20:22",
-            "bulot": "D0422B115",
-            "insp": "20261222202229",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "155/65 R14 04LHA323T",
-        "operating": true,
-        "pqty": 210,
-        "drat": 91.9,
-        "detim": "10:52"
-      },
-      {
-        "machine": "D05",
-        "spec": "215/65 R16 XLLHP71A4",
-        "testnos": [
-          "243"
-        ],
-        "n": 4,
-        "mean": 0.29,
-        "abs_mean": 0.49,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 2,
-        "count_neg": 2,
-        "count_flipped": 1,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -0.41,
-            "flipped": false
-          },
-          {
-            "value": 1.01,
-            "flipped": false
-          },
-          {
-            "value": 0.53,
-            "flipped": false
-          },
-          {
-            "value": 0.03,
-            "flipped": true
-          }
-        ],
-        "samples": [
-          {
-            "value": -0.41,
-            "time": "23:28",
-            "bulot": "D0522B170",
-            "insp": "20261222232854",
-            "flipped": false
-          },
-          {
-            "value": 1.01,
-            "time": "23:38",
-            "bulot": "D0522B167",
-            "insp": "20261222233816",
-            "flipped": false
-          },
-          {
-            "value": 0.53,
-            "time": "23:52",
-            "bulot": "D0522B168",
-            "insp": "20261222235256",
-            "flipped": false
-          },
-          {
-            "value": 0.03,
-            "time": "23:54",
-            "bulot": "D0522B169",
-            "insp": "20261222235454",
-            "flipped": true
-          }
-        ],
-        "current_status": "현재 가동 규격",
-        "current_spec": "215/65 R16 XLLHP71A4",
-        "operating": true,
-        "pqty": 230,
-        "drat": 92.6,
-        "detim": "10:44"
-      },
-      {
         "machine": "D10",
         "spec": "185/65 R15 04LHS52H7",
         "testnos": [
           "101"
         ],
-        "n": 4,
-        "mean": 1.08,
-        "abs_mean": 1.08,
+        "n": 3,
+        "mean": -1.21,
+        "abs_mean": 1.3,
         "count_ge6": 0,
         "count_ge10": 0,
-        "count_pos": 0,
-        "count_neg": 4,
-        "count_flipped": 4,
+        "count_pos": 2,
+        "count_neg": 1,
+        "count_flipped": 3,
         "alarm": false,
         "recent10": [
           {
-            "value": 2.54,
+            "value": 0.14,
             "flipped": true
           },
           {
-            "value": 0.62,
+            "value": -0.97,
             "flipped": true
           },
           {
-            "value": 0.59,
-            "flipped": true
-          },
-          {
-            "value": 0.57,
+            "value": -2.79,
             "flipped": true
           }
         ],
         "samples": [
           {
-            "value": 2.54,
-            "time": "23:54",
-            "bulot": "D1022B184",
-            "insp": "20261222235411",
+            "value": 0.14,
+            "time": "11:18",
+            "bulot": "D1023A059",
+            "insp": "20261223111858",
             "flipped": true
           },
           {
-            "value": 0.62,
-            "time": "00:04",
-            "bulot": "D1022B187",
-            "insp": "20261223000415",
+            "value": -0.97,
+            "time": "11:19",
+            "bulot": "D1023A060",
+            "insp": "20261223111924",
             "flipped": true
           },
           {
-            "value": 0.59,
-            "time": "00:04",
-            "bulot": "D1022B186",
-            "insp": "20261223000453",
-            "flipped": true
-          },
-          {
-            "value": 0.57,
-            "time": "00:06",
-            "bulot": "D1022B185",
-            "insp": "20261223000605",
+            "value": -2.79,
+            "time": "11:21",
+            "bulot": "D1023A061",
+            "insp": "20261223112141",
             "flipped": true
           }
         ],
@@ -7062,1023 +6347,10 @@
         "pqty": 265,
         "drat": 88.3,
         "detim": "10:42"
-      },
-      {
-        "machine": "E01",
-        "spec": "255/40 R18 XLLPS713Y",
-        "testnos": [
-          "891"
-        ],
-        "n": 4,
-        "mean": -1.23,
-        "abs_mean": 1.98,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 1,
-        "count_neg": 3,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -1.14,
-            "flipped": false
-          },
-          {
-            "value": 1.49,
-            "flipped": false
-          },
-          {
-            "value": -3.32,
-            "flipped": false
-          },
-          {
-            "value": -1.96,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -1.14,
-            "time": "02:20",
-            "bulot": "E0122B140",
-            "insp": "20261223022022",
-            "flipped": false
-          },
-          {
-            "value": 1.49,
-            "time": "02:21",
-            "bulot": "E0122B143",
-            "insp": "20261223022102",
-            "flipped": false
-          },
-          {
-            "value": -3.32,
-            "time": "02:25",
-            "bulot": "E0122B134",
-            "insp": "20261223022557",
-            "flipped": false
-          },
-          {
-            "value": -1.96,
-            "time": "02:29",
-            "bulot": "E0122B137",
-            "insp": "20261223022905",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "215/55 R18 XLLHP723N",
-        "operating": true,
-        "pqty": 300,
-        "drat": 76.8,
-        "detim": "10:57"
-      },
-      {
-        "machine": "E06",
-        "spec": "205/50 R16 04LMU11",
-        "testnos": [
-          "865"
-        ],
-        "n": 4,
-        "mean": 0.94,
-        "abs_mean": 1.99,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 0,
-        "count_neg": 4,
-        "count_flipped": 3,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -2.1,
-            "flipped": false
-          },
-          {
-            "value": 2.52,
-            "flipped": true
-          },
-          {
-            "value": 2.41,
-            "flipped": true
-          },
-          {
-            "value": 0.92,
-            "flipped": true
-          }
-        ],
-        "samples": [
-          {
-            "value": -2.1,
-            "time": "20:59",
-            "bulot": "E0622B109",
-            "insp": "20261222205953",
-            "flipped": false
-          },
-          {
-            "value": 2.52,
-            "time": "21:05",
-            "bulot": "E0622B108",
-            "insp": "20261222210511",
-            "flipped": true
-          },
-          {
-            "value": 2.41,
-            "time": "21:19",
-            "bulot": "E0622B106",
-            "insp": "20261222211934",
-            "flipped": true
-          },
-          {
-            "value": 0.92,
-            "time": "22:13",
-            "bulot": "E0622B107",
-            "insp": "20261222221326",
-            "flipped": true
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "215/65 R16 XLLHA323V",
-        "operating": true,
-        "pqty": 210,
-        "drat": 76.2,
-        "detim": "11:10"
-      },
-      {
-        "machine": "E08",
-        "spec": "195/55 R16 04LKH27AH",
-        "testnos": [
-          "162"
-        ],
-        "n": 3,
-        "mean": -1.45,
-        "abs_mean": 2.27,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 3,
-        "count_neg": 0,
-        "count_flipped": 2,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -3.04,
-            "flipped": true
-          },
-          {
-            "value": -2.54,
-            "flipped": true
-          },
-          {
-            "value": 1.22,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -3.04,
-            "time": "18:49",
-            "bulot": "E0822B045",
-            "insp": "20261222184916",
-            "flipped": true
-          },
-          {
-            "value": -2.54,
-            "time": "19:12",
-            "bulot": "E0822B044",
-            "insp": "20261222191218",
-            "flipped": true
-          },
-          {
-            "value": 1.22,
-            "time": "19:45",
-            "bulot": "E0822B043",
-            "insp": "20261222194545",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "195/55 R16 XLLHS523V",
-        "operating": true,
-        "pqty": 250,
-        "drat": 93.7,
-        "detim": "10:48"
-      },
-      {
-        "machine": "E10",
-        "spec": "225/50 R17 XLLKH503V",
-        "testnos": [
-          "876"
-        ],
-        "n": 4,
-        "mean": -2.47,
-        "abs_mean": 2.75,
-        "count_ge6": 1,
-        "count_ge10": 0,
-        "count_pos": 1,
-        "count_neg": 3,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -1.75,
-            "flipped": false
-          },
-          {
-            "value": -0.99,
-            "flipped": false
-          },
-          {
-            "value": 0.57,
-            "flipped": false
-          },
-          {
-            "value": -7.71,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -1.75,
-            "time": "22:31",
-            "bulot": "E1022B104",
-            "insp": "20261222223158",
-            "flipped": false
-          },
-          {
-            "value": -0.99,
-            "time": "23:13",
-            "bulot": "E1022B106",
-            "insp": "20261222231305",
-            "flipped": false
-          },
-          {
-            "value": 0.57,
-            "time": "23:59",
-            "bulot": "E1022B107",
-            "insp": "20261222235935",
-            "flipped": false
-          },
-          {
-            "value": -7.71,
-            "time": "01:17",
-            "bulot": "E1022B105",
-            "insp": "20261223011717",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "215/65 R17 XLLHS523V",
-        "operating": true,
-        "pqty": 210,
-        "drat": 96.2,
-        "detim": "10:38"
-      },
-      {
-        "machine": "E11",
-        "spec": "215/55 R18 04LKH11",
-        "testnos": [
-          "882"
-        ],
-        "n": 4,
-        "mean": -1.82,
-        "abs_mean": 1.92,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 1,
-        "count_neg": 3,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -3.56,
-            "flipped": false
-          },
-          {
-            "value": -2.48,
-            "flipped": false
-          },
-          {
-            "value": 0.2,
-            "flipped": false
-          },
-          {
-            "value": -1.44,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -3.56,
-            "time": "18:32",
-            "bulot": "E1122B037",
-            "insp": "20261222183201",
-            "flipped": false
-          },
-          {
-            "value": -2.48,
-            "time": "18:33",
-            "bulot": "E1122B038",
-            "insp": "20261222183309",
-            "flipped": false
-          },
-          {
-            "value": 0.2,
-            "time": "19:32",
-            "bulot": "E1122B039",
-            "insp": "20261222193231",
-            "flipped": false
-          },
-          {
-            "value": -1.44,
-            "time": "20:06",
-            "bulot": "E1122B036",
-            "insp": "20261222200627",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "235/55 R18 XLLPS723Y",
-        "operating": true,
-        "pqty": 200,
-        "drat": 92.9,
-        "detim": "11:15"
       }
     ],
-    "야간": [
-      {
-        "machine": "C02",
-        "spec": "235/45 R20 XLLPS723L",
-        "testnos": [
-          "710"
-        ],
-        "n": 5,
-        "mean": 4.2,
-        "abs_mean": 4.2,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 5,
-        "count_neg": 0,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": 3.85,
-            "flipped": false
-          },
-          {
-            "value": 4.18,
-            "flipped": false
-          },
-          {
-            "value": 4.13,
-            "flipped": false
-          },
-          {
-            "value": 4.18,
-            "flipped": false
-          },
-          {
-            "value": 4.67,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": 4.18,
-            "time": "04:36",
-            "bulot": "C0222C076",
-            "insp": "20261223043631",
-            "flipped": false
-          },
-          {
-            "value": 4.13,
-            "time": "04:56",
-            "bulot": "C0222C077",
-            "insp": "20261223045638",
-            "flipped": false
-          },
-          {
-            "value": 4.18,
-            "time": "05:24",
-            "bulot": "C0222C079",
-            "insp": "20261223052449",
-            "flipped": false
-          },
-          {
-            "value": 4.67,
-            "time": "05:39",
-            "bulot": "C0222C073",
-            "insp": "20261223053932",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "255/45 R20 XLLHP71HV",
-        "operating": true,
-        "pqty": 220,
-        "drat": 86.7,
-        "detim": "11:15"
-      },
-      {
-        "machine": "C05",
-        "spec": "225/40 R19 XLLPS713Y",
-        "testnos": [
-          "504"
-        ],
-        "n": 1,
-        "mean": 2.99,
-        "abs_mean": 2.99,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 0,
-        "count_neg": 1,
-        "count_flipped": 1,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": 2.99,
-            "flipped": true
-          }
-        ],
-        "samples": [
-          {
-            "value": 2.99,
-            "time": "10:39",
-            "bulot": "C0522C054",
-            "insp": "20261223103915",
-            "flipped": true
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "235/55 R19 04LHP71H7",
-        "operating": true,
-        "pqty": 310,
-        "drat": 89.7,
-        "detim": "11:15"
-      },
-      {
-        "machine": "D02",
-        "spec": "225/40 R18 XLLTA913W",
-        "testnos": [
-          "691"
-        ],
-        "n": 8,
-        "mean": 1.16,
-        "abs_mean": 1.31,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 6,
-        "count_neg": 2,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": 1.77,
-            "flipped": false
-          },
-          {
-            "value": 1.77,
-            "flipped": false
-          },
-          {
-            "value": 1.62,
-            "flipped": false
-          },
-          {
-            "value": 1.62,
-            "flipped": false
-          },
-          {
-            "value": 1.56,
-            "flipped": false
-          },
-          {
-            "value": 1.56,
-            "flipped": false
-          },
-          {
-            "value": -0.3,
-            "flipped": false
-          },
-          {
-            "value": -0.3,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": 1.56,
-            "time": "07:23",
-            "bulot": "D0222C120",
-            "insp": "20261223072354",
-            "flipped": false
-          },
-          {
-            "value": 1.56,
-            "time": "07:23",
-            "bulot": "D0222C121",
-            "insp": "20261223072354",
-            "flipped": false
-          },
-          {
-            "value": -0.3,
-            "time": "08:49",
-            "bulot": "D0222C118",
-            "insp": "20261223084923",
-            "flipped": false
-          },
-          {
-            "value": -0.3,
-            "time": "08:49",
-            "bulot": "D0222C119",
-            "insp": "20261223084923",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "225/40 R18 XLLPS723Y",
-        "operating": true,
-        "pqty": 230,
-        "drat": 83.4,
-        "detim": "10:53"
-      },
-      {
-        "machine": "D04",
-        "spec": "P175/65R14   LKR21",
-        "testnos": [
-          "741"
-        ],
-        "n": 4,
-        "mean": -3.71,
-        "abs_mean": 3.71,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 0,
-        "count_neg": 4,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -4.58,
-            "flipped": false
-          },
-          {
-            "value": -2.23,
-            "flipped": false
-          },
-          {
-            "value": -4.27,
-            "flipped": false
-          },
-          {
-            "value": -3.76,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -4.58,
-            "time": "03:15",
-            "bulot": "D0422C068",
-            "insp": "20261223031544",
-            "flipped": false
-          },
-          {
-            "value": -2.23,
-            "time": "03:17",
-            "bulot": "D0422C069",
-            "insp": "20261223031747",
-            "flipped": false
-          },
-          {
-            "value": -4.27,
-            "time": "03:23",
-            "bulot": "D0422C066",
-            "insp": "20261223032309",
-            "flipped": false
-          },
-          {
-            "value": -3.76,
-            "time": "03:23",
-            "bulot": "D0422C067",
-            "insp": "20261223032349",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "155/65 R14 04LHA323T",
-        "operating": true,
-        "pqty": 210,
-        "drat": 91.9,
-        "detim": "10:52"
-      },
-      {
-        "machine": "E01",
-        "spec": "235/60 R18 04LKL333H",
-        "testnos": [
-          "783"
-        ],
-        "n": 4,
-        "mean": -1.2,
-        "abs_mean": 1.26,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 1,
-        "count_neg": 3,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -1.51,
-            "flipped": false
-          },
-          {
-            "value": -0.72,
-            "flipped": false
-          },
-          {
-            "value": 0.12,
-            "flipped": false
-          },
-          {
-            "value": -2.7,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -1.51,
-            "time": "04:10",
-            "bulot": "E0122C106",
-            "insp": "20261223041015",
-            "flipped": false
-          },
-          {
-            "value": -0.72,
-            "time": "04:15",
-            "bulot": "E0122C103",
-            "insp": "20261223041542",
-            "flipped": false
-          },
-          {
-            "value": 0.12,
-            "time": "04:16",
-            "bulot": "E0122C101",
-            "insp": "20261223041649",
-            "flipped": false
-          },
-          {
-            "value": -2.7,
-            "time": "04:51",
-            "bulot": "E0122C102",
-            "insp": "20261223045113",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "215/55 R18 XLLHP723N",
-        "operating": true,
-        "pqty": 300,
-        "drat": 76.8,
-        "detim": "10:57"
-      },
-      {
-        "machine": "E04",
-        "spec": "215/50 R17 RFLKU213W",
-        "testnos": [
-          "874"
-        ],
-        "n": 1,
-        "mean": -2.68,
-        "abs_mean": 2.68,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 0,
-        "count_neg": 1,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -2.68,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -2.68,
-            "time": "10:39",
-            "bulot": "E0422C100",
-            "insp": "20261223103949",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "215/55 R17 04LPS71EE",
-        "operating": true,
-        "pqty": 180,
-        "drat": 100.0,
-        "detim": "10:47"
-      },
-      {
-        "machine": "E06",
-        "spec": "215/65 R16 04LKH353H",
-        "testnos": [
-          "762"
-        ],
-        "n": 8,
-        "mean": -1.53,
-        "abs_mean": 1.95,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 4,
-        "count_neg": 4,
-        "count_flipped": 2,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -2.36,
-            "flipped": true
-          },
-          {
-            "value": -2.36,
-            "flipped": true
-          },
-          {
-            "value": 0.84,
-            "flipped": false
-          },
-          {
-            "value": 0.84,
-            "flipped": false
-          },
-          {
-            "value": -0.84,
-            "flipped": false
-          },
-          {
-            "value": -0.84,
-            "flipped": false
-          },
-          {
-            "value": -3.75,
-            "flipped": false
-          },
-          {
-            "value": -3.75,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -0.84,
-            "time": "08:30",
-            "bulot": "E0622C189",
-            "insp": "20261223083013",
-            "flipped": false
-          },
-          {
-            "value": -0.84,
-            "time": "08:30",
-            "bulot": "E0622C190",
-            "insp": "20261223083013",
-            "flipped": false
-          },
-          {
-            "value": -3.75,
-            "time": "08:46",
-            "bulot": "E0622C187",
-            "insp": "20261223084600",
-            "flipped": false
-          },
-          {
-            "value": -3.75,
-            "time": "08:46",
-            "bulot": "E0622C188",
-            "insp": "20261223084600",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "215/65 R16 XLLHA323V",
-        "operating": true,
-        "pqty": 210,
-        "drat": 76.2,
-        "detim": "11:10"
-      },
-      {
-        "machine": "E08",
-        "spec": "205/50 R16 04LMU11",
-        "testnos": [
-          "865"
-        ],
-        "n": 4,
-        "mean": 0.84,
-        "abs_mean": 1.56,
-        "count_ge6": 0,
-        "count_ge10": 0,
-        "count_pos": 2,
-        "count_neg": 2,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -0.87,
-            "flipped": false
-          },
-          {
-            "value": 1.82,
-            "flipped": false
-          },
-          {
-            "value": 2.97,
-            "flipped": false
-          },
-          {
-            "value": -0.56,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -0.87,
-            "time": "05:33",
-            "bulot": "E0822C081",
-            "insp": "20261223053313",
-            "flipped": false
-          },
-          {
-            "value": 1.82,
-            "time": "05:44",
-            "bulot": "E0822C083",
-            "insp": "20261223054439",
-            "flipped": false
-          },
-          {
-            "value": 2.97,
-            "time": "05:48",
-            "bulot": "E0822C082",
-            "insp": "20261223054855",
-            "flipped": false
-          },
-          {
-            "value": -0.56,
-            "time": "06:02",
-            "bulot": "E0822C084",
-            "insp": "20261223060238",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "195/55 R16 XLLHS523V",
-        "operating": true,
-        "pqty": 250,
-        "drat": 93.7,
-        "detim": "10:48"
-      },
-      {
-        "machine": "E10",
-        "spec": "215/65 R17 XLLHA323V",
-        "testnos": [
-          "772"
-        ],
-        "n": 4,
-        "mean": -0.1,
-        "abs_mean": 5.36,
-        "count_ge6": 2,
-        "count_ge10": 0,
-        "count_pos": 2,
-        "count_neg": 2,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -7.74,
-            "flipped": false
-          },
-          {
-            "value": 3.05,
-            "flipped": false
-          },
-          {
-            "value": 7.46,
-            "flipped": false
-          },
-          {
-            "value": -3.17,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -7.74,
-            "time": "07:43",
-            "bulot": "E1022C115",
-            "insp": "20261223074303",
-            "flipped": false
-          },
-          {
-            "value": 3.05,
-            "time": "08:33",
-            "bulot": "E1022C118",
-            "insp": "20261223083359",
-            "flipped": false
-          },
-          {
-            "value": 7.46,
-            "time": "08:46",
-            "bulot": "E1022C117",
-            "insp": "20261223084656",
-            "flipped": false
-          },
-          {
-            "value": -3.17,
-            "time": "09:01",
-            "bulot": "E1022C114",
-            "insp": "20261223090124",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "215/65 R17 XLLHS523V",
-        "operating": true,
-        "pqty": 210,
-        "drat": 96.2,
-        "detim": "10:38"
-      },
-      {
-        "machine": "E11",
-        "spec": "235/55 R18 XLLTA913W",
-        "testnos": [
-          "651"
-        ],
-        "n": 5,
-        "mean": -2.26,
-        "abs_mean": 4.4,
-        "count_ge6": 1,
-        "count_ge10": 0,
-        "count_pos": 2,
-        "count_neg": 3,
-        "count_flipped": 0,
-        "alarm": false,
-        "recent10": [
-          {
-            "value": -4.69,
-            "flipped": false
-          },
-          {
-            "value": -5.85,
-            "flipped": false
-          },
-          {
-            "value": 1.6,
-            "flipped": false
-          },
-          {
-            "value": 3.75,
-            "flipped": false
-          },
-          {
-            "value": -6.12,
-            "flipped": false
-          }
-        ],
-        "samples": [
-          {
-            "value": -5.85,
-            "time": "08:43",
-            "bulot": "E1122C062",
-            "insp": "20261223084359",
-            "flipped": false
-          },
-          {
-            "value": 1.6,
-            "time": "08:58",
-            "bulot": "E1122C061",
-            "insp": "20261223085831",
-            "flipped": false
-          },
-          {
-            "value": 3.75,
-            "time": "09:09",
-            "bulot": "E1122C060",
-            "insp": "20261223090915",
-            "flipped": false
-          },
-          {
-            "value": -6.12,
-            "time": "09:09",
-            "bulot": "E1122C059",
-            "insp": "20261223090935",
-            "flipped": false
-          }
-        ],
-        "current_status": "이전 규격",
-        "current_spec": "235/55 R18 XLLPS723Y",
-        "operating": true,
-        "pqty": 200,
-        "drat": 92.9,
-        "detim": "11:15"
-      }
-    ]
+    "오후": [],
+    "야간": []
   },
   "ge10": [],
   "current_basis": "현재 규격: QABB480W 최신 행(없으면 샘플 본 최신 성형) 기준 · 가동 여부: GWK1460W 2026-12-23 오전 실적·생산종료시각 추정 · 검사 지연으로 교체 직후에는 늦게 반영될 수 있음"
