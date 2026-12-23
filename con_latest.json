@@ -1,10 +1,10 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-24 02:16:06",
+  "generated_at": "2026-12-24 02:26:25",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 7628,
-    "tests": 1983,
+    "tires": 7630,
+    "tests": 1984,
     "flagged": 12,
     "candidates": 21,
     "alarms_today": 0,
@@ -5456,7 +5456,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 310,
-      "bbon": 157.0,
+      "bbon": 166.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -5470,7 +5470,7 @@
       "basis": "샘플 본 최신 성형",
       "operating": false,
       "pqty": 350,
-      "bbon": 185.0,
+      "bbon": 196.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -5484,7 +5484,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 360,
-      "bbon": 200.5,
+      "bbon": 207.5,
       "drat": 97.1,
       "detim": "",
       "dstim": ""
@@ -5526,8 +5526,8 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 200,
-      "bbon": 113.2,
-      "drat": 82.5,
+      "bbon": 119.6,
+      "drat": 80.4,
       "detim": "",
       "dstim": ""
     },
@@ -5540,8 +5540,8 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 180,
-      "bbon": 110.1,
-      "drat": 94.2,
+      "bbon": 116.0,
+      "drat": 91.9,
       "detim": "",
       "dstim": ""
     },
@@ -5568,7 +5568,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 180,
-      "bbon": 99.7,
+      "bbon": 103.7,
       "drat": 88.1,
       "detim": "",
       "dstim": ""
@@ -5624,7 +5624,7 @@
       "basis": "샘플 본 최신 성형",
       "operating": false,
       "pqty": 265,
-      "bbon": 115.0,
+      "bbon": 120.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -5652,7 +5652,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 180,
-      "bbon": 88.0,
+      "bbon": 93.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -5666,7 +5666,7 @@
       "basis": "샘플 본 최신 성형",
       "operating": false,
       "pqty": 410,
-      "bbon": 211.0,
+      "bbon": 224.0,
       "drat": 92.9,
       "detim": "",
       "dstim": ""
@@ -5680,8 +5680,8 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 340,
-      "bbon": 147.6,
-      "drat": 91.9,
+      "bbon": 155.4,
+      "drat": 89.6,
       "detim": "",
       "dstim": ""
     },
@@ -5764,7 +5764,7 @@
       "basis": "샘플 본 최신 성형",
       "operating": false,
       "pqty": 210,
-      "bbon": 90.0,
+      "bbon": 91.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -6328,7 +6328,7 @@
         "current_spec": "235/45 R18 04LKU263E",
         "operating": false,
         "pqty": 340,
-        "drat": 91.9,
+        "drat": 89.6,
         "detim": ""
       },
       {
@@ -6865,7 +6865,7 @@
         "current_spec": "235/45 R18 04LKU263E",
         "operating": false,
         "pqty": 340,
-        "drat": 91.9,
+        "drat": 89.6,
         "detim": ""
       },
       {
@@ -7068,7 +7068,56 @@
         "detim": ""
       }
     ],
-    "야간": []
+    "야간": [
+      {
+        "machine": "C02",
+        "spec": "255/40 R20 XLLTA923K",
+        "testnos": [
+          "723"
+        ],
+        "n": 2,
+        "mean": 1.04,
+        "abs_mean": 3.0,
+        "count_ge6": 0,
+        "count_ge10": 0,
+        "count_pos": 1,
+        "count_neg": 1,
+        "count_flipped": 0,
+        "alarm": false,
+        "recent10": [
+          {
+            "value": -1.96,
+            "flipped": false
+          },
+          {
+            "value": 4.04,
+            "flipped": false
+          }
+        ],
+        "samples": [
+          {
+            "value": -1.96,
+            "time": "02:11",
+            "bulot": "C0223D066",
+            "insp": "20261224021156",
+            "flipped": false
+          },
+          {
+            "value": 4.04,
+            "time": "02:12",
+            "bulot": "C0223D063",
+            "insp": "20261224021227",
+            "flipped": false
+          }
+        ],
+        "current_status": "이전 규격",
+        "current_spec": "255/40 R20 XLLPS723X",
+        "operating": false,
+        "pqty": 310,
+        "drat": 100.0,
+        "detim": ""
+      }
+    ]
   },
   "ge10": [],
   "current_basis": "현재 규격: QABB480W 최신 행(없으면 샘플 본 최신 성형) 기준 · 가동 여부: GWK1460W 2026-12-23 야간 실적·생산종료시각 추정 · 검사 지연으로 교체 직후에는 늦게 반영될 수 있음"
