@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261223",
-  "generated_at": "2026-12-24 04:05:09",
+  "generated_at": "2026-12-24 05:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 1,
-    "qaas260_rows": 44,
-    "qaas260_bon": 44.0,
-    "dept993_pcrtot": 48.0,
-    "pcr_total_all_parts": 48.0,
+    "qaas260_rows": 46,
+    "qaas260_bon": 46.0,
+    "dept993_pcrtot": 50.0,
+    "pcr_total_all_parts": 50.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "18.0",
       "pcrbb": "18.0",
-      "pcrcc": "12.0",
+      "pcrcc": "14.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "48.0"
+      "pcrtot": "50.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1158",
       "tbrbb": "1217",
-      "tbrcc": "724",
+      "tbrcc": "874",
       "pcraa": "11545",
       "pcrbb": "11359",
-      "pcrcc": "7032",
-      "tbrtotal": "3099",
-      "pcrtotal": "29936"
+      "pcrcc": "8398",
+      "tbrtotal": "3249",
+      "pcrtotal": "31302"
     }
   ],
   "qaas250_rows": [
@@ -312,6 +312,30 @@
       "b02sno": "23E09107B",
       "b02sho": "E09",
       "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261223",
+      "b02tim": "0431",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
+      "b02cod": "C06",
+      "a06bna": "PLY JOINT OPEN(성형）",
+      "b02bon": "1",
+      "b02sno": "23D06054B",
+      "b02sho": "D06",
+      "b02rem": "EPI",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261223",
+      "b02tim": "0435",
+      "b02itdsc": "KH 245/40 R19 XLLTA517M",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "23C04026D",
+      "b02sho": "C04",
+      "b02rem": "반",
       "deptn": "제조3-2파트(G)"
     },
     {
