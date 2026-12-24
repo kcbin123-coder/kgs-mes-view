@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261224",
-  "generated_at": "2026-12-25 03:05:07",
+  "generated_at": "2026-12-25 04:05:09",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 5,
-    "qaas260_rows": 70,
-    "qaas260_bon": 70.0,
-    "dept993_pcrtot": 71.0,
-    "pcr_total_all_parts": 71.0,
+    "qaas260_rows": 74,
+    "qaas260_bon": 74.0,
+    "dept993_pcrtot": 75.0,
+    "pcr_total_all_parts": 75.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "26.0",
       "pcrbb": "18.0",
-      "pcrcc": "27.0",
+      "pcrcc": "31.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "71.0"
+      "pcrtot": "75.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1146",
       "tbrbb": "1168",
-      "tbrcc": "586",
+      "tbrcc": "727",
       "pcraa": "11564",
       "pcrbb": "11384",
-      "pcrcc": "5752",
-      "tbrtotal": "2900",
-      "pcrtotal": "28700"
+      "pcrcc": "7175",
+      "tbrtotal": "3041",
+      "pcrtotal": "30123"
     }
   ],
   "qaas250_rows": [
@@ -676,6 +676,30 @@
     },
     {
       "b02day": "20261224",
+      "b02tim": "0351",
+      "b02itdsc": "KH 255/35 R19 XLLPS723X",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "24C05297B",
+      "b02sho": "C05",
+      "b02rem": "압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0354",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "C17",
+      "a06bna": "TURN UP AIR",
+      "b02bon": "1",
+      "b02sno": "07D12164B",
+      "b02sho": "D12",
+      "b02rem": "R&R게이지보류품",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
       "b02tim": "0726",
       "b02itdsc": "KH 215/65 R16 XLLHA32AT",
       "b02cod": "P09",
@@ -924,6 +948,30 @@
       "b02sno": "23D01081A",
       "b02sho": "D01",
       "b02rem": "16.8 N",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0328",
+      "b02itdsc": "KH 205/65 R16 04LHS52HH",
+      "b02cod": "P10",
+      "a06bna": "DENT",
+      "b02bon": "1",
+      "b02sno": "24D06078B",
+      "b02sho": "D06",
+      "b02rem": "1.12",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0328",
+      "b02itdsc": "KH 205/65 R16 04LHS52HH",
+      "b02cod": "P10",
+      "a06bna": "DENT",
+      "b02bon": "1",
+      "b02sno": "24D06102B",
+      "b02sho": "D06",
+      "b02rem": "1.07",
       "deptn": "제조3-2파트(G)"
     }
   ]
