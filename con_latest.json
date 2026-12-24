@@ -1,10 +1,10 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-25 02:16:05",
+  "generated_at": "2026-12-25 02:26:25",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 7732,
-    "tests": 2009,
+    "tires": 7734,
+    "tests": 2010,
     "flagged": 11,
     "candidates": 22,
     "alarms_today": 0,
@@ -5278,7 +5278,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 310,
-      "bbon": 161.2,
+      "bbon": 173.2,
       "drat": 98.7,
       "detim": "",
       "dstim": ""
@@ -5292,8 +5292,8 @@
       "basis": "샘플 본 최신 성형",
       "operating": false,
       "pqty": 350,
-      "bbon": 186.0,
-      "drat": 100.0,
+      "bbon": 191.8,
+      "drat": 98.1,
       "detim": "",
       "dstim": ""
     },
@@ -5306,7 +5306,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 320,
-      "bbon": 167.7,
+      "bbon": 176.7,
       "drat": 89.2,
       "detim": "",
       "dstim": ""
@@ -5320,7 +5320,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 320,
-      "bbon": 127.0,
+      "bbon": 135.0,
       "drat": 96.2,
       "detim": "",
       "dstim": ""
@@ -5348,7 +5348,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 200,
-      "bbon": 103.8,
+      "bbon": 107.8,
       "drat": 93.1,
       "detim": "",
       "dstim": ""
@@ -5376,7 +5376,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 270,
-      "bbon": 128.0,
+      "bbon": 132.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -5390,7 +5390,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 220,
-      "bbon": 111.0,
+      "bbon": 114.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -5460,7 +5460,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 265,
-      "bbon": 90.8,
+      "bbon": 94.8,
       "drat": 98.1,
       "detim": "",
       "dstim": ""
@@ -5502,7 +5502,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 340,
-      "bbon": 125.1,
+      "bbon": 135.1,
       "drat": 97.9,
       "detim": "",
       "dstim": ""
@@ -5516,7 +5516,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 210,
-      "bbon": 75.8,
+      "bbon": 76.8,
       "drat": 95.4,
       "detim": "",
       "dstim": ""
@@ -5530,7 +5530,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 230,
-      "bbon": 114.3,
+      "bbon": 119.3,
       "drat": 98.3,
       "detim": "",
       "dstim": ""
@@ -5586,7 +5586,7 @@
       "basis": "샘플 본 최신 성형",
       "operating": false,
       "pqty": 210,
-      "bbon": 70.0,
+      "bbon": 76.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -6683,7 +6683,56 @@
         "detim": ""
       }
     ],
-    "야간": []
+    "야간": [
+      {
+        "machine": "D11",
+        "spec": "215/55 R18 04LKH11",
+        "testnos": [
+          "882"
+        ],
+        "n": 2,
+        "mean": -2.17,
+        "abs_mean": 2.17,
+        "count_ge6": 0,
+        "count_ge10": 0,
+        "count_pos": 0,
+        "count_neg": 2,
+        "count_flipped": 0,
+        "alarm": false,
+        "recent10": [
+          {
+            "value": -2.21,
+            "flipped": false
+          },
+          {
+            "value": -2.13,
+            "flipped": false
+          }
+        ],
+        "samples": [
+          {
+            "value": -2.21,
+            "time": "02:06",
+            "bulot": "D1124D032",
+            "insp": "20261225020643",
+            "flipped": false
+          },
+          {
+            "value": -2.13,
+            "time": "02:22",
+            "bulot": "D1124D034",
+            "insp": "20261225022256",
+            "flipped": false
+          }
+        ],
+        "current_status": "이전 규격",
+        "current_spec": "215/50 R18 XLLHA327J",
+        "operating": false,
+        "pqty": 180,
+        "drat": 99.6,
+        "detim": ""
+      }
+    ]
   },
   "ge10": [],
   "current_basis": "현재 규격: QABB480W 최신 행(없으면 샘플 본 최신 성형) 기준 · 가동 여부: GWK1460W 2026-12-24 야간 실적·생산종료시각 추정 · 검사 지연으로 교체 직후에는 늦게 반영될 수 있음"
