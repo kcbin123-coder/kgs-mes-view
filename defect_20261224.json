@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261224",
-  "generated_at": "2026-12-24 09:05:10",
+  "generated_at": "2026-12-24 10:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 3,
-    "qaas260_bon": 3.0,
-    "dept993_pcrtot": 3.0,
-    "pcr_total_all_parts": 3.0,
+    "qaas260_rows": 11,
+    "qaas260_bon": 11.0,
+    "dept993_pcrtot": 11.0,
+    "pcr_total_all_parts": 11.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "3.0",
+      "pcraa": "11.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "3.0"
+      "pcrtot": "11.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "290",
+      "tbraa": "430",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "3021",
+      "pcraa": "4478",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "290",
-      "pcrtotal": "3021"
+      "tbrtotal": "430",
+      "pcrtotal": "4478"
     }
   ],
   "qaas250_rows": [],
@@ -50,6 +50,30 @@
       "b02sno": "23E04039D",
       "b02sho": "E04",
       "b02rem": "I/J",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0859",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "E14",
+      "a06bna": "성형이형제과도포",
+      "b02bon": "1",
+      "b02sno": "23D12366D",
+      "b02sho": "D12",
+      "b02rem": "I/N",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0946",
+      "b02itdsc": "KH 195/55 R16 04LKH27AH",
+      "b02cod": "E14",
+      "a06bna": "성형이형제과도포",
+      "b02bon": "1",
+      "b02sno": "23E08140D",
+      "b02sho": "E08",
+      "b02rem": "I/N",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -74,6 +98,78 @@
       "b02sno": "23D01076A",
       "b02sho": "D01",
       "b02rem": "26.0",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0915",
+      "b02itdsc": "KH 215/55 R17 04LPS71H7",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "23D03162B",
+      "b02sho": "D03",
+      "b02rem": "G 11.2",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0923",
+      "b02itdsc": "KH 235/55 R19 04LHP71H7",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "21C05156D",
+      "b02sho": "C05",
+      "b02rem": "G -11.4",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0923",
+      "b02itdsc": "KH 235/50 R19 XLLPS723L",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "21C04367C",
+      "b02sho": "C04",
+      "b02rem": "G 14.5",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0926",
+      "b02itdsc": "KH 235/55 R19 XLLHP71HH",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "28C05228C",
+      "b02sho": "C05",
+      "b02rem": "G 15.5",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0927",
+      "b02itdsc": "KH 235/55 R19 04LHP71H7",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "28C03202D",
+      "b02sho": "C03",
+      "b02rem": "G -13.8",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0955",
+      "b02itdsc": "KH 245/40 R18 XLLPS723Y",
+      "b02cod": "P03",
+      "a06bna": "LFV",
+      "b02bon": "1",
+      "b02sno": "22D11201A",
+      "b02sho": "D11",
+      "b02rem": "16.8",
       "deptn": "제조3-2파트(G)"
     }
   ]
