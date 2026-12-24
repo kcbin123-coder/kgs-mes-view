@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261224",
-  "generated_at": "2026-12-24 16:56:41",
+  "generated_at": "2026-12-24 17:05:09",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 5,
-    "qaas260_rows": 30,
-    "qaas260_bon": 30.0,
-    "dept993_pcrtot": 30.0,
-    "pcr_total_all_parts": 30.0,
+    "qaas260_rows": 31,
+    "qaas260_bon": 31.0,
+    "dept993_pcrtot": 31.0,
+    "pcr_total_all_parts": 31.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "26.0",
-      "pcrbb": "4.0",
+      "pcrbb": "5.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "30.0"
+      "pcrtot": "31.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1146",
-      "tbrbb": "280",
+      "tbrbb": "304",
       "tbrcc": "0",
       "pcraa": "11564",
-      "pcrbb": "2802",
+      "pcrbb": "3018",
       "pcrcc": "0",
-      "tbrtotal": "1426",
-      "pcrtotal": "14366"
+      "tbrtotal": "1450",
+      "pcrtotal": "14582"
     }
   ],
   "qaas250_rows": [
@@ -276,6 +276,18 @@
       "b02sno": "23C02104B",
       "b02sho": "C02",
       "b02rem": "바코드 이물, S/D",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1653",
+      "b02itdsc": "KH 245/40 R19 XLLTA517M",
+      "b02cod": "S01",
+      "a06bna": "SIDE AIR",
+      "b02bon": "1",
+      "b02sno": "23C04372D",
+      "b02sho": "C04",
+      "b02rem": "반",
       "deptn": "제조3-2파트(G)"
     },
     {
