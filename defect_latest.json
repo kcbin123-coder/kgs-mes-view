@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261224",
-  "generated_at": "2026-12-25 04:05:09",
+  "generated_at": "2026-12-25 05:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 5,
-    "qaas260_rows": 74,
-    "qaas260_bon": 74.0,
-    "dept993_pcrtot": 75.0,
-    "pcr_total_all_parts": 75.0,
+    "qaas260_rows": 76,
+    "qaas260_bon": 76.0,
+    "dept993_pcrtot": 77.0,
+    "pcr_total_all_parts": 77.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "26.0",
       "pcrbb": "18.0",
-      "pcrcc": "31.0",
+      "pcrcc": "33.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "75.0"
+      "pcrtot": "77.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1146",
       "tbrbb": "1168",
-      "tbrcc": "727",
+      "tbrcc": "861",
       "pcraa": "11564",
       "pcrbb": "11384",
-      "pcrcc": "7175",
-      "tbrtotal": "3041",
-      "pcrtotal": "30123"
+      "pcrcc": "8604",
+      "tbrtotal": "3175",
+      "pcrtotal": "31552"
     }
   ],
   "qaas250_rows": [
@@ -700,6 +700,18 @@
     },
     {
       "b02day": "20261224",
+      "b02tim": "0403",
+      "b02itdsc": "KH 255/40 R20 XLLPS723X",
+      "b02cod": "I02",
+      "a06bna": "INNER JOINT OPEN",
+      "b02bon": "1",
+      "b02sno": "23C02117D",
+      "b02sho": "C02",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
       "b02tim": "0726",
       "b02itdsc": "KH 215/65 R16 XLLHA32AT",
       "b02cod": "P09",
@@ -972,6 +984,18 @@
       "b02sno": "24D06102B",
       "b02sho": "D06",
       "b02rem": "1.07",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0434",
+      "b02itdsc": "KH 205/65 R16 04LHS52HH",
+      "b02cod": "P10",
+      "a06bna": "DENT",
+      "b02bon": "1",
+      "b02sno": "24D06105B",
+      "b02sho": "D06",
+      "b02rem": "1.09",
       "deptn": "제조3-2파트(G)"
     }
   ]
