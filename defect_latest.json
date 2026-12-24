@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261224",
-  "generated_at": "2026-12-24 16:05:05",
+  "generated_at": "2026-12-24 16:56:41",
   "summary": {
     "qaas560_rows": 1,
-    "qaas250_rows": 0,
-    "qaas260_rows": 34,
-    "qaas260_bon": 34.0,
-    "dept993_pcrtot": 34.0,
-    "pcr_total_all_parts": 34.0,
+    "qaas250_rows": 5,
+    "qaas260_rows": 30,
+    "qaas260_bon": 30.0,
+    "dept993_pcrtot": 30.0,
+    "pcr_total_all_parts": 30.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,29 +16,75 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "31.0",
-      "pcrbb": "3.0",
+      "pcraa": "26.0",
+      "pcrbb": "4.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "34.0"
+      "pcrtot": "30.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1146",
-      "tbrbb": "152",
+      "tbrbb": "280",
       "tbrcc": "0",
       "pcraa": "11564",
-      "pcrbb": "1580",
+      "pcrbb": "2802",
       "pcrcc": "0",
-      "tbrtotal": "1298",
-      "pcrtotal": "13144"
+      "tbrtotal": "1426",
+      "pcrtotal": "14366"
     }
   ],
-  "qaas250_rows": [],
+  "qaas250_rows": [
+    {
+      "b02rem": "압 X-RAY",
+      "itdsc": "ZT P235/60R18 SLLKL213E",
+      "itbcd": "5886",
+      "itchk": "",
+      "bfrcod": "C17",
+      "bfrsno": "24E01011A",
+      "b02day": "20261224"
+    },
+    {
+      "b02rem": "압 X-RAY",
+      "itdsc": "ZT P235/60R18 SLLKL213E",
+      "itbcd": "5886",
+      "itchk": "",
+      "bfrcod": "C17",
+      "bfrsno": "24E01007A",
+      "b02day": "20261224"
+    },
+    {
+      "b02rem": "압 X-RAY",
+      "itdsc": "ZT P235/60R18 SLLKL213E",
+      "itbcd": "5886",
+      "itchk": "",
+      "bfrcod": "C17",
+      "bfrsno": "24E01008A",
+      "b02day": "20261224"
+    },
+    {
+      "b02rem": "압 X-RAY",
+      "itdsc": "ZT P235/60R18 SLLKL213E",
+      "itbcd": "5886",
+      "itchk": "",
+      "bfrcod": "C17",
+      "bfrsno": "24E01006A",
+      "b02day": "20261224"
+    },
+    {
+      "b02rem": "",
+      "itdsc": "ZT P235/60R18 SLLKL213E",
+      "itbcd": "5886",
+      "itchk": "",
+      "bfrcod": "I02",
+      "bfrsno": "23E01128D",
+      "b02day": "20261224"
+    }
+  ],
   "qaas260_rows": [
     {
       "b02day": "20261224",
@@ -122,66 +168,6 @@
       "b02sno": "23D01137A",
       "b02sho": "D01",
       "b02rem": "압",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261224",
-      "b02tim": "1058",
-      "b02itdsc": "ZT P235/60R18 SLLKL213E",
-      "b02cod": "C17",
-      "a06bna": "TURN UP AIR",
-      "b02bon": "1",
-      "b02sno": "24E01011A",
-      "b02sho": "E01",
-      "b02rem": "압 X-RAY",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261224",
-      "b02tim": "1058",
-      "b02itdsc": "ZT P235/60R18 SLLKL213E",
-      "b02cod": "C17",
-      "a06bna": "TURN UP AIR",
-      "b02bon": "1",
-      "b02sno": "24E01007A",
-      "b02sho": "E01",
-      "b02rem": "압 X-RAY",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261224",
-      "b02tim": "1059",
-      "b02itdsc": "ZT P235/60R18 SLLKL213E",
-      "b02cod": "C17",
-      "a06bna": "TURN UP AIR",
-      "b02bon": "1",
-      "b02sno": "24E01008A",
-      "b02sho": "E01",
-      "b02rem": "압 X-RAY",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261224",
-      "b02tim": "1232",
-      "b02itdsc": "ZT P235/60R18 SLLKL213E",
-      "b02cod": "C17",
-      "a06bna": "TURN UP AIR",
-      "b02bon": "1",
-      "b02sno": "24E01006A",
-      "b02sho": "E01",
-      "b02rem": "압 X-RAY",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261224",
-      "b02tim": "1219",
-      "b02itdsc": "ZT P235/60R18 SLLKL213E",
-      "b02cod": "I02",
-      "a06bna": "INNER JOINT OPEN",
-      "b02bon": "1",
-      "b02sno": "23E01128D",
-      "b02sho": "E01",
-      "b02rem": "",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -446,6 +432,18 @@
       "b02sno": "02D09061C",
       "b02sho": "D09",
       "b02rem": "G-12.6",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1701",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "19D12092D",
+      "b02sho": "D12",
+      "b02rem": "-17.4",
       "deptn": "제조3-2파트(G)"
     }
   ]
