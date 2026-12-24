@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261224",
-  "generated_at": "2026-12-24 22:05:09",
+  "generated_at": "2026-12-24 23:05:11",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 5,
-    "qaas260_rows": 42,
-    "qaas260_bon": 42.0,
-    "dept993_pcrtot": 42.0,
-    "pcr_total_all_parts": 42.0,
+    "qaas260_rows": 44,
+    "qaas260_bon": 44.0,
+    "dept993_pcrtot": 44.0,
+    "pcr_total_all_parts": 44.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "26.0",
-      "pcrbb": "16.0",
+      "pcrbb": "18.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "42.0"
+      "pcrtot": "44.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1146",
-      "tbrbb": "1022",
-      "tbrcc": "0",
+      "tbrbb": "1168",
+      "tbrcc": "18",
       "pcraa": "11564",
-      "pcrbb": "10077",
-      "pcrcc": "0",
-      "tbrtotal": "2168",
-      "pcrtotal": "21641"
+      "pcrbb": "11384",
+      "pcrcc": "108",
+      "tbrtotal": "2332",
+      "pcrtotal": "23056"
     }
   ],
   "qaas250_rows": [
@@ -384,6 +384,30 @@
       "b02sno": "23E06010A",
       "b02sho": "E06",
       "b02rem": "1belt까짐, X-RAY",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "2224",
+      "b02itdsc": "KH 215/55 R17 04LPS723Y",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "24D12475A",
+      "b02sho": "D12",
+      "b02rem": "RFID 이물",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "2219",
+      "b02itdsc": "KH 225/50 R17 XLLPS723Y",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "24E04158A",
+      "b02sho": "E04",
+      "b02rem": "바코드 이물, T/D",
       "deptn": "제조3-2파트(G)"
     },
     {
