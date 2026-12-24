@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 11:46:03",
+  "generated_at": "2026-12-24 12:16:03",
   "threshold": 5.0,
   "source": "QABB480W(4Tire) + QTAT1K0W 샘플 본 CON · 제조3-2 25대",
   "alerts": [
@@ -171,9 +171,47 @@
       "testno": "710",
       "budate": "20261224",
       "shift_code": "1",
-      "input_by": null,
-      "input_at": null
+      "input_by": "조정삼",
+      "input_at": "2026-12-24 11:48:53"
+    },
+    {
+      "id": "C0224A121|20261224114656|U11",
+      "machine": "C02",
+      "spec": "235/45 R20 XLLPS723L",
+      "value": 5.42,
+      "direction": "(+CON)",
+      "flipped": false,
+      "bulot": "C0224A121",
+      "forming_date": "2026-12-24",
+      "forming_shift": "오전",
+      "forming_team": "A조",
+      "insp_dt": "2026-12-24 11:46:56",
+      "forming_dt": "2026-12-24 09:28:43",
+      "testno": "710",
+      "budate": "20261224",
+      "shift_code": "1",
+      "input_by": "조정삼",
+      "input_at": "2026-12-24 11:48:53"
+    },
+    {
+      "id": "C0224A119|20261224120002|U18",
+      "machine": "C02",
+      "spec": "235/45 R20 XLLPS723L",
+      "value": 6.32,
+      "direction": "(+CON)",
+      "flipped": false,
+      "bulot": "C0224A119",
+      "forming_date": "2026-12-24",
+      "forming_shift": "오전",
+      "forming_team": "A조",
+      "insp_dt": "2026-12-24 12:00:02",
+      "forming_dt": "2026-12-24 09:26:31",
+      "testno": "710",
+      "budate": "20261224",
+      "shift_code": "1",
+      "input_by": "조정삼",
+      "input_at": "2026-12-24 11:48:53"
     }
   ],
-  "latest_alert_id": "C0224A123|20261224113417|U11"
+  "latest_alert_id": "C0224A119|20261224120002|U18"
 }
