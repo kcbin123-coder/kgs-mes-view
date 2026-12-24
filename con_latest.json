@@ -1,9 +1,9 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24 22:36:15",
+  "generated_at": "2026-12-24 22:46:14",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 7729,
+    "tires": 7730,
     "tests": 2009,
     "flagged": 11,
     "candidates": 22,
@@ -5306,9 +5306,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 320,
-      "bbon": 372.3,
+      "bbon": 376.3,
       "drat": 88.6,
-      "detim": "22:35",
+      "detim": "22:38",
       "dstim": "15:00"
     },
     {
@@ -5502,9 +5502,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 340,
-      "bbon": 290.0,
+      "bbon": 292.0,
       "drat": 89.4,
-      "detim": "22:35",
+      "detim": "22:38",
       "dstim": "15:03"
     },
     {
@@ -5600,9 +5600,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 210,
-      "bbon": 195.9,
+      "bbon": 199.9,
       "drat": 83.9,
-      "detim": "22:34",
+      "detim": "22:42",
       "dstim": "15:00"
     },
     {
@@ -5614,9 +5614,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 200,
-      "bbon": 204.1,
+      "bbon": 205.1,
       "drat": 67.5,
-      "detim": "22:35",
+      "detim": "22:40",
       "dstim": "15:02"
     }
   ],
@@ -5749,7 +5749,7 @@
         "operating": true,
         "pqty": 320,
         "drat": 88.6,
-        "detim": "22:35"
+        "detim": "22:38"
       },
       {
         "machine": "C05",
@@ -6066,7 +6066,7 @@
         "operating": true,
         "pqty": 340,
         "drat": 89.4,
-        "detim": "22:35"
+        "detim": "22:38"
       },
       {
         "machine": "E08",
@@ -6206,7 +6206,7 @@
         "operating": true,
         "pqty": 210,
         "drat": 83.9,
-        "detim": "22:34"
+        "detim": "22:42"
       },
       {
         "machine": "E11",
@@ -6276,7 +6276,7 @@
         "operating": true,
         "pqty": 200,
         "drat": 67.5,
-        "detim": "22:35"
+        "detim": "22:40"
       }
     ],
     "오후": [
@@ -6621,7 +6621,7 @@
         "operating": true,
         "pqty": 340,
         "drat": 89.4,
-        "detim": "22:35"
+        "detim": "22:38"
       },
       {
         "machine": "E06",
@@ -6629,18 +6629,22 @@
         "testnos": [
           "762"
         ],
-        "n": 1,
-        "mean": 3.0,
-        "abs_mean": 3.0,
+        "n": 2,
+        "mean": 3.02,
+        "abs_mean": 3.02,
         "count_ge6": 0,
         "count_ge10": 0,
-        "count_pos": 1,
+        "count_pos": 2,
         "count_neg": 0,
         "count_flipped": 0,
         "alarm": false,
         "recent10": [
           {
             "value": 3.0,
+            "flipped": false
+          },
+          {
+            "value": 3.04,
             "flipped": false
           }
         ],
@@ -6650,6 +6654,13 @@
             "time": "22:35",
             "bulot": "E0624B141",
             "insp": "20261224223530",
+            "flipped": false
+          },
+          {
+            "value": 3.04,
+            "time": "22:37",
+            "bulot": "E0624B142",
+            "insp": "20261224223730",
             "flipped": false
           }
         ],
