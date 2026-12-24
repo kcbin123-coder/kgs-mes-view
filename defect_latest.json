@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261224",
-  "generated_at": "2026-12-24 14:05:14",
+  "generated_at": "2026-12-24 15:05:05",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 27,
-    "qaas260_bon": 27.0,
-    "dept993_pcrtot": 27.0,
-    "pcr_total_all_parts": 27.0,
+    "qaas260_rows": 30,
+    "qaas260_bon": 30.0,
+    "dept993_pcrtot": 30.0,
+    "pcr_total_all_parts": 30.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "27.0",
+      "pcraa": "30.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "27.0"
+      "pcrtot": "30.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "1008",
-      "tbrbb": "0",
+      "tbraa": "1146",
+      "tbrbb": "10",
       "tbrcc": "0",
-      "pcraa": "10215",
-      "pcrbb": "0",
+      "pcraa": "11564",
+      "pcrbb": "123",
       "pcrcc": "0",
-      "tbrtotal": "1008",
-      "pcrtotal": "10215"
+      "tbrtotal": "1156",
+      "pcrtotal": "11687"
     }
   ],
   "qaas250_rows": [],
@@ -218,6 +218,42 @@
       "b02sno": "22C04135C",
       "b02sho": "C04",
       "b02rem": "바코드 이물",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1405",
+      "b02itdsc": "KH 185/65 R15 04LHS52H7",
+      "b02cod": "S09",
+      "a06bna": "SIDE JOINT (OPEN/CRACK)",
+      "b02bon": "1",
+      "b02sno": "23D10171D",
+      "b02sho": "D10",
+      "b02rem": "open",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1410",
+      "b02itdsc": "KH 255/35 R19 XLLPS723X",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "22C04127C",
+      "b02sho": "C04",
+      "b02rem": "바코드 이물",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1427",
+      "b02itdsc": "KH 225/40 R19 XLLTA913K",
+      "b02cod": "I11",
+      "a06bna": "INNER OVER LAP과다",
+      "b02bon": "1",
+      "b02sno": "22C05337C",
+      "b02sho": "C05",
+      "b02rem": "",
       "deptn": "제조3-2파트(G)"
     },
     {
