@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261224",
-  "generated_at": "2026-12-25 00:05:07",
+  "generated_at": "2026-12-25 01:05:09",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 5,
-    "qaas260_rows": 47,
-    "qaas260_bon": 47.0,
-    "dept993_pcrtot": 47.0,
-    "pcr_total_all_parts": 47.0,
+    "qaas260_rows": 55,
+    "qaas260_bon": 55.0,
+    "dept993_pcrtot": 55.0,
+    "pcr_total_all_parts": 55.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "26.0",
       "pcrbb": "18.0",
-      "pcrcc": "3.0",
+      "pcrcc": "11.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "47.0"
+      "pcrtot": "55.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1146",
       "tbrbb": "1168",
-      "tbrcc": "174",
+      "tbrcc": "308",
       "pcraa": "11564",
       "pcrbb": "11384",
-      "pcrcc": "1514",
-      "tbrtotal": "2488",
-      "pcrtotal": "24462"
+      "pcrcc": "2906",
+      "tbrtotal": "2622",
+      "pcrtotal": "25854"
     }
   ],
   "qaas250_rows": [
@@ -444,6 +444,102 @@
       "b02sno": "24D12455A",
       "b02sho": "D12",
       "b02rem": "OPEN 압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "2356",
+      "b02itdsc": "KH 225/50 R17 XLLPS723Y",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "24E04035B",
+      "b02sho": "E04",
+      "b02rem": "바코드 이물",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "2358",
+      "b02itdsc": "KH 215/65 R16 XLLHA323V",
+      "b02cod": "S09",
+      "a06bna": "SIDE JOINT (OPEN/CRACK)",
+      "b02bon": "1",
+      "b02sno": "23E06064A",
+      "b02sho": "E06",
+      "b02rem": "open",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0003",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "I02",
+      "a06bna": "INNER JOINT OPEN",
+      "b02bon": "1",
+      "b02sno": "24D12236B",
+      "b02sho": "D12",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0005",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02087B",
+      "b02sho": "C02",
+      "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0006",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02079B",
+      "b02sho": "C02",
+      "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0007",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02102B",
+      "b02sho": "C02",
+      "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0027",
+      "b02itdsc": "KH 215/55 R18 XLLPS71EE",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "24E11044B",
+      "b02sho": "E11",
+      "b02rem": "I/J 압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0045",
+      "b02itdsc": "KH 215/65 R17 XLLHS523V",
+      "b02cod": "T15",
+      "a06bna": "TREAD OFF CENTER",
+      "b02bon": "1",
+      "b02sno": "05E10060D",
+      "b02sho": "E10",
+      "b02rem": "R&R게이지보류품",
       "deptn": "제조3-2파트(G)"
     },
     {
