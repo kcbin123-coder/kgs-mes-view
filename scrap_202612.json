@@ -3,7 +3,7 @@
   "period": "2026-12",
   "sdate": "20261201",
   "edate": "20261231",
-  "generated_at": "2026-12-24 10:05:05",
+  "generated_at": "2026-12-24 11:05:09",
   "machines_3_2": [
     "C02",
     "C03",
@@ -31,7 +31,7 @@
     "E10",
     "E11"
   ],
-  "total_all_lines": 1272,
+  "total_all_lines": 1326,
   "by_line": [
     {
       "line": "A - LINE",
@@ -43,22 +43,22 @@
     },
     {
       "line": "C - LINE",
-      "total": 182
+      "total": 203
     },
     {
       "line": "D - LINE",
-      "total": 411
+      "total": 430
     },
     {
       "line": "E - LINE",
-      "total": 239
+      "total": 253
     }
   ],
   "by_reason": [
     {
       "code": "AA",
       "name": "J/OPEN BODY",
-      "total": 59
+      "total": 60
     },
     {
       "code": "AB",
@@ -73,7 +73,7 @@
     {
       "code": "AD",
       "name": "O/L과다 BODY",
-      "total": 3
+      "total": 4
     },
     {
       "code": "AE",
@@ -88,17 +88,17 @@
     {
       "code": "A1",
       "name": "TREAD겹침",
-      "total": 318
+      "total": 337
     },
     {
       "code": "A2",
       "name": "TURN-UP불량",
-      "total": 288
+      "total": 295
     },
     {
       "code": "A3",
       "name": "J/OPEN PA",
-      "total": 65
+      "total": 73
     },
     {
       "code": "A4",
@@ -118,17 +118,17 @@
     {
       "code": "B0",
       "name": "성형작업불량",
-      "total": 176
+      "total": 177
     },
     {
       "code": "01",
       "name": "스코치／이질",
-      "total": 83
+      "total": 85
     },
     {
       "code": "02",
       "name": "시험／분석용",
-      "total": 19
+      "total": 23
     },
     {
       "code": "10",
@@ -143,7 +143,7 @@
     {
       "code": "33",
       "name": "케이스　찍힘",
-      "total": 51
+      "total": 62
     },
     {
       "code": "36",
@@ -176,11 +176,11 @@
       "total": 8
     }
   ],
-  "total_3_2_detail": 755,
+  "total_3_2_detail": 809,
   "per_reason_3_2": {
     "AA": {
-      "total_3_2": 44,
-      "rows": 12
+      "total_3_2": 45,
+      "rows": 13
     },
     "AB": {
       "total_3_2": 1,
@@ -191,8 +191,8 @@
       "rows": 4
     },
     "AD": {
-      "total_3_2": 2,
-      "rows": 2
+      "total_3_2": 3,
+      "rows": 3
     },
     "AE": {
       "total_3_2": 10,
@@ -203,16 +203,16 @@
       "rows": 13
     },
     "A1": {
-      "total_3_2": 253,
-      "rows": 144
+      "total_3_2": 272,
+      "rows": 158
     },
     "A2": {
-      "total_3_2": 227,
-      "rows": 149
+      "total_3_2": 234,
+      "rows": 154
     },
     "A3": {
-      "total_3_2": 44,
-      "rows": 39
+      "total_3_2": 52,
+      "rows": 43
     },
     "A4": {
       "total_3_2": 3,
@@ -227,16 +227,16 @@
       "rows": 6
     },
     "B0": {
-      "total_3_2": 65,
-      "rows": 15
-    },
-    "01": {
-      "total_3_2": 23,
+      "total_3_2": 66,
       "rows": 16
     },
+    "01": {
+      "total_3_2": 25,
+      "rows": 18
+    },
     "02": {
-      "total_3_2": 19,
-      "rows": 9
+      "total_3_2": 23,
+      "rows": 10
     },
     "10": {
       "total_3_2": 0,
@@ -247,8 +247,8 @@
       "rows": 0
     },
     "33": {
-      "total_3_2": 24,
-      "rows": 19
+      "total_3_2": 35,
+      "rows": 25
     },
     "36": {
       "total_3_2": 0,
@@ -278,7 +278,7 @@
   "by_machine": [
     {
       "machine": "D10",
-      "qty": 85
+      "qty": 88
     },
     {
       "machine": "D05",
@@ -286,14 +286,22 @@
     },
     {
       "machine": "E01",
-      "qty": 64
+      "qty": 65
     },
     {
       "machine": "D04",
-      "qty": 43
+      "qty": 50
+    },
+    {
+      "machine": "C05",
+      "qty": 40
     },
     {
       "machine": "E05",
+      "qty": 40
+    },
+    {
+      "machine": "D07",
       "qty": 39
     },
     {
@@ -301,48 +309,40 @@
       "qty": 39
     },
     {
-      "machine": "D07",
+      "machine": "E06",
       "qty": 38
     },
     {
-      "machine": "E06",
-      "qty": 37
-    },
-    {
-      "machine": "C05",
-      "qty": 34
-    },
-    {
       "machine": "C02",
-      "qty": 29
-    },
-    {
-      "machine": "E08",
-      "qty": 27
-    },
-    {
-      "machine": "D09",
-      "qty": 26
-    },
-    {
-      "machine": "E04",
-      "qty": 26
-    },
-    {
-      "machine": "D01",
-      "qty": 25
+      "qty": 33
     },
     {
       "machine": "C03",
-      "qty": 23
+      "qty": 31
     },
     {
-      "machine": "D03",
-      "qty": 19
+      "machine": "E08",
+      "qty": 29
+    },
+    {
+      "machine": "E04",
+      "qty": 28
+    },
+    {
+      "machine": "D09",
+      "qty": 27
+    },
+    {
+      "machine": "D01",
+      "qty": 26
     },
     {
       "machine": "C04",
-      "qty": 19
+      "qty": 22
+    },
+    {
+      "machine": "D03",
+      "qty": 21
     },
     {
       "machine": "D12",
@@ -354,33 +354,33 @@
     },
     {
       "machine": "D02",
+      "qty": 16
+    },
+    {
+      "machine": "D06",
       "qty": 14
+    },
+    {
+      "machine": "E07",
+      "qty": 13
+    },
+    {
+      "machine": "E11",
+      "qty": 13
     },
     {
       "machine": "D08",
       "qty": 13
     },
     {
-      "machine": "E07",
-      "qty": 12
-    },
-    {
-      "machine": "D06",
-      "qty": 12
-    },
-    {
       "machine": "E10",
       "qty": 10
-    },
-    {
-      "machine": "E11",
-      "qty": 7
     }
   ],
   "by_spec": [
     {
       "spec": "185/65 R15 04LHS52H7",
-      "qty": 81
+      "qty": 84
     },
     {
       "spec": "205/60 R16 04LTA31A3",
@@ -397,6 +397,10 @@
     {
       "spec": "235/60 R18 XLLHP723N",
       "qty": 27
+    },
+    {
+      "spec": "235/45 R19 XLLTA91H3",
+      "qty": 23
     },
     {
       "spec": "205/65 R16 04LTA31SH",
@@ -423,32 +427,28 @@
       "qty": 16
     },
     {
-      "spec": "235/45 R19 XLLTA91H3",
-      "qty": 15
-    },
-    {
       "spec": "205/60 R16 04LES31A4",
       "qty": 14
+    },
+    {
+      "spec": "215/65 R16 XLLHA32AT",
+      "qty": 13
     },
     {
       "spec": "185/65 R15 04LHA323H",
       "qty": 12
     },
     {
-      "spec": "215/65 R16 XLLHA32AT",
+      "spec": "215/60 R16 04LWP52VH",
+      "qty": 12
+    },
+    {
+      "spec": "205/65 R16 04LTA31H6",
       "qty": 11
     },
     {
       "spec": "205/65 R16 04LPS71H7",
       "qty": 11
-    },
-    {
-      "spec": "215/60 R16 04LWP52VH",
-      "qty": 11
-    },
-    {
-      "spec": "205/65 R16 04LTA31H6",
-      "qty": 10
     },
     {
       "spec": "205/55 R16 04LHA323H",
@@ -457,6 +457,14 @@
     {
       "spec": "255/30 R20 XLLPS723X",
       "qty": 10
+    },
+    {
+      "spec": "245/45 R20 XLL789 3V",
+      "qty": 10
+    },
+    {
+      "spec": "185/65 R15 04LES31VH",
+      "qty": 9
     },
     {
       "spec": "195/55 R16 04LHS523V",
@@ -475,7 +483,11 @@
       "qty": 8
     },
     {
-      "spec": "185/65 R15 04LES31VH",
+      "spec": "215/65 R16 XLLHA323V",
+      "qty": 8
+    },
+    {
+      "spec": "235/55 R19 04LHP71H7",
       "qty": 8
     },
     {
@@ -487,11 +499,11 @@
       "qty": 7
     },
     {
-      "spec": "215/65 R16 XLLHA323V",
-      "qty": 7
+      "spec": "255/45 R20 XLLHP71HV",
+      "qty": 6
     },
     {
-      "spec": "255/45 R20 XLLHP71HV",
+      "spec": "215/50 R18 04LES31SH",
       "qty": 6
     },
     {
@@ -519,15 +531,7 @@
       "qty": 6
     },
     {
-      "spec": "245/45 R20 XLL789 3V",
-      "qty": 6
-    },
-    {
       "spec": "245/45 R19 XLLTA913K",
-      "qty": 5
-    },
-    {
-      "spec": "215/50 R18 04LES31SH",
       "qty": 5
     },
     {
@@ -535,7 +539,15 @@
       "qty": 5
     },
     {
+      "spec": "225/50 R17 XLLPS723Y",
+      "qty": 5
+    },
+    {
       "spec": "225/55 R19 04LHP513V",
+      "qty": 5
+    },
+    {
+      "spec": "225/50 R18 XLLHA324E",
       "qty": 5
     },
     {
@@ -544,6 +556,14 @@
     },
     {
       "spec": "215/55 R17 04LPS71H7",
+      "qty": 4
+    },
+    {
+      "spec": "175/65 R14 XLSTA31A4",
+      "qty": 4
+    },
+    {
+      "spec": "185/55 R15 XLSKH27A4",
       "qty": 4
     },
     {
@@ -559,11 +579,19 @@
       "qty": 4
     },
     {
+      "spec": "175/60 R14 XLLTA51AT",
+      "qty": 4
+    },
+    {
       "spec": "205/55 R16 04LHS52V3",
       "qty": 4
     },
     {
       "spec": "P195/65R15 SLLKH253E",
+      "qty": 4
+    },
+    {
+      "spec": "195/55 R16 XLLHS523V",
       "qty": 4
     },
     {
@@ -573,10 +601,6 @@
     {
       "spec": "175/65 R14 XLLHA323M",
       "qty": 4
-    },
-    {
-      "spec": "175/65 R14 XLSTA31A4",
-      "qty": 3
     },
     {
       "spec": "235/55 R19 04LHP71A7",
@@ -591,10 +615,6 @@
       "qty": 3
     },
     {
-      "spec": "225/50 R17 XLLPS723Y",
-      "qty": 3
-    },
-    {
       "spec": "215/45 R16 XLLHS523V",
       "qty": 3
     },
@@ -603,15 +623,15 @@
       "qty": 3
     },
     {
-      "spec": "175/60 R14 XLLTA51AT",
-      "qty": 3
-    },
-    {
-      "spec": "195/55 R16 XLLHS523V",
+      "spec": "195/55 R16 04LKH27AH",
       "qty": 3
     },
     {
       "spec": "225/45 R18 XLLPS723Y",
+      "qty": 3
+    },
+    {
+      "spec": "P215/60R16 SLLKH253E",
       "qty": 3
     },
     {
@@ -624,6 +644,10 @@
     },
     {
       "spec": "215/55 R17 XLLVX51EE",
+      "qty": 2
+    },
+    {
+      "spec": "235/55 R18 XLLPS723Y",
       "qty": 2
     },
     {
@@ -643,10 +667,6 @@
       "qty": 2
     },
     {
-      "spec": "185/55 R15 XLSKH27A4",
-      "qty": 2
-    },
-    {
       "spec": "235/50 R19 XLLWI323T",
       "qty": 2
     },
@@ -659,15 +679,19 @@
       "qty": 2
     },
     {
-      "spec": "195/55 R16 04LKH27AH",
-      "qty": 2
-    },
-    {
       "spec": "P215/55R17 SLLKH253E",
       "qty": 2
     },
     {
       "spec": "215/45 R17 XLLPS723Y",
+      "qty": 2
+    },
+    {
+      "spec": "225/65 R17 04LKL213E",
+      "qty": 2
+    },
+    {
+      "spec": "175/70 R14 XLLHA323M",
       "qty": 2
     },
     {
@@ -707,15 +731,19 @@
       "qty": 2
     },
     {
+      "spec": "235/55 R19 XLLKL213E",
+      "qty": 2
+    },
+    {
       "spec": "255/40 R18 XLLPS723Y",
       "qty": 2
     },
     {
-      "spec": "235/55 R19 04LHP71H7",
+      "spec": "155/65 R14 04LHA323T",
       "qty": 2
     },
     {
-      "spec": "P215/60R16 SLLKH253E",
+      "spec": "215/40 R18 XLLPS723Y",
       "qty": 2
     },
     {
@@ -819,11 +847,15 @@
       "qty": 1
     },
     {
-      "spec": "225/50 R18 XLLHA324E",
+      "spec": "215/50 R17 XLLHS523W",
       "qty": 1
     },
     {
-      "spec": "215/50 R17 XLLHS523W",
+      "spec": "215/45 R17 XLLDA323W",
+      "qty": 1
+    },
+    {
+      "spec": "245/40 R19 XLLTA517M",
       "qty": 1
     },
     {
@@ -899,10 +931,6 @@
       "qty": 1
     },
     {
-      "spec": "235/55 R19 XLLKL213E",
-      "qty": 1
-    },
-    {
       "spec": "215/35 R19 XLLPS723Y",
       "qty": 1
     },
@@ -915,7 +943,7 @@
       "qty": 1
     },
     {
-      "spec": "155/65 R14 04LHA323T",
+      "spec": "255/35 R19 XLLPS723X",
       "qty": 1
     },
     {
@@ -975,7 +1003,7 @@
     {
       "machine": "D10",
       "spec": "185/65 R15 04LHS52H7",
-      "qty": 79
+      "qty": 82
     },
     {
       "machine": "D05",
@@ -991,6 +1019,11 @@
       "machine": "E01",
       "spec": "235/60 R18 XLLHP723N",
       "qty": 27
+    },
+    {
+      "machine": "C03",
+      "spec": "235/45 R19 XLLTA91H3",
+      "qty": 23
     },
     {
       "machine": "D12",
@@ -1015,11 +1048,6 @@
     {
       "machine": "D05",
       "spec": "215/65 R16 XLLHP71A4",
-      "qty": 15
-    },
-    {
-      "machine": "C03",
-      "spec": "235/45 R19 XLLTA91H3",
       "qty": 15
     },
     {
@@ -1053,6 +1081,11 @@
       "qty": 10
     },
     {
+      "machine": "C02",
+      "spec": "245/45 R20 XLL789 3V",
+      "qty": 10
+    },
+    {
       "machine": "E04",
       "spec": "225/45 R17 04SKU50A3",
       "qty": 9
@@ -1083,8 +1116,28 @@
       "qty": 8
     },
     {
+      "machine": "E06",
+      "spec": "215/65 R16 XLLHA323V",
+      "qty": 8
+    },
+    {
+      "machine": "C05",
+      "spec": "235/55 R19 04LHP71H7",
+      "qty": 8
+    },
+    {
       "machine": "E05",
       "spec": "205/55 R16 04LHS52A7",
+      "qty": 7
+    },
+    {
+      "machine": "D09",
+      "spec": "185/65 R15 04LES31VH",
+      "qty": 7
+    },
+    {
+      "machine": "E07",
+      "spec": "205/65 R16 04LTA31H6",
       "qty": 7
     },
     {
@@ -1108,18 +1161,13 @@
       "qty": 7
     },
     {
-      "machine": "E06",
-      "spec": "215/65 R16 XLLHA323V",
-      "qty": 7
-    },
-    {
       "machine": "C02",
       "spec": "255/45 R20 XLLHP71HV",
       "qty": 6
     },
     {
-      "machine": "E07",
-      "spec": "205/65 R16 04LTA31H6",
+      "machine": "E01",
+      "spec": "215/50 R18 04LES31SH",
       "qty": 6
     },
     {
@@ -1138,11 +1186,6 @@
       "qty": 6
     },
     {
-      "machine": "D09",
-      "spec": "185/65 R15 04LES31VH",
-      "qty": 6
-    },
-    {
       "machine": "E04",
       "spec": "215/65 R17 XLLKC53HH",
       "qty": 6
@@ -1158,18 +1201,8 @@
       "qty": 6
     },
     {
-      "machine": "C02",
-      "spec": "245/45 R20 XLL789 3V",
-      "qty": 6
-    },
-    {
       "machine": "C05",
       "spec": "245/45 R19 XLLTA913K",
-      "qty": 5
-    },
-    {
-      "machine": "E01",
-      "spec": "215/50 R18 04LES31SH",
       "qty": 5
     },
     {
@@ -1178,13 +1211,28 @@
       "qty": 5
     },
     {
+      "machine": "E11",
+      "spec": "225/50 R18 XLLHA324E",
+      "qty": 5
+    },
+    {
       "machine": "D02",
       "spec": "225/40 R18 XLLPS723Y",
       "qty": 4
     },
     {
+      "machine": "D04",
+      "spec": "175/65 R14 XLSTA31A4",
+      "qty": 4
+    },
+    {
       "machine": "D08",
       "spec": "215/65 R16 XLLHA32AT",
+      "qty": 4
+    },
+    {
+      "machine": "D04",
+      "spec": "185/55 R15 XLSKH27A4",
       "qty": 4
     },
     {
@@ -1208,6 +1256,11 @@
       "qty": 4
     },
     {
+      "machine": "D04",
+      "spec": "175/60 R14 XLLTA51AT",
+      "qty": 4
+    },
+    {
       "machine": "D06",
       "spec": "205/55 R16 04LHS52V3",
       "qty": 4
@@ -1215,6 +1268,11 @@
     {
       "machine": "D10",
       "spec": "P195/65R15 SLLKH253E",
+      "qty": 4
+    },
+    {
+      "machine": "E08",
+      "spec": "195/55 R16 XLLHS523V",
       "qty": 4
     },
     {
@@ -1230,11 +1288,6 @@
     {
       "machine": "D03",
       "spec": "215/55 R17 04LPS71H7",
-      "qty": 3
-    },
-    {
-      "machine": "D04",
-      "spec": "175/65 R14 XLSTA31A4",
       "qty": 3
     },
     {
@@ -1288,23 +1341,23 @@
       "qty": 3
     },
     {
+      "machine": "E08",
+      "spec": "195/55 R16 04LKH27AH",
+      "qty": 3
+    },
+    {
       "machine": "D02",
       "spec": "215/50 R18 XLLHA327J",
       "qty": 3
     },
     {
-      "machine": "D04",
-      "spec": "175/60 R14 XLLTA51AT",
-      "qty": 3
-    },
-    {
-      "machine": "E08",
-      "spec": "195/55 R16 XLLHS523V",
-      "qty": 3
-    },
-    {
       "machine": "E01",
       "spec": "225/45 R18 XLLPS723Y",
+      "qty": 3
+    },
+    {
+      "machine": "D07",
+      "spec": "P215/60R16 SLLKH253E",
       "qty": 3
     },
     {
@@ -1320,6 +1373,11 @@
     {
       "machine": "E04",
       "spec": "215/55 R17 XLLVX51EE",
+      "qty": 2
+    },
+    {
+      "machine": "E11",
+      "spec": "235/55 R18 XLLPS723Y",
       "qty": 2
     },
     {
@@ -1343,11 +1401,6 @@
       "qty": 2
     },
     {
-      "machine": "D04",
-      "spec": "185/55 R15 XLSKH27A4",
-      "qty": 2
-    },
-    {
       "machine": "C03",
       "spec": "235/50 R19 XLLWI323T",
       "qty": 2
@@ -1363,11 +1416,6 @@
       "qty": 2
     },
     {
-      "machine": "E08",
-      "spec": "195/55 R16 04LKH27AH",
-      "qty": 2
-    },
-    {
       "machine": "D03",
       "spec": "P215/55R17 SLLKH253E",
       "qty": 2
@@ -1375,6 +1423,26 @@
     {
       "machine": "D01",
       "spec": "215/45 R17 XLLPS723Y",
+      "qty": 2
+    },
+    {
+      "machine": "E04",
+      "spec": "225/50 R17 XLLPS723Y",
+      "qty": 2
+    },
+    {
+      "machine": "D03",
+      "spec": "225/65 R17 04LKL213E",
+      "qty": 2
+    },
+    {
+      "machine": "D06",
+      "spec": "215/65 R16 XLLHA32AT",
+      "qty": 2
+    },
+    {
+      "machine": "D04",
+      "spec": "175/70 R14 XLLHA323M",
       "qty": 2
     },
     {
@@ -1438,13 +1506,13 @@
       "qty": 2
     },
     {
-      "machine": "C05",
-      "spec": "235/55 R19 04LHP71H7",
+      "machine": "D04",
+      "spec": "155/65 R14 04LHA323T",
       "qty": 2
     },
     {
-      "machine": "D07",
-      "spec": "P215/60R16 SLLKH253E",
+      "machine": "D02",
+      "spec": "215/40 R18 XLLPS723Y",
       "qty": 2
     },
     {
@@ -1593,11 +1661,6 @@
       "qty": 1
     },
     {
-      "machine": "E11",
-      "spec": "225/50 R18 XLLHA324E",
-      "qty": 1
-    },
-    {
       "machine": "E10",
       "spec": "215/50 R17 XLLHS523W",
       "qty": 1
@@ -1605,6 +1668,16 @@
     {
       "machine": "D07",
       "spec": "215/65 R16 XLLHA32AT",
+      "qty": 1
+    },
+    {
+      "machine": "D01",
+      "spec": "215/45 R17 XLLDA323W",
+      "qty": 1
+    },
+    {
+      "machine": "C04",
+      "spec": "245/40 R19 XLLTA517M",
       "qty": 1
     },
     {
@@ -1733,8 +1806,8 @@
       "qty": 1
     },
     {
-      "machine": "D04",
-      "spec": "155/65 R14 04LHA323T",
+      "machine": "C04",
+      "spec": "255/35 R19 XLLPS723X",
       "qty": 1
     },
     {
@@ -1755,6 +1828,11 @@
     {
       "machine": "E07",
       "spec": "205/60 R16 04LES31A4",
+      "qty": 1
+    },
+    {
+      "machine": "C04",
+      "spec": "235/55 R19 XLLKL213E",
       "qty": 1
     },
     {
@@ -1790,6 +1868,11 @@
     {
       "machine": "D10",
       "spec": "185/65 R15 04LES31VH",
+      "qty": 1
+    },
+    {
+      "machine": "E05",
+      "spec": "215/60 R16 04LWP52VH",
       "qty": 1
     },
     {
@@ -1863,7 +1946,7 @@
     },
     {
       "date": "2026-12-09",
-      "qty": 20
+      "qty": 22
     },
     {
       "date": "2026-12-10",
@@ -1887,7 +1970,7 @@
     },
     {
       "date": "2026-12-15",
-      "qty": 28
+      "qty": 30
     },
     {
       "date": "2026-12-16",
@@ -1907,7 +1990,7 @@
     },
     {
       "date": "2026-12-20",
-      "qty": 25
+      "qty": 26
     },
     {
       "date": "2026-12-21",
@@ -1916,6 +1999,10 @@
     {
       "date": "2026-12-22",
       "qty": 23
+    },
+    {
+      "date": "2026-12-23",
+      "qty": 49
     }
   ],
   "by_week": [
@@ -1925,15 +2012,15 @@
     },
     {
       "week": "2026-12-07~2026-12-13",
-      "qty": 256
+      "qty": 258
     },
     {
       "week": "2026-12-14~2026-12-20",
-      "qty": 180
+      "qty": 183
     },
     {
       "week": "2026-12-21~2026-12-27",
-      "qty": 52
+      "qty": 101
     }
   ]
 }

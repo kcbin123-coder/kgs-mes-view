@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261224",
-  "generated_at": "2026-12-24 10:05:08",
+  "generated_at": "2026-12-24 11:05:11",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 11,
-    "qaas260_bon": 11.0,
-    "dept993_pcrtot": 11.0,
-    "pcr_total_all_parts": 11.0,
+    "qaas260_rows": 15,
+    "qaas260_bon": 15.0,
+    "dept993_pcrtot": 15.0,
+    "pcr_total_all_parts": 15.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "11.0",
+      "pcraa": "15.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "11.0"
+      "pcrtot": "15.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "430",
+      "tbraa": "566",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "4478",
+      "pcraa": "5927",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "430",
-      "pcrtotal": "4478"
+      "tbrtotal": "566",
+      "pcrtotal": "5927"
     }
   ],
   "qaas250_rows": [],
@@ -74,6 +74,54 @@
       "b02sno": "23E08140D",
       "b02sho": "E08",
       "b02rem": "I/N",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1030",
+      "b02itdsc": "KH 255/35 R19 XLLPS723X",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "20C04365C",
+      "b02sho": "C04",
+      "b02rem": "바코드 이물",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1038",
+      "b02itdsc": "KH 185/65 R15 04LTA31H7",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "05D10037A",
+      "b02sho": "D10",
+      "b02rem": "바코드 이물",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1046",
+      "b02itdsc": "KH 185/65 R15 04LHA323H",
+      "b02cod": "E30",
+      "a06bna": "SIDE접착제",
+      "b02bon": "1",
+      "b02sno": "23D10108D",
+      "b02sho": "D10",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1048",
+      "b02itdsc": "TD 215/45 R17 XLLDA323W",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "23D01137A",
+      "b02sho": "D01",
+      "b02rem": "압",
       "deptn": "제조3-2파트(G)"
     },
     {
