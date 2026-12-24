@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261224",
-  "generated_at": "2026-12-24 11:05:11",
+  "generated_at": "2026-12-24 12:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 15,
-    "qaas260_bon": 15.0,
-    "dept993_pcrtot": 15.0,
-    "pcr_total_all_parts": 15.0,
+    "qaas260_rows": 21,
+    "qaas260_bon": 21.0,
+    "dept993_pcrtot": 21.0,
+    "pcr_total_all_parts": 21.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "15.0",
+      "pcraa": "21.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "15.0"
+      "pcrtot": "21.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "566",
+      "tbraa": "700",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "5927",
+      "pcraa": "7354",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "566",
-      "pcrtotal": "5927"
+      "tbrtotal": "700",
+      "pcrtotal": "7354"
     }
   ],
   "qaas250_rows": [],
@@ -122,6 +122,54 @@
       "b02sno": "23D01137A",
       "b02sho": "D01",
       "b02rem": "압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1058",
+      "b02itdsc": "ZT P235/60R18 SLLKL213E",
+      "b02cod": "C17",
+      "a06bna": "TURN UP AIR",
+      "b02bon": "1",
+      "b02sno": "24E01011A",
+      "b02sho": "E01",
+      "b02rem": "압 X-RAY",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1058",
+      "b02itdsc": "ZT P235/60R18 SLLKL213E",
+      "b02cod": "C17",
+      "a06bna": "TURN UP AIR",
+      "b02bon": "1",
+      "b02sno": "24E01007A",
+      "b02sho": "E01",
+      "b02rem": "압 X-RAY",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1059",
+      "b02itdsc": "ZT P235/60R18 SLLKL213E",
+      "b02cod": "C17",
+      "a06bna": "TURN UP AIR",
+      "b02bon": "1",
+      "b02sno": "24E01008A",
+      "b02sho": "E01",
+      "b02rem": "압 X-RAY",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1100",
+      "b02itdsc": "ZT P235/60R18 SLLKL213E",
+      "b02cod": "C17",
+      "a06bna": "TURN UP AIR",
+      "b02bon": "1",
+      "b02sno": "24E01006A",
+      "b02sho": "E01",
+      "b02rem": "압 X-RAY",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -218,6 +266,30 @@
       "b02sno": "22D11201A",
       "b02sho": "D11",
       "b02rem": "16.8",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1114",
+      "b02itdsc": "KH 205/60 R16 04LTA31A3",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "23E07142D",
+      "b02sho": "E07",
+      "b02rem": "G 12.9",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1202",
+      "b02itdsc": "KH 205/60 R16 04LES31A4",
+      "b02cod": "P10",
+      "a06bna": "DENT",
+      "b02bon": "1",
+      "b02sno": "23D08155B",
+      "b02sho": "D08",
+      "b02rem": "1.1",
       "deptn": "제조3-2파트(G)"
     }
   ]
