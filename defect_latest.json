@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261224",
-  "generated_at": "2026-12-24 08:05:09",
+  "generated_at": "2026-12-24 09:05:10",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 2,
-    "qaas260_bon": 2.0,
-    "dept993_pcrtot": 2.0,
-    "pcr_total_all_parts": 2.0,
+    "qaas260_rows": 3,
+    "qaas260_bon": 3.0,
+    "dept993_pcrtot": 3.0,
+    "pcr_total_all_parts": 3.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,30 +16,42 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "2.0",
+      "pcraa": "3.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "2.0"
+      "pcrtot": "3.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "146",
+      "tbraa": "290",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "1567",
+      "pcraa": "3021",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "146",
-      "pcrtotal": "1567"
+      "tbrtotal": "290",
+      "pcrtotal": "3021"
     }
   ],
   "qaas250_rows": [],
   "qaas260_rows": [
+    {
+      "b02day": "20261224",
+      "b02tim": "0831",
+      "b02itdsc": "KH 225/50 R17 XLLPS723Y",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "23E04039D",
+      "b02sho": "E04",
+      "b02rem": "I/J",
+      "deptn": "제조3-2파트(G)"
+    },
     {
       "b02day": "20261224",
       "b02tim": "0726",
