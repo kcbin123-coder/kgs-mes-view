@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261224",
-  "generated_at": "2026-12-25 01:05:09",
+  "generated_at": "2026-12-25 02:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 5,
-    "qaas260_rows": 55,
-    "qaas260_bon": 55.0,
-    "dept993_pcrtot": 55.0,
-    "pcr_total_all_parts": 55.0,
+    "qaas260_rows": 65,
+    "qaas260_bon": 65.0,
+    "dept993_pcrtot": 66.0,
+    "pcr_total_all_parts": 66.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "26.0",
       "pcrbb": "18.0",
-      "pcrcc": "11.0",
+      "pcrcc": "22.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "55.0"
+      "pcrtot": "66.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1146",
       "tbrbb": "1168",
-      "tbrcc": "308",
+      "tbrcc": "456",
       "pcraa": "11564",
       "pcrbb": "11384",
-      "pcrcc": "2906",
-      "tbrtotal": "2622",
-      "pcrtotal": "25854"
+      "pcrcc": "4346",
+      "tbrtotal": "2770",
+      "pcrtotal": "27294"
     }
   ],
   "qaas250_rows": [
@@ -544,6 +544,114 @@
     },
     {
       "b02day": "20261224",
+      "b02tim": "0100",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02080B",
+      "b02sho": "C02",
+      "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0101",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02078B",
+      "b02sho": "C02",
+      "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0102",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02086B",
+      "b02sho": "C02",
+      "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0102",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02082B",
+      "b02sho": "C02",
+      "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0103",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02077B",
+      "b02sho": "C02",
+      "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0106",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02054D",
+      "b02sho": "C02",
+      "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0113",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02162B",
+      "b02sho": "C02",
+      "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0114",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02211B",
+      "b02sho": "C02",
+      "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0114",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02213B",
+      "b02sho": "C02",
+      "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
       "b02tim": "0726",
       "b02itdsc": "KH 215/65 R16 XLLHA32AT",
       "b02cod": "P09",
@@ -744,6 +852,18 @@
       "b02sno": "24C02103A",
       "b02sho": "C02",
       "b02rem": "(E) S/T 2078",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "0128",
+      "b02itdsc": "KH 205/65 R16 04LTA31H6",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "24E05049B",
+      "b02sho": "E05",
+      "b02rem": "-11.3 G",
       "deptn": "제조3-2파트(G)"
     }
   ]
