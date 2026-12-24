@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 18:26:03",
+  "generated_at": "2026-12-24 18:36:03",
   "threshold": 5.0,
   "source": "QABB480W(4Tire) + QTAT1K0W 샘플 본 CON · 제조3-2 25대",
   "alerts": [
@@ -268,7 +268,26 @@
       "shift_code": "1",
       "input_by": null,
       "input_at": null
+    },
+    {
+      "id": "C0524B039|20261224183301|U18",
+      "machine": "C05",
+      "spec": "235/55 R19 XLLKL213V",
+      "value": 6.38,
+      "direction": "(+CON)",
+      "flipped": false,
+      "bulot": "C0524B039",
+      "forming_date": "2026-12-24",
+      "forming_shift": "오후",
+      "forming_team": "B조",
+      "insp_dt": "2026-12-24 18:33:01",
+      "forming_dt": "2026-12-24 16:04:47",
+      "testno": "512",
+      "budate": "20261224",
+      "shift_code": "2",
+      "input_by": null,
+      "input_at": null
     }
   ],
-  "latest_alert_id": "E1024A100|20261224181541|U16"
+  "latest_alert_id": "C0524B039|20261224183301|U18"
 }
