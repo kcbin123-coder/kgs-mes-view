@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261224",
-  "generated_at": "2026-12-24 15:05:05",
+  "generated_at": "2026-12-24 16:05:05",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 30,
-    "qaas260_bon": 30.0,
-    "dept993_pcrtot": 30.0,
-    "pcr_total_all_parts": 30.0,
+    "qaas260_rows": 34,
+    "qaas260_bon": 34.0,
+    "dept993_pcrtot": 34.0,
+    "pcr_total_all_parts": 34.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "30.0",
-      "pcrbb": "0.0",
+      "pcraa": "31.0",
+      "pcrbb": "3.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "30.0"
+      "pcrtot": "34.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1146",
-      "tbrbb": "10",
+      "tbrbb": "152",
       "tbrcc": "0",
       "pcraa": "11564",
-      "pcrbb": "123",
+      "pcrbb": "1580",
       "pcrcc": "0",
-      "tbrtotal": "1156",
-      "pcrtotal": "11687"
+      "tbrtotal": "1298",
+      "pcrtotal": "13144"
     }
   ],
   "qaas250_rows": [],
@@ -258,6 +258,42 @@
     },
     {
       "b02day": "20261224",
+      "b02tim": "1458",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02110B",
+      "b02sho": "C02",
+      "b02rem": "바코드 이물, S/D",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1502",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02108B",
+      "b02sho": "C02",
+      "b02rem": "바코드 이물, S/D",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1510",
+      "b02itdsc": "KH 255/40 R20 XLLHA32HL",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "23C02104B",
+      "b02sho": "C02",
+      "b02rem": "바코드 이물, S/D",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
       "b02tim": "0726",
       "b02itdsc": "KH 215/65 R16 XLLHA32AT",
       "b02cod": "P09",
@@ -398,6 +434,18 @@
       "b02sno": "22D10090A",
       "b02sho": "D10",
       "b02rem": "1.3",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261224",
+      "b02tim": "1513",
+      "b02itdsc": "KH 205/60 R16 XLLPS71WV",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "02D09061C",
+      "b02sho": "D09",
+      "b02rem": "G-12.6",
       "deptn": "제조3-2파트(G)"
     }
   ]
