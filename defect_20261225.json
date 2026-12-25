@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261225",
-  "generated_at": "2026-12-26 00:05:09",
+  "generated_at": "2026-12-26 01:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 7,
-    "qaas260_rows": 41,
-    "qaas260_bon": 41.0,
-    "dept993_pcrtot": 41.0,
-    "pcr_total_all_parts": 41.0,
+    "qaas260_rows": 44,
+    "qaas260_bon": 44.0,
+    "dept993_pcrtot": 44.0,
+    "pcr_total_all_parts": 44.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "17.0",
       "pcrbb": "19.0",
-      "pcrcc": "5.0",
+      "pcrcc": "8.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "41.0"
+      "pcrtot": "44.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1104",
       "tbrbb": "1172",
-      "tbrcc": "149",
+      "tbrcc": "287",
       "pcraa": "11485",
       "pcrbb": "11154",
-      "pcrcc": "1539",
-      "tbrtotal": "2425",
-      "pcrtotal": "24178"
+      "pcrcc": "2905",
+      "tbrtotal": "2563",
+      "pcrtotal": "25544"
     }
   ],
   "qaas250_rows": [
@@ -390,6 +390,42 @@
       "b02sno": "25E01099C",
       "b02sho": "E01",
       "b02rem": "상",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "2358",
+      "b02itdsc": "KH 205/65 R16 04LHS52HH",
+      "b02cod": "T15",
+      "a06bna": "TREAD OFF CENTER",
+      "b02bon": "1",
+      "b02sno": "24D06036B",
+      "b02sho": "D06",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "2359",
+      "b02itdsc": "KH 205/65 R16 04LHS52HH",
+      "b02cod": "T15",
+      "a06bna": "TREAD OFF CENTER",
+      "b02bon": "1",
+      "b02sno": "24D06041B",
+      "b02sho": "D06",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "0015",
+      "b02itdsc": "ZT P225/60R18 SLLKH163E",
+      "b02cod": "B11",
+      "a06bna": "BEAD BASE AIR",
+      "b02bon": "1",
+      "b02sno": "25E01097C",
+      "b02sho": "E01",
+      "b02rem": "압 반",
       "deptn": "제조3-2파트(G)"
     },
     {
