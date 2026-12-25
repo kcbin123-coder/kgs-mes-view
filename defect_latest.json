@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261225",
-  "generated_at": "2026-12-26 05:05:07",
+  "generated_at": "2026-12-26 06:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 7,
-    "qaas260_rows": 60,
-    "qaas260_bon": 60.0,
-    "dept993_pcrtot": 61.0,
-    "pcr_total_all_parts": 61.0,
+    "qaas260_rows": 61,
+    "qaas260_bon": 61.0,
+    "dept993_pcrtot": 62.0,
+    "pcr_total_all_parts": 62.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "17.0",
       "pcrbb": "19.0",
-      "pcrcc": "25.0",
+      "pcrcc": "26.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "61.0"
+      "pcrtot": "62.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1104",
       "tbrbb": "1172",
-      "tbrcc": "893",
+      "tbrcc": "1045",
       "pcraa": "11485",
       "pcrbb": "11154",
-      "pcrcc": "8481",
-      "tbrtotal": "3169",
-      "pcrtotal": "31120"
+      "pcrcc": "9915",
+      "tbrtotal": "3321",
+      "pcrtotal": "32554"
     }
   ],
   "qaas250_rows": [
@@ -570,6 +570,18 @@
       "b02sno": "24C02045B",
       "b02sho": "C02",
       "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "0521",
+      "b02itdsc": "KH 205/55 R16 04LHS52V3",
+      "b02cod": "T12",
+      "a06bna": "BELT누락",
+      "b02bon": "1",
+      "b02sno": "25D07230C",
+      "b02sho": "D07",
+      "b02rem": "",
       "deptn": "제조3-2파트(G)"
     },
     {
