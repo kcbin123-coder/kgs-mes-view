@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261225",
-  "generated_at": "2026-12-25 11:05:11",
+  "generated_at": "2026-12-25 12:05:09",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 11,
-    "qaas260_bon": 11.0,
-    "dept993_pcrtot": 11.0,
-    "pcr_total_all_parts": 11.0,
+    "qaas260_rows": 14,
+    "qaas260_bon": 14.0,
+    "dept993_pcrtot": 14.0,
+    "pcr_total_all_parts": 14.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "11.0",
+      "pcraa": "14.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "11.0"
+      "pcrtot": "14.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "538",
+      "tbraa": "682",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "5808",
+      "pcraa": "7249",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "538",
-      "pcrtotal": "5808"
+      "tbrtotal": "682",
+      "pcrtotal": "7249"
     }
   ],
   "qaas250_rows": [],
@@ -86,6 +86,18 @@
       "b02sno": "XXXXXXXXX",
       "b02sho": "C05",
       "b02rem": "X-RAY",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1110",
+      "b02itdsc": "KH 245/40 R19 XLLTA517M",
+      "b02cod": "I02",
+      "a06bna": "INNER JOINT OPEN",
+      "b02bon": "1",
+      "b02sno": "25C04068A",
+      "b02sho": "C04",
+      "b02rem": "",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -170,6 +182,30 @@
       "b02sno": "01D12133A",
       "b02sho": "D12",
       "b02rem": "G 13.3",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1126",
+      "b02itdsc": "KH 205/60 R16 04LHS52HH",
+      "b02cod": "P08",
+      "a06bna": "LRO",
+      "b02bon": "1",
+      "b02sno": "24D05026D",
+      "b02sho": "D05",
+      "b02rem": "1.72",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1140",
+      "b02itdsc": "TD 205/55 R16 04LDA323H",
+      "b02cod": "P09",
+      "a06bna": "BULGE",
+      "b02bon": "1",
+      "b02sno": "25E08033A",
+      "b02sho": "E08",
+      "b02rem": "1.48",
       "deptn": "제조3-2파트(G)"
     }
   ]
