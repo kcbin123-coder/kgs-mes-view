@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25 12:06:23",
+  "generated_at": "2026-12-25 13:06:36",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) · 제조3-2 25대",
   "machines_32": [
     "C02",
@@ -40985,17 +40985,17 @@
       "spec": "215/65 R17 XLLHA323V",
       "metric": "BAL",
       "n": 24,
-      "recent": 0.33,
+      "recent": 0.36,
       "baseline": 0.24,
-      "pct": 37.5,
-      "spike_pct": -100.0,
+      "pct": 50.9,
+      "spike_pct": -59.7,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "악화",
       "form_detail": "",
-      "slope_per10_pct": 36.3,
+      "slope_per10_pct": 36.5,
       "mk_significant": false,
       "ewma_ucl": 0.4,
       "improving": false,
@@ -41143,7 +41143,7 @@
           "date": "2026-12-24",
           "time": "23:00",
           "shift": "야간",
-          "value": 0.0
+          "value": 0.1
         }
       ],
       "daily": [
@@ -41185,7 +41185,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 0.29
+          "value": 0.34
         }
       ],
       "shift_daily": [
@@ -41207,7 +41207,7 @@
         {
           "date": "2026-12-24",
           "shift": "야간",
-          "value": 0.0
+          "value": 0.1
         }
       ],
       "last10": [
@@ -41220,7 +41220,7 @@
         0.36,
         0.42,
         0.58,
-        0.0
+        0.1
       ],
       "last10_dates": [
         "2026-12-17",
@@ -41248,17 +41248,17 @@
           "spec": "215/65 R17 XLLHA323V",
           "metric": "BAL",
           "n": 21,
-          "recent": 0.22,
+          "recent": 0.25,
           "baseline": 0.23,
-          "pct": -1.6,
-          "spike_pct": -100.0,
+          "pct": 12.8,
+          "spike_pct": -56.7,
           "exceed_recent": 0.0,
           "exceed_base": 0.0,
           "exceed_rise_pp": 0.0,
-          "show": false,
-          "form": null,
+          "show": true,
+          "form": "악화",
           "form_detail": "",
-          "slope_per10_pct": -15.4,
+          "slope_per10_pct": -9.0,
           "mk_significant": false,
           "ewma_ucl": 0.39,
           "improving": false,
@@ -41388,7 +41388,7 @@
               "date": "2026-12-24",
               "time": "23:00",
               "shift": "야간",
-              "value": 0.0
+              "value": 0.1
             }
           ],
           "daily": [
@@ -41430,7 +41430,7 @@
             },
             {
               "date": "2026-12-24",
-              "value": 0.0
+              "value": 0.1
             }
           ],
           "shift_daily": [
@@ -41447,7 +41447,7 @@
             {
               "date": "2026-12-24",
               "shift": "야간",
-              "value": 0.0
+              "value": 0.1
             }
           ],
           "last10": [
@@ -41460,7 +41460,7 @@
             0.11,
             0.25,
             0.42,
-            0.0
+            0.1
           ],
           "last10_dates": [
             "2026-12-14",
@@ -41479,7 +41479,7 @@
           "changepoint_date": "2026-12-06"
         }
       ],
-      "same_form_in_pair": false
+      "same_form_in_pair": true
     },
     {
       "key": [
