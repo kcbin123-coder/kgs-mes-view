@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261225",
-  "generated_at": "2026-12-25 09:05:07",
+  "generated_at": "2026-12-25 10:05:06",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 6,
-    "qaas260_bon": 6.0,
-    "dept993_pcrtot": 6.0,
-    "pcr_total_all_parts": 6.0,
+    "qaas260_rows": 9,
+    "qaas260_bon": 9.0,
+    "dept993_pcrtot": 9.0,
+    "pcr_total_all_parts": 9.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "6.0",
+      "pcraa": "9.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "6.0"
+      "pcrtot": "9.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "280",
+      "tbraa": "418",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "2911",
+      "pcraa": "4372",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "280",
-      "pcrtotal": "2911"
+      "tbrtotal": "418",
+      "pcrtotal": "4372"
     }
   ],
   "qaas250_rows": [],
@@ -110,6 +110,42 @@
       "b02sno": "13E10011C",
       "b02sho": "E10",
       "b02rem": "G-12.6",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "0916",
+      "b02itdsc": "KH 205/60 R16 XLLPS71WV",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "06D09206C",
+      "b02sho": "D09",
+      "b02rem": "G-15.3",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "0921",
+      "b02itdsc": "MS 215/60 R16 04LMH123V",
+      "b02cod": "P03",
+      "a06bna": "LFV",
+      "b02bon": "1",
+      "b02sno": "21E07011D",
+      "b02sho": "E07",
+      "b02rem": "16.0",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "0941",
+      "b02itdsc": "KH 225/55 R19 04LHP713M",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "13C05047D",
+      "b02sho": "C05",
+      "b02rem": "G 11.8",
       "deptn": "제조3-2파트(G)"
     }
   ]
