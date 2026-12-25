@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 14:16:03",
+  "generated_at": "2026-12-25 14:26:03",
   "threshold": 5.0,
   "source": "QABB480W(4Tire) + QTAT1K0W 샘플 본 CON · 제조3-2 25대",
   "alerts": [
@@ -515,7 +515,45 @@
       "shift_code": "3",
       "input_by": null,
       "input_at": null
+    },
+    {
+      "id": "D0525A122|20261225142014|U03",
+      "machine": "D05",
+      "spec": "205/60 R16 04LTA31A3",
+      "value": 9.04,
+      "direction": "(-CON)·뒤집힘",
+      "flipped": true,
+      "bulot": "D0525A122",
+      "forming_date": "2026-12-25",
+      "forming_shift": "오전",
+      "forming_team": "A조",
+      "insp_dt": "2026-12-25 14:20:14",
+      "forming_dt": "2026-12-25 11:26:42",
+      "testno": "181",
+      "budate": "20261225",
+      "shift_code": "1",
+      "input_by": "조정삼",
+      "input_at": "2026-12-25 10:27:49"
+    },
+    {
+      "id": "E0625A142|20261225142227|U03",
+      "machine": "E06",
+      "spec": "215/65 R16 04LKH353H",
+      "value": -5.5,
+      "direction": "(-CON)",
+      "flipped": false,
+      "bulot": "E0625A142",
+      "forming_date": "2026-12-25",
+      "forming_shift": "오전",
+      "forming_team": "A조",
+      "insp_dt": "2026-12-25 14:22:27",
+      "forming_dt": "2026-12-25 12:23:10",
+      "testno": "762",
+      "budate": "20261225",
+      "shift_code": "1",
+      "input_by": null,
+      "input_at": null
     }
   ],
-  "latest_alert_id": "E0624D159|20261225063146|U14"
+  "latest_alert_id": "E0625A142|20261225142227|U03"
 }
