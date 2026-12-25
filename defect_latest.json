@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261225",
-  "generated_at": "2026-12-25 23:05:10",
+  "generated_at": "2026-12-26 00:05:09",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 7,
-    "qaas260_rows": 37,
-    "qaas260_bon": 37.0,
-    "dept993_pcrtot": 37.0,
-    "pcr_total_all_parts": 37.0,
+    "qaas260_rows": 41,
+    "qaas260_bon": 41.0,
+    "dept993_pcrtot": 41.0,
+    "pcr_total_all_parts": 41.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "17.0",
       "pcrbb": "19.0",
-      "pcrcc": "1.0",
+      "pcrcc": "5.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "37.0"
+      "pcrtot": "41.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1104",
-      "tbrbb": "1171",
-      "tbrcc": "12",
+      "tbrbb": "1172",
+      "tbrcc": "149",
       "pcraa": "11485",
       "pcrbb": "11154",
-      "pcrcc": "120",
-      "tbrtotal": "2287",
-      "pcrtotal": "22759"
+      "pcrcc": "1539",
+      "tbrtotal": "2425",
+      "pcrtotal": "24178"
     }
   ],
   "qaas250_rows": [
@@ -358,6 +358,42 @@
     },
     {
       "b02day": "20261225",
+      "b02tim": "2305",
+      "b02itdsc": "KH 255/35 R19 XLLPS723X",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "25C05142C",
+      "b02sho": "C05",
+      "b02rem": "압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "2352",
+      "b02itdsc": "ZT P225/60R18 SLLKH163E",
+      "b02cod": "B11",
+      "a06bna": "BEAD BASE AIR",
+      "b02bon": "1",
+      "b02sno": "25E01105C",
+      "b02sho": "E01",
+      "b02rem": "상,하",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "2354",
+      "b02itdsc": "ZT P225/60R18 SLLKH163E",
+      "b02cod": "B11",
+      "a06bna": "BEAD BASE AIR",
+      "b02bon": "1",
+      "b02sno": "25E01099C",
+      "b02sho": "E01",
+      "b02rem": "상",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
       "b02tim": "0753",
       "b02itdsc": "ZT 235/55 R19 XLLKL213E",
       "b02cod": "P05",
@@ -546,6 +582,18 @@
       "b02sno": "24E10056D",
       "b02sho": "E10",
       "b02rem": "11.0",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "2335",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "P03",
+      "a06bna": "LFV",
+      "b02bon": "1",
+      "b02sno": "24D12406D",
+      "b02sho": "D12",
+      "b02rem": "11.8",
       "deptn": "제조3-2파트(G)"
     }
   ]
