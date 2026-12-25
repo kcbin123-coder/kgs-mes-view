@@ -1,14 +1,14 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25 23:36:27",
+  "generated_at": "2026-12-25 23:46:39",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 7857,
+    "tires": 7858,
     "tests": 2040,
     "flagged": 11,
     "candidates": 24,
     "alarms_today": 0,
-    "ge6_today": 3,
+    "ge6_today": 4,
     "ge10_today": 0,
     "operating": 0,
     "operating_total": 25,
@@ -360,8 +360,8 @@
       "machine": "C04",
       "spec": "235/50 R19 XLLKL333V",
       "last_date": "2026-12-25",
-      "median_abs_last2": 3.5,
-      "latest_abs_mean": 4.1,
+      "median_abs_last2": 3.98,
+      "latest_abs_mean": 5.04,
       "alarm": false,
       "tests": [
         {
@@ -466,15 +466,15 @@
           "testnos": [
             "511"
           ],
-          "n": 2,
-          "mean": 0.68,
-          "abs_mean": 4.1,
-          "median_abs": 4.1,
-          "max_abs": 4.78,
-          "count_ge6": 0,
+          "n": 3,
+          "mean": -1.85,
+          "abs_mean": 5.04,
+          "median_abs": 4.78,
+          "max_abs": 6.91,
+          "count_ge6": 1,
           "count_ge10": 0,
           "count_pos": 1,
-          "count_neg": 1,
+          "count_neg": 2,
           "count_flipped": 0,
           "alarm": false,
           "samples": [
@@ -491,16 +491,18 @@
               "bulot": "C0425C061",
               "insp": "20261225233040",
               "flipped": false
+            },
+            {
+              "value": -6.91,
+              "time": "23:41",
+              "bulot": "C0425C060",
+              "insp": "20261225234148",
+              "flipped": false
             }
           ]
         }
       ],
       "series": [
-        {
-          "dt": "20261114021701",
-          "value": 3.16,
-          "flipped": false
-        },
         {
           "dt": "20261115120553",
           "value": 0.98,
@@ -795,6 +797,11 @@
           "dt": "20261225233040",
           "value": -3.42,
           "flipped": false
+        },
+        {
+          "dt": "20261225234148",
+          "value": -6.91,
+          "flipped": false
         }
       ],
       "test_points": [
@@ -896,7 +903,7 @@
         {
           "date": "2026-12-25",
           "shift": "오후",
-          "abs_mean": 4.1
+          "abs_mean": 5.04
         }
       ],
       "full_series": [],
@@ -965,11 +972,11 @@
       "basis": "후반 상승 기준",
       "solo": false,
       "low_streak": 0,
-      "median_seg_last2": 3.5,
+      "median_seg_last2": 3.98,
       "median_full_last2": 4.34,
-      "latest_seg": 4.1,
+      "latest_seg": 5.04,
       "latest_full": 4.46,
-      "form": "방향 편중형",
+      "form": "후반 상승형",
       "form_basis": "샘플",
       "current_status": "이전 규격",
       "current_spec": "235/50 R19 XLLPS723L",
@@ -4566,8 +4573,8 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 310,
-      "bbon": 33.0,
-      "drat": 100.0,
+      "bbon": 38.4,
+      "drat": 97.9,
       "detim": "",
       "dstim": ""
     },
@@ -4580,7 +4587,7 @@
       "basis": "샘플 본 최신 성형",
       "operating": false,
       "pqty": 350,
-      "bbon": 31.0,
+      "bbon": 40.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4594,7 +4601,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 280,
-      "bbon": 29.0,
+      "bbon": 32.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4608,8 +4615,8 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 320,
-      "bbon": 14.0,
-      "drat": 98.1,
+      "bbon": 20.7,
+      "drat": 96.0,
       "detim": "",
       "dstim": ""
     },
@@ -4622,7 +4629,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 245,
-      "bbon": 16.8,
+      "bbon": 22.8,
       "drat": 95.8,
       "detim": "",
       "dstim": ""
@@ -4636,7 +4643,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 200,
-      "bbon": 26.0,
+      "bbon": 30.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4650,7 +4657,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 180,
-      "bbon": 22.0,
+      "bbon": 26.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4664,7 +4671,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 270,
-      "bbon": 30.0,
+      "bbon": 37.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4678,8 +4685,8 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 250,
-      "bbon": 18.7,
-      "drat": 93.5,
+      "bbon": 24.1,
+      "drat": 91.5,
       "detim": "",
       "dstim": ""
     },
@@ -4692,7 +4699,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 230,
-      "bbon": 18.0,
+      "bbon": 24.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4706,7 +4713,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 230,
-      "bbon": 20.0,
+      "bbon": 26.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4720,7 +4727,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 230,
-      "bbon": 19.0,
+      "bbon": 24.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4734,7 +4741,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 265,
-      "bbon": 18.0,
+      "bbon": 27.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4748,7 +4755,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 190,
-      "bbon": 17.0,
+      "bbon": 21.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4762,7 +4769,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 210,
-      "bbon": 15.0,
+      "bbon": 19.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4776,7 +4783,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 410,
-      "bbon": 42.0,
+      "bbon": 54.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4790,7 +4797,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 380,
-      "bbon": 20.0,
+      "bbon": 26.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4804,8 +4811,8 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 210,
-      "bbon": 16.3,
-      "drat": 98.3,
+      "bbon": 21.7,
+      "drat": 96.2,
       "detim": "",
       "dstim": ""
     },
@@ -4818,7 +4825,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 180,
-      "bbon": 25.0,
+      "bbon": 32.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4832,7 +4839,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 190,
-      "bbon": 20.4,
+      "bbon": 24.4,
       "drat": 92.5,
       "detim": "",
       "dstim": ""
@@ -4846,7 +4853,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 250,
-      "bbon": 25.0,
+      "bbon": 32.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4860,7 +4867,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 250,
-      "bbon": 17.0,
+      "bbon": 24.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4874,7 +4881,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 180,
-      "bbon": 27.0,
+      "bbon": 34.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4888,7 +4895,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 180,
-      "bbon": 15.5,
+      "bbon": 21.5,
       "drat": 97.5,
       "detim": "",
       "dstim": ""
@@ -4902,8 +4909,8 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 170,
-      "bbon": 14.0,
-      "drat": 100.0,
+      "bbon": 18.1,
+      "drat": 99.6,
       "detim": "",
       "dstim": ""
     }
@@ -4977,7 +4984,7 @@
         "current_spec": "255/45 R20 XLLHP71HV",
         "operating": false,
         "pqty": 310,
-        "drat": 100.0,
+        "drat": 97.9,
         "detim": ""
       },
       {
@@ -5329,7 +5336,7 @@
         "current_spec": "205/60 R16 04LTA31A3",
         "operating": false,
         "pqty": 250,
-        "drat": 93.5,
+        "drat": 91.5,
         "detim": ""
       },
       {
@@ -5659,7 +5666,7 @@
         "current_spec": "255/45 R20 XLLHP71HV",
         "operating": false,
         "pqty": 310,
-        "drat": 100.0,
+        "drat": 97.9,
         "detim": ""
       },
       {
@@ -5696,7 +5703,7 @@
         "current_spec": "255/45 R20 XLLHP71HV",
         "operating": false,
         "pqty": 310,
-        "drat": 100.0,
+        "drat": 97.9,
         "detim": ""
       },
       {
@@ -5705,13 +5712,13 @@
         "testnos": [
           "511"
         ],
-        "n": 2,
-        "mean": 0.68,
-        "abs_mean": 4.1,
-        "count_ge6": 0,
+        "n": 3,
+        "mean": -1.85,
+        "abs_mean": 5.04,
+        "count_ge6": 1,
         "count_ge10": 0,
         "count_pos": 1,
-        "count_neg": 1,
+        "count_neg": 2,
         "count_flipped": 0,
         "alarm": false,
         "recent10": [
@@ -5721,6 +5728,10 @@
           },
           {
             "value": -3.42,
+            "flipped": false
+          },
+          {
+            "value": -6.91,
             "flipped": false
           }
         ],
@@ -5737,6 +5748,13 @@
             "time": "23:30",
             "bulot": "C0425C061",
             "insp": "20261225233040",
+            "flipped": false
+          },
+          {
+            "value": -6.91,
+            "time": "23:41",
+            "bulot": "C0425C060",
+            "insp": "20261225234148",
             "flipped": false
           }
         ],
@@ -5814,7 +5832,7 @@
         "current_spec": "255/35 R19 XLLPS723X",
         "operating": false,
         "pqty": 320,
-        "drat": 98.1,
+        "drat": 96.0,
         "detim": ""
       },
       {
@@ -6061,7 +6079,7 @@
         "current_spec": "215/55 R18 XLLPS71EE",
         "operating": false,
         "pqty": 170,
-        "drat": 100.0,
+        "drat": 99.6,
         "detim": ""
       }
     ],
