@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 09:46:04",
+  "generated_at": "2026-12-25 09:56:04",
   "threshold": 5.0,
   "source": "QABB480W(4Tire) + QTAT1K0W 샘플 본 CON · 제조3-2 25대",
   "alerts": [
@@ -382,7 +382,26 @@
       "shift_code": "3",
       "input_by": null,
       "input_at": null
+    },
+    {
+      "id": "D0525A047|20261225095315|U12",
+      "machine": "D05",
+      "spec": "205/60 R16 04LTA31A3",
+      "value": -6.13,
+      "direction": "(+CON)·뒤집힘",
+      "flipped": true,
+      "bulot": "D0525A047",
+      "forming_date": "2026-12-25",
+      "forming_shift": "오전",
+      "forming_team": "A조",
+      "insp_dt": "2026-12-25 09:53:15",
+      "forming_dt": "2026-12-25 08:13:48",
+      "testno": "181",
+      "budate": "20261225",
+      "shift_code": "1",
+      "input_by": null,
+      "input_at": null
     }
   ],
-  "latest_alert_id": "E0624D160|20261225063146|U14"
+  "latest_alert_id": "D0525A047|20261225095315|U12"
 }
