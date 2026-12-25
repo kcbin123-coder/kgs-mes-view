@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261225",
-  "generated_at": "2026-12-25 16:05:09",
+  "generated_at": "2026-12-25 17:05:11",
   "summary": {
     "qaas560_rows": 1,
-    "qaas250_rows": 0,
-    "qaas260_rows": 25,
-    "qaas260_bon": 25.0,
-    "dept993_pcrtot": 25.0,
-    "pcr_total_all_parts": 25.0,
+    "qaas250_rows": 2,
+    "qaas260_rows": 27,
+    "qaas260_bon": 27.0,
+    "dept993_pcrtot": 27.0,
+    "pcr_total_all_parts": 27.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,29 +16,48 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "19.0",
-      "pcrbb": "6.0",
+      "pcraa": "17.0",
+      "pcrbb": "10.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "25.0"
+      "pcrtot": "27.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1104",
-      "tbrbb": "136",
+      "tbrbb": "268",
       "tbrcc": "0",
       "pcraa": "11485",
-      "pcrbb": "1561",
+      "pcrbb": "2968",
       "pcrcc": "0",
-      "tbrtotal": "1240",
-      "pcrtotal": "13046"
+      "tbrtotal": "1372",
+      "pcrtotal": "14453"
     }
   ],
-  "qaas250_rows": [],
+  "qaas250_rows": [
+    {
+      "b02rem": "G 12.8",
+      "itdsc": "KH 255/45 R20 XLLHP71HV",
+      "itbcd": "6061",
+      "itchk": "",
+      "bfrcod": "P05",
+      "bfrsno": "05C02251B",
+      "b02day": "20261225"
+    },
+    {
+      "b02rem": "G -11.5",
+      "itdsc": "KH 255/45 R20 XLLHP71HV",
+      "itbcd": "6061",
+      "itchk": "",
+      "bfrcod": "P05",
+      "bfrsno": "09C02005C",
+      "b02day": "20261225"
+    }
+  ],
   "qaas260_rows": [
     {
       "b02day": "20261225",
@@ -186,14 +205,26 @@
     },
     {
       "b02day": "20261225",
-      "b02tim": "0718",
-      "b02itdsc": "KH 255/45 R20 XLLHP71HV",
-      "b02cod": "P05",
-      "a06bna": "CON",
+      "b02tim": "1557",
+      "b02itdsc": "ZT P215/65R16 SLLKH163E",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
       "b02bon": "1",
-      "b02sno": "05C02251B",
-      "b02sho": "C02",
-      "b02rem": "G 12.8",
+      "b02sno": "24D05034A",
+      "b02sho": "D05",
+      "b02rem": "성형 Joint",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1650",
+      "b02itdsc": "KH 205/65 R16 04LTA31H6",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "25E05056A",
+      "b02sho": "E05",
+      "b02rem": "I/J 반",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -294,18 +325,6 @@
     },
     {
       "b02day": "20261225",
-      "b02tim": "1243",
-      "b02itdsc": "KH 255/45 R20 XLLHP71HV",
-      "b02cod": "P05",
-      "a06bna": "CON",
-      "b02bon": "1",
-      "b02sno": "09C02005C",
-      "b02sho": "C02",
-      "b02rem": "G -11.5",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261225",
       "b02tim": "1524",
       "b02itdsc": "KH 215/55 R17 04LTA31H3",
       "b02cod": "P05",
@@ -338,6 +357,30 @@
       "b02sno": "09E01030A",
       "b02sho": "E01",
       "b02rem": "G 20.3",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1603",
+      "b02itdsc": "KH 245/40 R18 XLLPS723Y",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "22D11192A",
+      "b02sho": "D11",
+      "b02rem": "E L55",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1616",
+      "b02itdsc": "KH 245/45 R20 XLLHP71B8",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "17C02016C",
+      "b02sho": "C02",
+      "b02rem": "G 15.03",
       "deptn": "제조3-2파트(G)"
     }
   ]
