@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261225",
-  "generated_at": "2026-12-25 22:05:10",
+  "generated_at": "2026-12-25 23:05:10",
   "summary": {
     "qaas560_rows": 1,
-    "qaas250_rows": 6,
-    "qaas260_rows": 35,
-    "qaas260_bon": 35.0,
-    "dept993_pcrtot": 35.0,
-    "pcr_total_all_parts": 35.0,
+    "qaas250_rows": 7,
+    "qaas260_rows": 37,
+    "qaas260_bon": 37.0,
+    "dept993_pcrtot": 37.0,
+    "pcr_total_all_parts": 37.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,28 +17,37 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "17.0",
-      "pcrbb": "18.0",
-      "pcrcc": "0.0",
+      "pcrbb": "19.0",
+      "pcrcc": "1.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "35.0"
+      "pcrtot": "37.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1104",
-      "tbrbb": "1047",
-      "tbrcc": "0",
+      "tbrbb": "1171",
+      "tbrcc": "12",
       "pcraa": "11485",
-      "pcrbb": "9821",
-      "pcrcc": "0",
-      "tbrtotal": "2151",
-      "pcrtotal": "21306"
+      "pcrbb": "11154",
+      "pcrcc": "120",
+      "tbrtotal": "2287",
+      "pcrtotal": "22759"
     }
   ],
   "qaas250_rows": [
+    {
+      "b02rem": "압",
+      "itdsc": "KH 225/40 R19 XLLTA913K",
+      "itbcd": "5751",
+      "itchk": "",
+      "bfrcod": "S02",
+      "bfrsno": "24C04289D",
+      "b02day": "20261225"
+    },
     {
       "b02rem": "G 12.8",
       "itdsc": "KH 255/45 R20 XLLHP71HV",
@@ -337,6 +346,18 @@
     },
     {
       "b02day": "20261225",
+      "b02tim": "2213",
+      "b02itdsc": "KH 255/35 R19 XLLPS723X",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "25C05134C",
+      "b02sho": "C05",
+      "b02rem": "압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
       "b02tim": "0753",
       "b02itdsc": "ZT 235/55 R19 XLLKL213E",
       "b02cod": "P05",
@@ -513,6 +534,18 @@
       "b02sno": "25D07127A",
       "b02sho": "D07",
       "b02rem": "1.74",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "2308",
+      "b02itdsc": "KH 245/45 R17 XLLPS723Y",
+      "b02cod": "P03",
+      "a06bna": "LFV",
+      "b02bon": "1",
+      "b02sno": "24E10056D",
+      "b02sho": "E10",
+      "b02rem": "11.0",
       "deptn": "제조3-2파트(G)"
     }
   ]
