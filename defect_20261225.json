@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261225",
-  "generated_at": "2026-12-25 15:05:08",
+  "generated_at": "2026-12-25 16:05:09",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 19,
-    "qaas260_bon": 19.0,
-    "dept993_pcrtot": 19.0,
-    "pcr_total_all_parts": 19.0,
+    "qaas260_rows": 25,
+    "qaas260_bon": 25.0,
+    "dept993_pcrtot": 25.0,
+    "pcr_total_all_parts": 25.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "19.0",
-      "pcrbb": "0.0",
+      "pcrbb": "6.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "19.0"
+      "pcrtot": "25.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1104",
-      "tbrbb": "8",
+      "tbrbb": "136",
       "tbrcc": "0",
       "pcraa": "11485",
-      "pcrbb": "143",
+      "pcrbb": "1561",
       "pcrcc": "0",
-      "tbrtotal": "1112",
-      "pcrtotal": "11628"
+      "tbrtotal": "1240",
+      "pcrtotal": "13046"
     }
   ],
   "qaas250_rows": [],
@@ -144,6 +144,42 @@
       "a06bna": "SHOULDER AIR",
       "b02bon": "1",
       "b02sno": "24C05089D",
+      "b02sho": "C05",
+      "b02rem": "압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1527",
+      "b02itdsc": "KH 255/35 R19 XLLPS723X",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "24C05307B",
+      "b02sho": "C05",
+      "b02rem": "압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1536",
+      "b02itdsc": "KH 235/45 R19 XLLTA91H3",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "25C03248A",
+      "b02sho": "C03",
+      "b02rem": "재단 Joint 압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1541",
+      "b02itdsc": "KH 255/35 R19 XLLPS723X",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "24C05306B",
       "b02sho": "C05",
       "b02rem": "압",
       "deptn": "제조3-2파트(G)"
@@ -266,6 +302,42 @@
       "b02sno": "09C02005C",
       "b02sho": "C02",
       "b02rem": "G -11.5",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1524",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "29D12436D",
+      "b02sho": "D12",
+      "b02rem": "G14.0",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1526",
+      "b02itdsc": "KH 235/45 R18 XLLPS723Y",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "05E01175A",
+      "b02sho": "E01",
+      "b02rem": "G-14.4",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1520",
+      "b02itdsc": "KH 235/45 R18 XLLPS723Y",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "09E01030A",
+      "b02sho": "E01",
+      "b02rem": "G 20.3",
       "deptn": "제조3-2파트(G)"
     }
   ]
