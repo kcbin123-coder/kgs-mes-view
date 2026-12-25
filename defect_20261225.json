@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261225",
-  "generated_at": "2026-12-25 08:05:11",
+  "generated_at": "2026-12-25 09:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 3,
-    "qaas260_bon": 3.0,
-    "dept993_pcrtot": 3.0,
-    "pcr_total_all_parts": 3.0,
+    "qaas260_rows": 6,
+    "qaas260_bon": 6.0,
+    "dept993_pcrtot": 6.0,
+    "pcr_total_all_parts": 6.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "3.0",
+      "pcraa": "6.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "3.0"
+      "pcrtot": "6.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "146",
+      "tbraa": "280",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "1497",
+      "pcraa": "2911",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "146",
-      "pcrtotal": "1497"
+      "tbrtotal": "280",
+      "pcrtotal": "2911"
     }
   ],
   "qaas250_rows": [],
@@ -49,6 +49,30 @@
       "b02bon": "1",
       "b02sno": "24D04005B",
       "b02sho": "D04",
+      "b02rem": "S/D 면사",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "0803",
+      "b02itdsc": "KH 215/55 R17 04LPS71H7",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "24D05122D",
+      "b02sho": "D05",
+      "b02rem": "압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "0833",
+      "b02itdsc": "KH 225/40 R18 XLLPS723Y",
+      "b02cod": "F04",
+      "a06bna": "면사/코드사이물",
+      "b02bon": "1",
+      "b02sno": "12D11178A",
+      "b02sho": "D11",
       "b02rem": "S/D 면사",
       "deptn": "제조3-2파트(G)"
     },
@@ -74,6 +98,18 @@
       "b02sno": "24C05153B",
       "b02sho": "C05",
       "b02rem": "G 14.1",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "0831",
+      "b02itdsc": "KH 225/50 R17 XLLHS523W",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "13E10011C",
+      "b02sho": "E10",
+      "b02rem": "G-12.6",
       "deptn": "제조3-2파트(G)"
     }
   ]
