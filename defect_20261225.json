@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261225",
-  "generated_at": "2026-12-25 10:05:06",
+  "generated_at": "2026-12-25 11:05:11",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 9,
-    "qaas260_bon": 9.0,
-    "dept993_pcrtot": 9.0,
-    "pcr_total_all_parts": 9.0,
+    "qaas260_rows": 11,
+    "qaas260_bon": 11.0,
+    "dept993_pcrtot": 11.0,
+    "pcr_total_all_parts": 11.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "9.0",
+      "pcraa": "11.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "9.0"
+      "pcrtot": "11.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "418",
+      "tbraa": "538",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "4372",
+      "pcraa": "5808",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "418",
-      "pcrtotal": "4372"
+      "tbrtotal": "538",
+      "pcrtotal": "5808"
     }
   ],
   "qaas250_rows": [],
@@ -74,6 +74,18 @@
       "b02sno": "12D11178A",
       "b02sho": "D11",
       "b02rem": "S/D 면사",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1028",
+      "b02itdsc": "KH 235/55 R19 04LHP71A7",
+      "b02cod": "T08",
+      "a06bna": "BELT JOINT OPEN",
+      "b02bon": "1",
+      "b02sno": "XXXXXXXXX",
+      "b02sho": "C05",
+      "b02rem": "X-RAY",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -146,6 +158,18 @@
       "b02sno": "13C05047D",
       "b02sho": "C05",
       "b02rem": "G 11.8",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1028",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "01D12133A",
+      "b02sho": "D12",
+      "b02rem": "G 13.3",
       "deptn": "제조3-2파트(G)"
     }
   ]
