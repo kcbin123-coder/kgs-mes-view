@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261225",
-  "generated_at": "2026-12-25 20:05:15",
+  "generated_at": "2026-12-25 21:05:09",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 2,
-    "qaas260_rows": 37,
-    "qaas260_bon": 37.0,
-    "dept993_pcrtot": 37.0,
-    "pcr_total_all_parts": 37.0,
+    "qaas260_rows": 38,
+    "qaas260_bon": 38.0,
+    "dept993_pcrtot": 38.0,
+    "pcr_total_all_parts": 38.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "17.0",
-      "pcrbb": "20.0",
+      "pcrbb": "21.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "37.0"
+      "pcrtot": "38.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1104",
-      "tbrbb": "728",
+      "tbrbb": "901",
       "tbrcc": "0",
       "pcraa": "11485",
-      "pcrbb": "7007",
+      "pcrbb": "8361",
       "pcrcc": "0",
-      "tbrtotal": "1832",
-      "pcrtotal": "18492"
+      "tbrtotal": "2005",
+      "pcrtotal": "19846"
     }
   ],
   "qaas250_rows": [
@@ -501,6 +501,18 @@
       "b02sno": "24D06003B",
       "b02sho": "D06",
       "b02rem": "1.07",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "2054",
+      "b02itdsc": "KH 205/55 R16 04LHS52V3",
+      "b02cod": "P09",
+      "a06bna": "BULGE",
+      "b02bon": "1",
+      "b02sno": "25D07127A",
+      "b02sho": "D07",
+      "b02rem": "1.74",
       "deptn": "제조3-2파트(G)"
     }
   ]
