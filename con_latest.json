@@ -1,10 +1,10 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-26 06:46:06",
+  "generated_at": "2026-12-26 06:56:33",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 7911,
-    "tests": 2050,
+    "tires": 7915,
+    "tests": 2051,
     "flagged": 11,
     "candidates": 23,
     "alarms_today": 0,
@@ -4995,8 +4995,8 @@
       "basis": "샘플 본 최신 성형",
       "operating": false,
       "pqty": 210,
-      "bbon": 209.0,
-      "drat": 40.4,
+      "bbon": 214.9,
+      "drat": 38.1,
       "detim": "",
       "dstim": ""
     },
@@ -5881,20 +5881,16 @@
         "testnos": [
           "483"
         ],
-        "n": 13,
-        "mean": 0.86,
-        "abs_mean": 1.22,
+        "n": 14,
+        "mean": 0.63,
+        "abs_mean": 1.3,
         "count_ge6": 0,
         "count_ge10": 0,
-        "count_pos": 10,
+        "count_pos": 11,
         "count_neg": 3,
-        "count_flipped": 4,
+        "count_flipped": 5,
         "alarm": false,
         "recent10": [
-          {
-            "value": 0.73,
-            "flipped": false
-          },
           {
             "value": 0.19,
             "flipped": false
@@ -5930,16 +5926,13 @@
           {
             "value": 3.01,
             "flipped": false
+          },
+          {
+            "value": -2.3,
+            "flipped": true
           }
         ],
         "samples": [
-          {
-            "value": 0.66,
-            "time": "05:05",
-            "bulot": "C0225C262",
-            "insp": "20261226050544",
-            "flipped": false
-          },
           {
             "value": 1.06,
             "time": "05:10",
@@ -5960,6 +5953,13 @@
             "bulot": "C0225C260",
             "insp": "20261226054910",
             "flipped": false
+          },
+          {
+            "value": -2.3,
+            "time": "06:32",
+            "bulot": "C0225C264",
+            "insp": "20261226063237",
+            "flipped": true
           }
         ],
         "current_status": "이전 규격",
@@ -6901,18 +6901,66 @@
         "detim": ""
       },
       {
+        "machine": "E09",
+        "spec": "215/65 R17C06LKC53H4",
+        "testnos": [
+          "341"
+        ],
+        "n": 2,
+        "mean": -0.99,
+        "abs_mean": 1.76,
+        "count_ge6": 0,
+        "count_ge10": 0,
+        "count_pos": 1,
+        "count_neg": 1,
+        "count_flipped": 0,
+        "alarm": false,
+        "recent10": [
+          {
+            "value": -2.74,
+            "flipped": false
+          },
+          {
+            "value": 0.77,
+            "flipped": false
+          }
+        ],
+        "samples": [
+          {
+            "value": -2.74,
+            "time": "06:27",
+            "bulot": "E0925D165",
+            "insp": "20261226062703",
+            "flipped": false
+          },
+          {
+            "value": 0.77,
+            "time": "06:29",
+            "bulot": "E0925D166",
+            "insp": "20261226062904",
+            "flipped": false
+          }
+        ],
+        "current_status": "현재 규격·미가동",
+        "current_spec": "215/65 R17C06LKC53H4",
+        "operating": false,
+        "pqty": 180,
+        "drat": 95.4,
+        "detim": ""
+      },
+      {
         "machine": "E10",
         "spec": "225/50 R17 XLLKH503V",
         "testnos": [
           "876"
         ],
-        "n": 2,
+        "n": 3,
         "mean": -1.29,
         "abs_mean": 1.29,
         "count_ge6": 0,
         "count_ge10": 0,
         "count_pos": 0,
-        "count_neg": 2,
+        "count_neg": 3,
         "count_flipped": 0,
         "alarm": false,
         "recent10": [
@@ -6922,6 +6970,10 @@
           },
           {
             "value": -1.63,
+            "flipped": false
+          },
+          {
+            "value": -1.27,
             "flipped": false
           }
         ],
@@ -6938,6 +6990,13 @@
             "time": "06:20",
             "bulot": "E1025D101",
             "insp": "20261226062044",
+            "flipped": false
+          },
+          {
+            "value": -1.27,
+            "time": "06:42",
+            "bulot": "E1025D103",
+            "insp": "20261226064233",
             "flipped": false
           }
         ],
