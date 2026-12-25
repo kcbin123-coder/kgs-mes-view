@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261225",
-  "generated_at": "2026-12-25 13:05:11",
+  "generated_at": "2026-12-25 14:05:14",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 16,
-    "qaas260_bon": 16.0,
-    "dept993_pcrtot": 16.0,
-    "pcr_total_all_parts": 16.0,
+    "qaas260_rows": 19,
+    "qaas260_bon": 19.0,
+    "dept993_pcrtot": 19.0,
+    "pcr_total_all_parts": 19.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "16.0",
+      "pcraa": "19.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "16.0"
+      "pcrtot": "19.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "820",
+      "tbraa": "972",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "8686",
+      "pcraa": "10142",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "820",
-      "pcrtotal": "8686"
+      "tbrtotal": "972",
+      "pcrtotal": "10142"
     }
   ],
   "qaas250_rows": [],
@@ -110,6 +110,42 @@
       "b02sno": "23D05148D",
       "b02sho": "D05",
       "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1337",
+      "b02itdsc": "KH 225/45 R18 XLLPS723Y",
+      "b02cod": "C07",
+      "a06bna": "TURN UP불량(CORD FOLDING)",
+      "b02bon": "1",
+      "b02sno": "25D11093A",
+      "b02sho": "D11",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1338",
+      "b02itdsc": "KH 205/60 R16 04LHS52HH",
+      "b02cod": "S09",
+      "a06bna": "SIDE JOINT (OPEN/CRACK)",
+      "b02bon": "1",
+      "b02sno": "24D05092D",
+      "b02sho": "D05",
+      "b02rem": "open",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261225",
+      "b02tim": "1340",
+      "b02itdsc": "KH 255/35 R19 XLLPS723X",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "24C05089D",
+      "b02sho": "C05",
+      "b02rem": "압",
       "deptn": "제조3-2파트(G)"
     },
     {
