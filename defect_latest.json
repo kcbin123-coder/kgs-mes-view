@@ -1,29 +1,80 @@
 {
   "kind": "defect_3-2",
   "date": "20261227",
-  "generated_at": "2026-12-27 07:05:07",
+  "generated_at": "2026-12-27 08:05:09",
   "summary": {
-    "qaas560_rows": 0,
+    "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 0,
-    "qaas260_bon": 0,
-    "dept993_pcrtot": null,
-    "pcr_total_all_parts": 0,
-    "tbr_total_all_parts": 0
+    "qaas260_rows": 3,
+    "qaas260_bon": 3.0,
+    "dept993_pcrtot": 3.0,
+    "pcr_total_all_parts": 3.0,
+    "tbr_total_all_parts": 0.0
   },
-  "qaas560_rows": [],
+  "qaas560_rows": [
+    {
+      "tbraa": "0.0",
+      "tbrbb": "0.0",
+      "tbrcc": "0.0",
+      "pcraa": "3.0",
+      "pcrbb": "0.0",
+      "pcrcc": "0.0",
+      "pl07": "25",
+      "deptn": "제조3-2파트(G)",
+      "tbrtot": "0.0",
+      "dept": "993",
+      "pcrtot": "3.0"
+    }
+  ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "8",
+      "tbraa": "116",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "115",
+      "pcraa": "1468",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "8",
-      "pcrtotal": "115"
+      "tbrtotal": "116",
+      "pcrtotal": "1468"
     }
   ],
   "qaas250_rows": [],
-  "qaas260_rows": []
+  "qaas260_rows": [
+    {
+      "b02day": "20261227",
+      "b02tim": "0730",
+      "b02itdsc": "ZT P225/60R18 SLLKH163E",
+      "b02cod": "B11",
+      "a06bna": "BEAD BASE AIR",
+      "b02bon": "1",
+      "b02sno": "25E01130C",
+      "b02sho": "E01",
+      "b02rem": "압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261227",
+      "b02tim": "0751",
+      "b02itdsc": "KH 215/55 R17 XLLHS524E",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "26E10087D",
+      "b02sho": "E10",
+      "b02rem": "I/J, 반",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261227",
+      "b02tim": "0737",
+      "b02itdsc": "KH 205/65 R16 04LTA31H6",
+      "b02cod": "P08",
+      "a06bna": "LRO",
+      "b02bon": "1",
+      "b02sno": "26E07070D",
+      "b02sho": "E07",
+      "b02rem": "N 1.67",
+      "deptn": "제조3-2파트(G)"
+    }
+  ]
 }
