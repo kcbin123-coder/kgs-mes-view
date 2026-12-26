@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261226",
-  "generated_at": "2026-12-26 19:05:07",
+  "generated_at": "2026-12-26 20:05:13",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 32,
-    "qaas260_bon": 32.0,
-    "dept993_pcrtot": 32.0,
-    "pcr_total_all_parts": 32.0,
+    "qaas260_rows": 34,
+    "qaas260_bon": 34.0,
+    "dept993_pcrtot": 34.0,
+    "pcr_total_all_parts": 34.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "20.0",
-      "pcrbb": "12.0",
+      "pcrbb": "14.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "32.0"
+      "pcrtot": "34.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1089",
-      "tbrbb": "474",
+      "tbrbb": "594",
       "tbrcc": "0",
       "pcraa": "11188",
-      "pcrbb": "5322",
+      "pcrbb": "6681",
       "pcrcc": "0",
-      "tbrtotal": "1563",
-      "pcrtotal": "16510"
+      "tbrtotal": "1683",
+      "pcrtotal": "17869"
     }
   ],
   "qaas250_rows": [],
@@ -182,6 +182,18 @@
       "b02sno": "25C05206D",
       "b02sho": "C05",
       "b02rem": "반",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1934",
+      "b02itdsc": "KH 225/50 R17 XLLHA327J",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "26E10142A",
+      "b02sho": "E10",
+      "b02rem": "I/J, 압",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -422,6 +434,18 @@
       "b02sno": "25E10049D",
       "b02sho": "E10",
       "b02rem": "E L62,9",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1927",
+      "b02itdsc": "KH 205/65 R16 04LTA31H6",
+      "b02cod": "P08",
+      "a06bna": "LRO",
+      "b02bon": "1",
+      "b02sno": "26E07137A",
+      "b02sho": "E07",
+      "b02rem": "1.59",
       "deptn": "제조3-2파트(G)"
     }
   ]
