@@ -1,12 +1,12 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-27 06:16:38",
+  "generated_at": "2026-12-27 06:26:09",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 8058,
-    "tests": 2081,
+    "tires": 8061,
+    "tests": 2082,
     "flagged": 12,
-    "candidates": 23,
+    "candidates": 24,
     "alarms_today": 0,
     "ge6_today": 5,
     "ge10_today": 0,
@@ -6029,7 +6029,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 320,
-      "bbon": 401.3,
+      "bbon": 406.3,
       "drat": 95.2,
       "detim": "",
       "dstim": ""
@@ -6057,7 +6057,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 245,
-      "bbon": 218.5,
+      "bbon": 220.5,
       "drat": 97.1,
       "detim": "",
       "dstim": ""
@@ -6085,7 +6085,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 180,
-      "bbon": 179.1,
+      "bbon": 180.1,
       "drat": 93.3,
       "detim": "",
       "dstim": ""
@@ -6099,8 +6099,8 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 135,
-      "bbon": 264.6,
-      "drat": 58.7,
+      "bbon": 269.5,
+      "drat": 56.9,
       "detim": "",
       "dstim": ""
     },
@@ -6127,7 +6127,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 230,
-      "bbon": 226.8,
+      "bbon": 228.8,
       "drat": 97.5,
       "detim": "",
       "dstim": ""
@@ -6141,7 +6141,7 @@
       "basis": "샘플 본 최신 성형",
       "operating": false,
       "pqty": 230,
-      "bbon": 225.0,
+      "bbon": 227.0,
       "drat": 99.8,
       "detim": "",
       "dstim": ""
@@ -6155,7 +6155,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 230,
-      "bbon": 198.0,
+      "bbon": 200.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -6197,7 +6197,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 210,
-      "bbon": 197.0,
+      "bbon": 200.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -6211,7 +6211,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 300,
-      "bbon": 409.0,
+      "bbon": 418.0,
       "drat": 98.1,
       "detim": "",
       "dstim": ""
@@ -6225,7 +6225,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 360,
-      "bbon": 318.5,
+      "bbon": 326.5,
       "drat": 71.5,
       "detim": "",
       "dstim": ""
@@ -6337,7 +6337,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 200,
-      "bbon": 151.0,
+      "bbon": 153.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -7934,6 +7934,65 @@
         "operating": false,
         "pqty": 270,
         "drat": 87.3,
+        "detim": ""
+      },
+      {
+        "machine": "D02",
+        "spec": "215/40 R18 XLLKU393Y",
+        "testnos": [
+          "881"
+        ],
+        "n": 3,
+        "mean": -2.94,
+        "abs_mean": 4.23,
+        "count_ge6": 0,
+        "count_ge10": 0,
+        "count_pos": 1,
+        "count_neg": 2,
+        "count_flipped": 0,
+        "alarm": false,
+        "recent10": [
+          {
+            "value": -5.78,
+            "flipped": false
+          },
+          {
+            "value": 1.94,
+            "flipped": false
+          },
+          {
+            "value": -4.97,
+            "flipped": false
+          }
+        ],
+        "samples": [
+          {
+            "value": -5.78,
+            "time": "06:09",
+            "bulot": "D0226D123",
+            "insp": "20261227060948",
+            "flipped": false
+          },
+          {
+            "value": 1.94,
+            "time": "06:12",
+            "bulot": "D0226D124",
+            "insp": "20261227061237",
+            "flipped": false
+          },
+          {
+            "value": -4.97,
+            "time": "06:18",
+            "bulot": "D0226D125",
+            "insp": "20261227061813",
+            "flipped": false
+          }
+        ],
+        "current_status": "이전 규격",
+        "current_spec": "215/40 R18 XLLPS723Y",
+        "operating": false,
+        "pqty": 170,
+        "drat": 93.5,
         "detim": ""
       },
       {

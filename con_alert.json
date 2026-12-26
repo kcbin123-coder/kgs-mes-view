@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 06:16:03",
+  "generated_at": "2026-12-27 06:26:04",
   "threshold": 5.0,
   "source": "QABB480W(4Tire) + QTAT1K0W 샘플 본 CON · 제조3-2 25대",
   "alerts": [
@@ -857,7 +857,26 @@
       "shift_code": "1",
       "input_by": null,
       "input_at": null
+    },
+    {
+      "id": "D0226D123|20261227060948|U15",
+      "machine": "D02",
+      "spec": "215/40 R18 XLLKU393Y",
+      "value": -5.78,
+      "direction": "(-CON)",
+      "flipped": false,
+      "bulot": "D0226D123",
+      "forming_date": "2026-12-26",
+      "forming_shift": "야간",
+      "forming_team": "D조",
+      "insp_dt": "2026-12-27 06:09:48",
+      "forming_dt": "2026-12-27 03:46:30",
+      "testno": "881",
+      "budate": "20261227",
+      "shift_code": "3",
+      "input_by": null,
+      "input_at": null
     }
   ],
-  "latest_alert_id": "D0526A158|20261227051651|U13"
+  "latest_alert_id": "D0226D123|20261227060948|U15"
 }
