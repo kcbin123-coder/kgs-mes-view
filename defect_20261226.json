@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261226",
-  "generated_at": "2026-12-26 08:05:09",
+  "generated_at": "2026-12-26 09:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 2,
-    "qaas260_bon": 2.0,
-    "dept993_pcrtot": 2.0,
-    "pcr_total_all_parts": 2.0,
+    "qaas260_rows": 3,
+    "qaas260_bon": 3.0,
+    "dept993_pcrtot": 3.0,
+    "pcr_total_all_parts": 3.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,30 +16,42 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "2.0",
+      "pcraa": "3.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "2.0"
+      "pcrtot": "3.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "144",
+      "tbraa": "274",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "1517",
+      "pcraa": "2961",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "144",
-      "pcrtotal": "1517"
+      "tbrtotal": "274",
+      "pcrtotal": "2961"
     }
   ],
   "qaas250_rows": [],
   "qaas260_rows": [
+    {
+      "b02day": "20261226",
+      "b02tim": "0841",
+      "b02itdsc": "ZT P225/60R18 SLLKH163E",
+      "b02cod": "S09",
+      "a06bna": "SIDE JOINT (OPEN/CRACK)",
+      "b02bon": "1",
+      "b02sno": "25E01080D",
+      "b02sho": "E01",
+      "b02rem": "OPEN 압",
+      "deptn": "제조3-2파트(G)"
+    },
     {
       "b02day": "20261226",
       "b02tim": "0723",
