@@ -1,14 +1,14 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-27 06:36:07",
+  "generated_at": "2026-12-27 06:46:35",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 8061,
-    "tests": 2082,
-    "flagged": 12,
+    "tires": 8067,
+    "tests": 2084,
+    "flagged": 11,
     "candidates": 24,
     "alarms_today": 0,
-    "ge6_today": 5,
+    "ge6_today": 6,
     "ge10_today": 0,
     "operating": 0,
     "operating_total": 25,
@@ -5283,464 +5283,6 @@
       "operating": false
     },
     {
-      "machine": "E01",
-      "spec": "225/45 R18 XLLTA913W",
-      "last_date": "2026-12-21",
-      "median_abs_last2": 3.75,
-      "latest_abs_mean": 4.25,
-      "alarm": false,
-      "tests": [
-        {
-          "date": "2026-12-19",
-          "shift": "오전",
-          "testnos": [
-            "692"
-          ],
-          "n": 4,
-          "mean": -1.74,
-          "abs_mean": 3.63,
-          "median_abs": 3.71,
-          "max_abs": 5.54,
-          "count_ge6": 0,
-          "count_ge10": 0,
-          "count_pos": 2,
-          "count_neg": 2,
-          "count_flipped": 0,
-          "alarm": false,
-          "samples": [
-            {
-              "value": 2.23,
-              "time": "16:18",
-              "bulot": "E0119D220",
-              "insp": "20261219161844",
-              "flipped": false
-            },
-            {
-              "value": -5.54,
-              "time": "16:24",
-              "bulot": "E0119D218",
-              "insp": "20261219162437",
-              "flipped": false
-            },
-            {
-              "value": 1.55,
-              "time": "16:54",
-              "bulot": "E0119D219",
-              "insp": "20261219165429",
-              "flipped": false
-            },
-            {
-              "value": -5.2,
-              "time": "16:59",
-              "bulot": "E0119D217",
-              "insp": "20261219165925",
-              "flipped": false
-            }
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "shift": "오후",
-          "testnos": [
-            "692"
-          ],
-          "n": 4,
-          "mean": -1.66,
-          "abs_mean": 3.25,
-          "median_abs": 2.23,
-          "max_abs": 7.32,
-          "count_ge6": 1,
-          "count_ge10": 0,
-          "count_pos": 2,
-          "count_neg": 2,
-          "count_flipped": 0,
-          "alarm": false,
-          "samples": [
-            {
-              "value": 1.95,
-              "time": "19:24",
-              "bulot": "E0120B079",
-              "insp": "20261220192419",
-              "flipped": false
-            },
-            {
-              "value": -2.5,
-              "time": "19:28",
-              "bulot": "E0120B078",
-              "insp": "20261220192852",
-              "flipped": false
-            },
-            {
-              "value": 1.23,
-              "time": "19:33",
-              "bulot": "E0120B080",
-              "insp": "20261220193308",
-              "flipped": false
-            },
-            {
-              "value": -7.32,
-              "time": "19:38",
-              "bulot": "E0120B077",
-              "insp": "20261220193842",
-              "flipped": false
-            }
-          ]
-        },
-        {
-          "date": "2026-12-21",
-          "shift": "오후",
-          "testnos": [
-            "692"
-          ],
-          "n": 4,
-          "mean": 0.57,
-          "abs_mean": 4.25,
-          "median_abs": 3.71,
-          "max_abs": 7.36,
-          "count_ge6": 1,
-          "count_ge10": 0,
-          "count_pos": 3,
-          "count_neg": 1,
-          "count_flipped": 0,
-          "alarm": false,
-          "samples": [
-            {
-              "value": 4.0,
-              "time": "23:07",
-              "bulot": "E0121B147",
-              "insp": "20261221230702",
-              "flipped": false
-            },
-            {
-              "value": 2.22,
-              "time": "23:07",
-              "bulot": "E0121B145",
-              "insp": "20261221230735",
-              "flipped": false
-            },
-            {
-              "value": 3.43,
-              "time": "23:14",
-              "bulot": "E0121B146",
-              "insp": "20261221231454",
-              "flipped": false
-            },
-            {
-              "value": -7.36,
-              "time": "23:26",
-              "bulot": "E0121B148",
-              "insp": "20261221232643",
-              "flipped": false
-            }
-          ]
-        }
-      ],
-      "series": [
-        {
-          "dt": "20261028033104",
-          "value": 0.42,
-          "flipped": false
-        },
-        {
-          "dt": "20261028034342",
-          "value": 2.75,
-          "flipped": false
-        },
-        {
-          "dt": "20261028035852",
-          "value": -4.98,
-          "flipped": false
-        },
-        {
-          "dt": "20261028043255",
-          "value": -6.76,
-          "flipped": false
-        },
-        {
-          "dt": "20261219013126",
-          "value": -4.39,
-          "flipped": false
-        },
-        {
-          "dt": "20261219014729",
-          "value": -6.23,
-          "flipped": false
-        },
-        {
-          "dt": "20261219015254",
-          "value": 3.89,
-          "flipped": false
-        },
-        {
-          "dt": "20261219022214",
-          "value": 2.87,
-          "flipped": false
-        },
-        {
-          "dt": "20261219161844",
-          "value": 2.23,
-          "flipped": false
-        },
-        {
-          "dt": "20261219162437",
-          "value": -5.54,
-          "flipped": false
-        },
-        {
-          "dt": "20261219165429",
-          "value": 1.55,
-          "flipped": false
-        },
-        {
-          "dt": "20261219165925",
-          "value": -5.2,
-          "flipped": false
-        },
-        {
-          "dt": "20261220192419",
-          "value": 1.95,
-          "flipped": false
-        },
-        {
-          "dt": "20261220192852",
-          "value": -2.5,
-          "flipped": false
-        },
-        {
-          "dt": "20261220193308",
-          "value": 1.23,
-          "flipped": false
-        },
-        {
-          "dt": "20261220193842",
-          "value": -7.32,
-          "flipped": false
-        },
-        {
-          "dt": "20261221230702",
-          "value": 4.0,
-          "flipped": false
-        },
-        {
-          "dt": "20261221230735",
-          "value": 2.22,
-          "flipped": false
-        },
-        {
-          "dt": "20261221231454",
-          "value": 3.43,
-          "flipped": false
-        },
-        {
-          "dt": "20261221232643",
-          "value": -7.36,
-          "flipped": false
-        }
-      ],
-      "test_points": [
-        {
-          "date": "2026-10-27",
-          "shift": "야간",
-          "abs_mean": 3.73
-        },
-        {
-          "date": "2026-12-18",
-          "shift": "오후",
-          "abs_mean": 4.34
-        },
-        {
-          "date": "2026-12-19",
-          "shift": "오전",
-          "abs_mean": 3.63
-        },
-        {
-          "date": "2026-12-20",
-          "shift": "오후",
-          "abs_mean": 3.25
-        },
-        {
-          "date": "2026-12-21",
-          "shift": "오후",
-          "abs_mean": 4.25
-        }
-      ],
-      "full_series": [],
-      "full_tests": [
-        {
-          "date": "2026-12-19",
-          "shift": "오후",
-          "sort_time": "15:00",
-          "testnos": [
-            "692"
-          ],
-          "n": 14,
-          "mean": 0.36,
-          "abs_mean": 3.46,
-          "median_abs": 2.79,
-          "max_abs": 7.08,
-          "count_ge6": 1,
-          "count_ge10": 0,
-          "count_pos": 10,
-          "count_neg": 4,
-          "count_flipped": 0,
-          "sample_n": 0,
-          "max_sample": {
-            "value": -7.08,
-            "time": "19:31",
-            "flipped": false,
-            "bulot": "E0119A001"
-          }
-        },
-        {
-          "date": "2026-12-20",
-          "shift": "오후",
-          "sort_time": "15:00",
-          "testnos": [
-            "692"
-          ],
-          "n": 209,
-          "mean": -1.06,
-          "abs_mean": 4.84,
-          "median_abs": 4.68,
-          "max_abs": 11.0,
-          "count_ge6": 66,
-          "count_ge10": 2,
-          "count_pos": 113,
-          "count_neg": 96,
-          "count_flipped": 0,
-          "sample_n": 0,
-          "max_sample": {
-            "value": -11.0,
-            "time": "02:47",
-            "flipped": false,
-            "bulot": "E0120B217"
-          }
-        },
-        {
-          "date": "2026-12-20",
-          "shift": "야간",
-          "sort_time": "23:00",
-          "testnos": [
-            "692"
-          ],
-          "n": 212,
-          "mean": -0.95,
-          "abs_mean": 4.69,
-          "median_abs": 4.42,
-          "max_abs": 11.03,
-          "count_ge6": 65,
-          "count_ge10": 2,
-          "count_pos": 115,
-          "count_neg": 97,
-          "count_flipped": 0,
-          "sample_n": 0,
-          "max_sample": {
-            "value": -11.03,
-            "time": "07:43",
-            "flipped": false,
-            "bulot": "E0120C049"
-          }
-        },
-        {
-          "date": "2026-12-21",
-          "shift": "오후",
-          "sort_time": "15:00",
-          "testnos": [
-            "692"
-          ],
-          "n": 58,
-          "mean": -1.17,
-          "abs_mean": 5.14,
-          "median_abs": 4.86,
-          "max_abs": 9.15,
-          "count_ge6": 19,
-          "count_ge10": 0,
-          "count_pos": 31,
-          "count_neg": 27,
-          "count_flipped": 0,
-          "sample_n": 4,
-          "max_sample": {
-            "value": -9.15,
-            "time": "04:28",
-            "flipped": false,
-            "bulot": "E0121B188"
-          }
-        },
-        {
-          "date": "2026-12-21",
-          "shift": "야간",
-          "sort_time": "23:00",
-          "testnos": [
-            "692"
-          ],
-          "n": 365,
-          "mean": -1.1,
-          "abs_mean": 4.9,
-          "median_abs": 4.83,
-          "max_abs": 9.96,
-          "count_ge6": 115,
-          "count_ge10": 0,
-          "count_pos": 194,
-          "count_neg": 171,
-          "count_flipped": 0,
-          "sample_n": 0,
-          "max_sample": {
-            "value": -9.96,
-            "time": "00:32",
-            "flipped": false,
-            "bulot": "E0121C063"
-          }
-        },
-        {
-          "date": "2026-12-22",
-          "shift": "오전",
-          "sort_time": "07:00",
-          "testnos": [
-            "692"
-          ],
-          "n": 11,
-          "mean": 1.08,
-          "abs_mean": 3.63,
-          "median_abs": 3.46,
-          "max_abs": 6.13,
-          "count_ge6": 1,
-          "count_ge10": 0,
-          "count_pos": 8,
-          "count_neg": 3,
-          "count_flipped": 0,
-          "sample_n": 0,
-          "max_sample": {
-            "value": -6.13,
-            "time": "12:34",
-            "flipped": false,
-            "bulot": "E0122A002"
-          }
-        }
-      ],
-      "full_summary": {
-        "date": "2026-12-22",
-        "shift": "오전",
-        "n": 11,
-        "abs_mean": 3.63,
-        "mean": 1.08,
-        "ge6": 1,
-        "ge10": 0
-      },
-      "full_error": false,
-      "basis": "후반 상승 기준",
-      "solo": false,
-      "low_streak": 0,
-      "median_seg_last2": 3.75,
-      "median_full_last2": 4.99,
-      "latest_seg": 4.25,
-      "latest_full": 5.14,
-      "form": "후반 상승형",
-      "form_basis": "샘플",
-      "current_status": "이전 규격",
-      "current_spec": "245/40 R18 XLLPS723Y",
-      "operating": false
-    },
-    {
       "machine": "D01",
       "spec": "215/50 R17 RFLKU213W",
       "last_date": "2026-12-20",
@@ -6099,8 +5641,8 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 135,
-      "bbon": 274.8,
-      "drat": 54.8,
+      "bbon": 280.8,
+      "drat": 52.5,
       "detim": "",
       "dstim": ""
     },
@@ -6323,8 +5865,8 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 190,
-      "bbon": 195.6,
-      "drat": 61.2,
+      "bbon": 201.5,
+      "drat": 59.0,
       "detim": "",
       "dstim": ""
     },
@@ -7647,13 +7189,13 @@
         "testnos": [
           "762"
         ],
-        "n": 3,
-        "mean": -4.42,
-        "abs_mean": 4.42,
+        "n": 4,
+        "mean": -4.31,
+        "abs_mean": 4.31,
         "count_ge6": 0,
         "count_ge10": 0,
         "count_pos": 0,
-        "count_neg": 3,
+        "count_neg": 4,
         "count_flipped": 0,
         "alarm": false,
         "recent10": [
@@ -7667,6 +7209,10 @@
           },
           {
             "value": -4.72,
+            "flipped": false
+          },
+          {
+            "value": -4.0,
             "flipped": false
           }
         ],
@@ -7690,6 +7236,13 @@
             "time": "22:41",
             "bulot": "E0626C186",
             "insp": "20261226224145",
+            "flipped": false
+          },
+          {
+            "value": -4.0,
+            "time": "06:44",
+            "bulot": "E0626C185",
+            "insp": "20261227064406",
             "flipped": false
           }
         ],
@@ -7775,7 +7328,7 @@
         "current_spec": "215/55 R17 XLLHS524E",
         "operating": false,
         "pqty": 190,
-        "drat": 61.2,
+        "drat": 59.0,
         "detim": ""
       },
       {
@@ -8192,6 +7745,113 @@
         "operating": false,
         "pqty": 360,
         "drat": 71.5,
+        "detim": ""
+      },
+      {
+        "machine": "E06",
+        "spec": "205/60 R16 04LKR263H",
+        "testnos": [
+          "761"
+        ],
+        "n": 1,
+        "mean": -2.71,
+        "abs_mean": 2.71,
+        "count_ge6": 0,
+        "count_ge10": 0,
+        "count_pos": 0,
+        "count_neg": 1,
+        "count_flipped": 0,
+        "alarm": false,
+        "recent10": [
+          {
+            "value": -2.71,
+            "flipped": false
+          }
+        ],
+        "samples": [
+          {
+            "value": -2.71,
+            "time": "06:39",
+            "bulot": "E0626D139",
+            "insp": "20261227063945",
+            "flipped": false
+          }
+        ],
+        "current_status": "이전 규격",
+        "current_spec": "P205/65R16 SLLKH253E",
+        "operating": false,
+        "pqty": 180,
+        "drat": 96.0,
+        "detim": ""
+      },
+      {
+        "machine": "E10",
+        "spec": "215/50 R17 RFLKU213W",
+        "testnos": [
+          "874"
+        ],
+        "n": 4,
+        "mean": -0.34,
+        "abs_mean": 5.24,
+        "count_ge6": 1,
+        "count_ge10": 0,
+        "count_pos": 2,
+        "count_neg": 2,
+        "count_flipped": 0,
+        "alarm": false,
+        "recent10": [
+          {
+            "value": -4.19,
+            "flipped": false
+          },
+          {
+            "value": -6.96,
+            "flipped": false
+          },
+          {
+            "value": 4.93,
+            "flipped": false
+          },
+          {
+            "value": 4.88,
+            "flipped": false
+          }
+        ],
+        "samples": [
+          {
+            "value": -4.19,
+            "time": "06:23",
+            "bulot": "E1026D085",
+            "insp": "20261227062311",
+            "flipped": false
+          },
+          {
+            "value": -6.96,
+            "time": "06:25",
+            "bulot": "E1026D088",
+            "insp": "20261227062559",
+            "flipped": false
+          },
+          {
+            "value": 4.93,
+            "time": "06:30",
+            "bulot": "E1026D087",
+            "insp": "20261227063029",
+            "flipped": false
+          },
+          {
+            "value": 4.88,
+            "time": "06:33",
+            "bulot": "E1026D086",
+            "insp": "20261227063317",
+            "flipped": false
+          }
+        ],
+        "current_status": "이전 규격",
+        "current_spec": "215/55 R17 XLLHS524E",
+        "operating": false,
+        "pqty": 190,
+        "drat": 59.0,
         "detim": ""
       }
     ]
