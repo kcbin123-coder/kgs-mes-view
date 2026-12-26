@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261226",
-  "generated_at": "2026-12-26 09:05:08",
+  "generated_at": "2026-12-26 10:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 3,
-    "qaas260_bon": 3.0,
-    "dept993_pcrtot": 3.0,
-    "pcr_total_all_parts": 3.0,
+    "qaas260_rows": 4,
+    "qaas260_bon": 4.0,
+    "dept993_pcrtot": 4.0,
+    "pcr_total_all_parts": 4.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "3.0",
+      "pcraa": "4.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "3.0"
+      "pcrtot": "4.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "274",
+      "tbraa": "420",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "2961",
+      "pcraa": "4402",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "274",
-      "pcrtotal": "2961"
+      "tbrtotal": "420",
+      "pcrtotal": "4402"
     }
   ],
   "qaas250_rows": [],
@@ -74,6 +74,18 @@
       "b02sno": "25E11072C",
       "b02sho": "E11",
       "b02rem": "G -12.9",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "0918",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
+      "b02cod": "P10",
+      "a06bna": "DENT",
+      "b02bon": "1",
+      "b02sno": "25D06123C",
+      "b02sho": "D06",
+      "b02rem": "1.0",
       "deptn": "제조3-2파트(G)"
     }
   ]
