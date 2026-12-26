@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261226",
-  "generated_at": "2026-12-26 12:05:07",
+  "generated_at": "2026-12-26 13:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 11,
-    "qaas260_bon": 11.0,
-    "dept993_pcrtot": 11.0,
-    "pcr_total_all_parts": 11.0,
+    "qaas260_rows": 16,
+    "qaas260_bon": 16.0,
+    "dept993_pcrtot": 16.0,
+    "pcr_total_all_parts": 16.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "11.0",
+      "pcraa": "16.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "11.0"
+      "pcrtot": "16.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "686",
+      "tbraa": "818",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "7261",
+      "pcraa": "8631",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "686",
-      "pcrtotal": "7261"
+      "tbrtotal": "818",
+      "pcrtotal": "8631"
     }
   ],
   "qaas250_rows": [],
@@ -86,6 +86,42 @@
       "b02sno": "25E05195D",
       "b02sho": "E05",
       "b02rem": "I/J",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1201",
+      "b02itdsc": "KH 255/35 R19 XLLPS723X",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "25C05008D",
+      "b02sho": "C05",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1201",
+      "b02itdsc": "ZT P215/65R16 SLLKH163E",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "26E05014A",
+      "b02sho": "E05",
+      "b02rem": "I/J 압, 반",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1230",
+      "b02itdsc": "ZT 225/60 R17 04LKL213E",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "25D03093C",
+      "b02sho": "D03",
+      "b02rem": "S/D off center",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -170,6 +206,30 @@
       "b02sno": "25D10069D",
       "b02sho": "D10",
       "b02rem": "(E) S/T:1452",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1301",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
+      "b02cod": "P10",
+      "a06bna": "DENT",
+      "b02bon": "1",
+      "b02sno": "25D06124C",
+      "b02sho": "D06",
+      "b02rem": "1.1",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1303",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
+      "b02cod": "P09",
+      "a06bna": "BULGE",
+      "b02bon": "1",
+      "b02sno": "25D06049C",
+      "b02sho": "D06",
+      "b02rem": "1.0",
       "deptn": "제조3-2파트(G)"
     }
   ]
