@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261226",
-  "generated_at": "2026-12-26 10:05:08",
+  "generated_at": "2026-12-26 11:05:17",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 4,
-    "qaas260_bon": 4.0,
-    "dept993_pcrtot": 4.0,
-    "pcr_total_all_parts": 4.0,
+    "qaas260_rows": 10,
+    "qaas260_bon": 10.0,
+    "dept993_pcrtot": 10.0,
+    "pcr_total_all_parts": 10.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "4.0",
+      "pcraa": "10.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "4.0"
+      "pcrtot": "10.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "420",
+      "tbraa": "550",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "4402",
+      "pcraa": "5860",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "420",
-      "pcrtotal": "4402"
+      "tbrtotal": "550",
+      "pcrtotal": "5860"
     }
   ],
   "qaas250_rows": [],
@@ -50,6 +50,30 @@
       "b02sno": "25E01080D",
       "b02sho": "E01",
       "b02rem": "OPEN 압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1007",
+      "b02itdsc": "KH 175/65 R14 XLLKH27AT",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "XXXXXXXXX",
+      "b02sho": "D04",
+      "b02rem": "바코드 위치불",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1029",
+      "b02itdsc": "ZT P225/60R18 SLLKH163E",
+      "b02cod": "S09",
+      "a06bna": "SIDE JOINT (OPEN/CRACK)",
+      "b02bon": "1",
+      "b02sno": "25E01081D",
+      "b02sho": "E01",
+      "b02rem": "open  압",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -86,6 +110,54 @@
       "b02sno": "25D06123C",
       "b02sho": "D06",
       "b02rem": "1.0",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1047",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
+      "b02cod": "P09",
+      "a06bna": "BULGE",
+      "b02bon": "1",
+      "b02sno": "25D06089C",
+      "b02sho": "D06",
+      "b02rem": "0.9",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1045",
+      "b02itdsc": "ZT P205/65R16 SLLKH253E",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "24E06027B",
+      "b02sho": "E06",
+      "b02rem": "(E) U:66",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1046",
+      "b02itdsc": "KH 235/50 R19 XLLPS723L",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "25C04261C",
+      "b02sho": "C04",
+      "b02rem": "(E) S/T:1744",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1049",
+      "b02itdsc": "KH 185/65 R15 04LES31VH",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "25D10069D",
+      "b02sho": "D10",
+      "b02rem": "(E) S/T:1452",
       "deptn": "제조3-2파트(G)"
     }
   ]
