@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 04:56:03",
+  "generated_at": "2026-12-27 05:16:03",
   "threshold": 5.0,
   "source": "QABB480W(4Tire) + QTAT1K0W 샘플 본 CON · 제조3-2 25대",
   "alerts": [
@@ -819,7 +819,26 @@
       "shift_code": "3",
       "input_by": null,
       "input_at": null
+    },
+    {
+      "id": "D0526A159|20261227050151|U05",
+      "machine": "D05",
+      "spec": "215/65 R16 04LKH353H",
+      "value": -8.09,
+      "direction": "(-CON)",
+      "flipped": false,
+      "bulot": "D0526A159",
+      "forming_date": "2026-12-26",
+      "forming_shift": "오전",
+      "forming_team": "A조",
+      "insp_dt": "2026-12-27 05:01:51",
+      "forming_dt": "2026-12-26 13:10:15",
+      "testno": "762",
+      "budate": "20261226",
+      "shift_code": "1",
+      "input_by": null,
+      "input_at": null
     }
   ],
-  "latest_alert_id": "E0126D099|20261227034013|U09"
+  "latest_alert_id": "D0526A159|20261227050151|U05"
 }
