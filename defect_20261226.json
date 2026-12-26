@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261226",
-  "generated_at": "2026-12-26 18:05:11",
+  "generated_at": "2026-12-26 19:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 29,
-    "qaas260_bon": 29.0,
-    "dept993_pcrtot": 29.0,
-    "pcr_total_all_parts": 29.0,
+    "qaas260_rows": 32,
+    "qaas260_bon": 32.0,
+    "dept993_pcrtot": 32.0,
+    "pcr_total_all_parts": 32.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "20.0",
-      "pcrbb": "9.0",
+      "pcrbb": "12.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "29.0"
+      "pcrtot": "32.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1089",
-      "tbrbb": "362",
+      "tbrbb": "474",
       "tbrcc": "0",
       "pcraa": "11188",
-      "pcrbb": "3962",
+      "pcrbb": "5322",
       "pcrcc": "0",
-      "tbrtotal": "1451",
-      "pcrtotal": "15150"
+      "tbrtotal": "1563",
+      "pcrtotal": "16510"
     }
   ],
   "qaas250_rows": [],
@@ -170,6 +170,18 @@
       "b02sno": "26E05107A",
       "b02sho": "E05",
       "b02rem": "I/J,압,반.",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1802",
+      "b02itdsc": "KH 235/45 R19 XLLPS71H7",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "25C05206D",
+      "b02sho": "C05",
+      "b02rem": "반",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -386,6 +398,30 @@
       "b02sno": "25C02158C",
       "b02sho": "C02",
       "b02rem": "E S/T1605",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1823",
+      "b02itdsc": "KH 205/55 R16 04LHS52V3",
+      "b02cod": "P10",
+      "a06bna": "DENT",
+      "b02bon": "1",
+      "b02sno": "26D07170A",
+      "b02sho": "D07",
+      "b02rem": "1.14",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261226",
+      "b02tim": "1822",
+      "b02itdsc": "KH 225/55 R17 XLLPS723Y",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "25E10049D",
+      "b02sho": "E10",
+      "b02rem": "E L62,9",
       "deptn": "제조3-2파트(G)"
     }
   ]
