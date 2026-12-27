@@ -1,9 +1,9 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27 22:26:38",
+  "generated_at": "2026-12-27 22:36:30",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 8142,
+    "tires": 8143,
     "tests": 2102,
     "flagged": 11,
     "candidates": 23,
@@ -6591,9 +6591,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 310,
-      "bbon": 417.0,
+      "bbon": 420.0,
       "drat": 95.0,
-      "detim": "22:26",
+      "detim": "22:28",
       "dstim": "15:01"
     },
     {
@@ -6619,8 +6619,8 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 320,
-      "bbon": 408.7,
-      "drat": 83.6,
+      "bbon": 410.7,
+      "drat": 82.9,
       "detim": "22:22",
       "dstim": "15:00"
     },
@@ -6633,9 +6633,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 320,
-      "bbon": 386.3,
+      "bbon": 389.3,
       "drat": 79.0,
-      "detim": "22:23",
+      "detim": "22:28",
       "dstim": "15:00"
     },
     {
@@ -6647,9 +6647,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 215,
-      "bbon": 200.5,
+      "bbon": 203.5,
       "drat": 81.0,
-      "detim": "22:25",
+      "detim": "22:30",
       "dstim": "15:09"
     },
     {
@@ -6689,8 +6689,8 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 135,
-      "bbon": 235.2,
-      "drat": 43.6,
+      "bbon": 240.0,
+      "drat": 41.7,
       "detim": "18:54",
       "dstim": "15:03"
     },
@@ -6773,8 +6773,8 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 132,
-      "bbon": 237.2,
-      "drat": 42.7,
+      "bbon": 242.1,
+      "drat": 40.8,
       "detim": "18:52",
       "dstim": "15:01"
     },
@@ -6801,9 +6801,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 410,
-      "bbon": 401.2,
-      "drat": 83.3,
-      "detim": "22:16",
+      "bbon": 405.2,
+      "drat": 80.0,
+      "detim": "22:35",
       "dstim": "15:00"
     },
     {
@@ -6829,9 +6829,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 210,
-      "bbon": 176.1,
+      "bbon": 178.1,
       "drat": 75.4,
-      "detim": "22:24",
+      "detim": "22:30",
       "dstim": "15:02"
     },
     {
@@ -6871,9 +6871,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 230,
-      "bbon": 237.0,
+      "bbon": 239.0,
       "drat": 92.9,
-      "detim": "22:25",
+      "detim": "22:31",
       "dstim": "15:02"
     },
     {
@@ -6899,9 +6899,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 180,
-      "bbon": 208.3,
+      "bbon": 213.3,
       "drat": 77.0,
-      "detim": "22:26",
+      "detim": "22:33",
       "dstim": "15:00"
     },
     {
@@ -6913,9 +6913,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 180,
-      "bbon": 185.6,
+      "bbon": 189.6,
       "drat": 80.8,
-      "detim": "22:24",
+      "detim": "22:34",
       "dstim": "15:06"
     },
     {
@@ -7007,7 +7007,7 @@
         "operating": true,
         "pqty": 310,
         "drat": 95.0,
-        "detim": "22:26"
+        "detim": "22:28"
       },
       {
         "machine": "C05",
@@ -7077,7 +7077,7 @@
         "operating": true,
         "pqty": 320,
         "drat": 79.0,
-        "detim": "22:23"
+        "detim": "22:28"
       },
       {
         "machine": "D03",
@@ -7508,7 +7508,7 @@
         "operating": true,
         "pqty": 215,
         "drat": 81.0,
-        "detim": "22:25"
+        "detim": "22:30"
       },
       {
         "machine": "D03",
@@ -7516,18 +7516,22 @@
         "testnos": [
           "772"
         ],
-        "n": 1,
-        "mean": 1.48,
-        "abs_mean": 1.48,
+        "n": 2,
+        "mean": 0.87,
+        "abs_mean": 0.87,
         "count_ge6": 0,
         "count_ge10": 0,
-        "count_pos": 1,
+        "count_pos": 2,
         "count_neg": 0,
         "count_flipped": 0,
         "alarm": false,
         "recent10": [
           {
             "value": 1.48,
+            "flipped": false
+          },
+          {
+            "value": 0.26,
             "flipped": false
           }
         ],
@@ -7537,6 +7541,13 @@
             "time": "22:19",
             "bulot": "D0327C154",
             "insp": "20261227221916",
+            "flipped": false
+          },
+          {
+            "value": 0.26,
+            "time": "22:33",
+            "bulot": "D0327C153",
+            "insp": "20261227223325",
             "flipped": false
           }
         ],
@@ -7725,8 +7736,8 @@
         "current_spec": "215/55 R17 04LTA31H3",
         "operating": true,
         "pqty": 410,
-        "drat": 83.3,
-        "detim": "22:16"
+        "drat": 80.0,
+        "detim": "22:35"
       },
       {
         "machine": "E01",
@@ -7900,7 +7911,7 @@
         "operating": true,
         "pqty": 180,
         "drat": 77.0,
-        "detim": "22:26"
+        "detim": "22:33"
       }
     ],
     "야간": []
