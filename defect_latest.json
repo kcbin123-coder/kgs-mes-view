@@ -1,10 +1,10 @@
 {
   "kind": "defect_3-2",
   "date": "20261227",
-  "generated_at": "2026-12-27 13:05:10",
+  "generated_at": "2026-12-27 14:05:11",
   "summary": {
     "qaas560_rows": 1,
-    "qaas250_rows": 0,
+    "qaas250_rows": 1,
     "qaas260_rows": 11,
     "qaas260_bon": 11.0,
     "dept993_pcrtot": 11.0,
@@ -28,30 +28,28 @@
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "630",
+      "tbraa": "762",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "8395",
+      "pcraa": "9788",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "630",
-      "pcrtotal": "8395"
+      "tbrtotal": "762",
+      "pcrtotal": "9788"
     }
   ],
-  "qaas250_rows": [],
-  "qaas260_rows": [
+  "qaas250_rows": [
     {
-      "b02day": "20261227",
-      "b02tim": "0730",
-      "b02itdsc": "ZT P225/60R18 SLLKH163E",
-      "b02cod": "B11",
-      "a06bna": "BEAD BASE AIR",
-      "b02bon": "1",
-      "b02sno": "25E01130C",
-      "b02sho": "E01",
       "b02rem": "압",
-      "deptn": "제조3-2파트(G)"
-    },
+      "itdsc": "ZT P225/60R18 SLLKH163E",
+      "itbcd": "5929",
+      "itchk": "",
+      "bfrcod": "B11",
+      "bfrsno": "25E01130C",
+      "b02day": "20261227"
+    }
+  ],
+  "qaas260_rows": [
     {
       "b02day": "20261227",
       "b02tim": "0751",
@@ -170,6 +168,18 @@
       "b02sno": "26D04249C",
       "b02sho": "D04",
       "b02rem": "-16.9",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261227",
+      "b02tim": "1342",
+      "b02itdsc": "KH 235/55 R19 04LHP71A7",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "19C05323A",
+      "b02sho": "C05",
+      "b02rem": "G-13.1",
       "deptn": "제조3-2파트(G)"
     }
   ]
