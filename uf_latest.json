@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27 15:06:11",
+  "generated_at": "2026-12-27 16:05:55",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) · 제조3-2 25대",
   "machines_32": [
     "C02",
@@ -232,25 +232,25 @@
       "spec": "205/50 R16 04LMU11",
       "metric": "LFV",
       "n": 63,
-      "recent": 5.63,
+      "recent": 5.25,
       "baseline": 2.92,
-      "pct": 93.1,
-      "spike_pct": 154.8,
-      "exceed_recent": 18.2,
+      "pct": 79.9,
+      "spike_pct": 115.3,
+      "exceed_recent": 16.7,
       "exceed_base": 0.0,
-      "exceed_rise_pp": 18.2,
+      "exceed_rise_pp": 16.7,
       "show": true,
       "form": "급격 악화",
       "form_detail": "2026-12-25부터",
-      "slope_per10_pct": -3.1,
+      "slope_per10_pct": -3.7,
       "mk_significant": false,
       "ewma_ucl": 3.4,
       "improving": false,
       "dispersion": {
         "kind": "테스트 간 편차",
         "base": 0.48,
-        "recent": 2.54,
-        "ratio": 5.2
+        "recent": 2.19,
+        "ratio": 4.5
       },
       "series": [
         {
@@ -431,7 +431,7 @@
           "date": "2026-12-27",
           "time": "07:00",
           "shift": "오전",
-          "value": 7.43
+          "value": 6.28
         }
       ],
       "daily": [
@@ -473,7 +473,7 @@
         },
         {
           "date": "2026-12-27",
-          "value": 7.43
+          "value": 6.28
         }
       ],
       "shift_daily": [
@@ -495,7 +495,7 @@
         {
           "date": "2026-12-27",
           "shift": "오전",
-          "value": 7.43
+          "value": 6.28
         }
       ],
       "last10": [
@@ -508,7 +508,7 @@
         3.0,
         6.74,
         2.73,
-        7.43
+        6.28
       ],
       "last10_dates": [
         "2026-12-19",
@@ -536,16 +536,16 @@
       "spec": "205/50 R16 04LMU11",
       "metric": "RFV",
       "n": 63,
-      "recent": 21.23,
+      "recent": 18.8,
       "baseline": 6.33,
-      "pct": 235.3,
-      "spike_pct": 474.9,
-      "exceed_recent": 18.2,
+      "pct": 196.9,
+      "spike_pct": 359.7,
+      "exceed_recent": 16.7,
       "exceed_base": 1.3,
-      "exceed_rise_pp": 16.9,
+      "exceed_rise_pp": 15.4,
       "show": true,
       "form": "급격 악화",
-      "form_detail": "2026-12-26부터",
+      "form_detail": "2026-12-25부터",
       "slope_per10_pct": 18.0,
       "mk_significant": false,
       "ewma_ucl": 7.7,
@@ -553,8 +553,8 @@
       "dispersion": {
         "kind": "테스트 간 편차",
         "base": 1.37,
-        "recent": 14.41,
-        "ratio": 10.5
+        "recent": 10.72,
+        "ratio": 7.8
       },
       "series": [
         {
@@ -735,7 +735,7 @@
           "date": "2026-12-27",
           "time": "07:00",
           "shift": "오전",
-          "value": 36.4
+          "value": 29.11
         }
       ],
       "daily": [
@@ -777,7 +777,7 @@
         },
         {
           "date": "2026-12-27",
-          "value": 36.4
+          "value": 29.11
         }
       ],
       "shift_daily": [
@@ -799,7 +799,7 @@
         {
           "date": "2026-12-27",
           "shift": "오전",
-          "value": 36.4
+          "value": 29.11
         }
       ],
       "last10": [
@@ -812,7 +812,7 @@
         5.38,
         19.57,
         7.72,
-        36.4
+        29.11
       ],
       "last10_dates": [
         "2026-12-19",
@@ -828,7 +828,7 @@
       ],
       "last_date": "2026-12-27",
       "first_date": "2026-10-18",
-      "changepoint_date": "2026-12-26"
+      "changepoint_date": "2026-12-25"
     },
     {
       "key": [
@@ -20151,25 +20151,25 @@
       "spec": "",
       "metric": "LFV",
       "n": 133,
-      "recent": 5.63,
+      "recent": 5.25,
       "baseline": 2.88,
-      "pct": 95.5,
-      "spike_pct": 158.0,
-      "exceed_recent": 18.2,
+      "pct": 82.2,
+      "spike_pct": 117.9,
+      "exceed_recent": 16.7,
       "exceed_base": 0.0,
-      "exceed_rise_pp": 18.2,
+      "exceed_rise_pp": 16.7,
       "show": true,
       "form": "급격 악화",
       "form_detail": "2026-12-25부터",
-      "slope_per10_pct": 1.6,
+      "slope_per10_pct": 0.8,
       "mk_significant": false,
       "ewma_ucl": 3.31,
       "improving": false,
       "dispersion": {
         "kind": "테스트 간 편차",
         "base": 0.43,
-        "recent": 2.54,
-        "ratio": 5.9
+        "recent": 2.19,
+        "ratio": 5.1
       },
       "series": [
         {
@@ -20350,7 +20350,7 @@
           "date": "2026-12-27",
           "time": "07:00",
           "shift": "오전",
-          "value": 7.43
+          "value": 6.28
         }
       ],
       "daily": [
@@ -20392,7 +20392,7 @@
         },
         {
           "date": "2026-12-27",
-          "value": 7.43
+          "value": 6.28
         }
       ],
       "shift_daily": [
@@ -20414,7 +20414,7 @@
         {
           "date": "2026-12-27",
           "shift": "오전",
-          "value": 7.43
+          "value": 6.28
         }
       ],
       "last10": [
@@ -20427,7 +20427,7 @@
         3.0,
         6.74,
         2.73,
-        7.43
+        6.28
       ],
       "last10_dates": [
         "2026-12-21",
@@ -20456,16 +20456,16 @@
       "spec": "",
       "metric": "RFV",
       "n": 133,
-      "recent": 21.23,
+      "recent": 18.8,
       "baseline": 5.88,
-      "pct": 261.1,
-      "spike_pct": 519.1,
-      "exceed_recent": 18.2,
+      "pct": 219.8,
+      "spike_pct": 395.1,
+      "exceed_recent": 16.7,
       "exceed_base": 6.7,
-      "exceed_rise_pp": 11.5,
+      "exceed_rise_pp": 10.0,
       "show": true,
       "form": "급격 악화",
-      "form_detail": "2026-12-26부터",
+      "form_detail": "2026-12-25부터",
       "slope_per10_pct": 18.9,
       "mk_significant": false,
       "ewma_ucl": 7.27,
@@ -20473,8 +20473,8 @@
       "dispersion": {
         "kind": "테스트 간 편차",
         "base": 1.39,
-        "recent": 14.41,
-        "ratio": 10.4
+        "recent": 10.72,
+        "ratio": 7.7
       },
       "series": [
         {
@@ -20655,7 +20655,7 @@
           "date": "2026-12-27",
           "time": "07:00",
           "shift": "오전",
-          "value": 36.4
+          "value": 29.11
         }
       ],
       "daily": [
@@ -20697,7 +20697,7 @@
         },
         {
           "date": "2026-12-27",
-          "value": 36.4
+          "value": 29.11
         }
       ],
       "shift_daily": [
@@ -20719,7 +20719,7 @@
         {
           "date": "2026-12-27",
           "shift": "오전",
-          "value": 36.4
+          "value": 29.11
         }
       ],
       "last10": [
@@ -20732,7 +20732,7 @@
         5.38,
         19.57,
         7.72,
-        36.4
+        29.11
       ],
       "last10_dates": [
         "2026-12-21",
@@ -20748,7 +20748,7 @@
       ],
       "last_date": "2026-12-27",
       "first_date": "2026-10-18",
-      "changepoint_date": "2026-12-26",
+      "changepoint_date": "2026-12-25",
       "main_spec": "205/50 R16 04LMU11"
     },
     {
@@ -30521,25 +30521,25 @@
       "spec": "205/50 R16 04LMU11",
       "metric": "LFV",
       "n": 109,
-      "recent": 5.63,
+      "recent": 5.25,
       "baseline": 2.86,
-      "pct": 96.8,
-      "spike_pct": 159.6,
-      "exceed_recent": 18.2,
+      "pct": 83.3,
+      "spike_pct": 119.3,
+      "exceed_recent": 16.7,
       "exceed_base": 0.0,
-      "exceed_rise_pp": 18.2,
+      "exceed_rise_pp": 16.7,
       "show": true,
       "form": "급격 악화",
       "form_detail": "2026-12-25부터",
-      "slope_per10_pct": 10.5,
+      "slope_per10_pct": 9.7,
       "mk_significant": false,
       "ewma_ucl": 3.33,
       "improving": false,
       "dispersion": {
         "kind": "테스트 간 편차",
         "base": 0.47,
-        "recent": 2.54,
-        "ratio": 5.4
+        "recent": 2.19,
+        "ratio": 4.7
       },
       "series": [
         {
@@ -30720,7 +30720,7 @@
           "date": "2026-12-27",
           "time": "07:00",
           "shift": "오전",
-          "value": 7.43
+          "value": 6.28
         }
       ],
       "daily": [
@@ -30762,7 +30762,7 @@
         },
         {
           "date": "2026-12-27",
-          "value": 7.43
+          "value": 6.28
         }
       ],
       "shift_daily": [
@@ -30784,7 +30784,7 @@
         {
           "date": "2026-12-27",
           "shift": "오전",
-          "value": 7.43
+          "value": 6.28
         }
       ],
       "last10": [
@@ -30797,7 +30797,7 @@
         3.0,
         6.74,
         2.73,
-        7.43
+        6.28
       ],
       "last10_dates": [
         "2026-12-21",
@@ -30825,25 +30825,25 @@
           "spec": "205/50 R16 04LMU11",
           "metric": "LFV",
           "n": 63,
-          "recent": 5.63,
+          "recent": 5.25,
           "baseline": 2.92,
-          "pct": 93.1,
-          "spike_pct": 154.8,
-          "exceed_recent": 18.2,
+          "pct": 79.9,
+          "spike_pct": 115.3,
+          "exceed_recent": 16.7,
           "exceed_base": 0.0,
-          "exceed_rise_pp": 18.2,
+          "exceed_rise_pp": 16.7,
           "show": true,
           "form": "급격 악화",
           "form_detail": "2026-12-25부터",
-          "slope_per10_pct": -3.1,
+          "slope_per10_pct": -3.7,
           "mk_significant": false,
           "ewma_ucl": 3.4,
           "improving": false,
           "dispersion": {
             "kind": "테스트 간 편차",
             "base": 0.48,
-            "recent": 2.54,
-            "ratio": 5.2
+            "recent": 2.19,
+            "ratio": 4.5
           },
           "series": [
             {
@@ -31024,7 +31024,7 @@
               "date": "2026-12-27",
               "time": "07:00",
               "shift": "오전",
-              "value": 7.43
+              "value": 6.28
             }
           ],
           "daily": [
@@ -31066,7 +31066,7 @@
             },
             {
               "date": "2026-12-27",
-              "value": 7.43
+              "value": 6.28
             }
           ],
           "shift_daily": [
@@ -31088,7 +31088,7 @@
             {
               "date": "2026-12-27",
               "shift": "오전",
-              "value": 7.43
+              "value": 6.28
             }
           ],
           "last10": [
@@ -31101,7 +31101,7 @@
             3.0,
             6.74,
             2.73,
-            7.43
+            6.28
           ],
           "last10_dates": [
             "2026-12-19",
@@ -31534,16 +31534,16 @@
       "spec": "205/50 R16 04LMU11",
       "metric": "RFV",
       "n": 109,
-      "recent": 21.23,
+      "recent": 18.8,
       "baseline": 6.08,
-      "pct": 249.5,
-      "spike_pct": 499.2,
-      "exceed_recent": 18.2,
+      "pct": 209.5,
+      "spike_pct": 379.2,
+      "exceed_recent": 16.7,
       "exceed_base": 1.3,
-      "exceed_rise_pp": 16.9,
+      "exceed_rise_pp": 15.4,
       "show": true,
       "form": "급격 악화",
-      "form_detail": "2026-12-26부터",
+      "form_detail": "2026-12-25부터",
       "slope_per10_pct": 15.7,
       "mk_significant": false,
       "ewma_ucl": 7.44,
@@ -31551,8 +31551,8 @@
       "dispersion": {
         "kind": "테스트 간 편차",
         "base": 1.37,
-        "recent": 14.41,
-        "ratio": 10.5
+        "recent": 10.72,
+        "ratio": 7.8
       },
       "series": [
         {
@@ -31733,7 +31733,7 @@
           "date": "2026-12-27",
           "time": "07:00",
           "shift": "오전",
-          "value": 36.4
+          "value": 29.11
         }
       ],
       "daily": [
@@ -31775,7 +31775,7 @@
         },
         {
           "date": "2026-12-27",
-          "value": 36.4
+          "value": 29.11
         }
       ],
       "shift_daily": [
@@ -31797,7 +31797,7 @@
         {
           "date": "2026-12-27",
           "shift": "오전",
-          "value": 36.4
+          "value": 29.11
         }
       ],
       "last10": [
@@ -31810,7 +31810,7 @@
         5.38,
         19.57,
         7.72,
-        36.4
+        29.11
       ],
       "last10_dates": [
         "2026-12-21",
@@ -31826,7 +31826,7 @@
       ],
       "last_date": "2026-12-27",
       "first_date": "2026-10-18",
-      "changepoint_date": "2026-12-26",
+      "changepoint_date": "2026-12-25",
       "per_machine": [
         {
           "key": [
@@ -31838,16 +31838,16 @@
           "spec": "205/50 R16 04LMU11",
           "metric": "RFV",
           "n": 63,
-          "recent": 21.23,
+          "recent": 18.8,
           "baseline": 6.33,
-          "pct": 235.3,
-          "spike_pct": 474.9,
-          "exceed_recent": 18.2,
+          "pct": 196.9,
+          "spike_pct": 359.7,
+          "exceed_recent": 16.7,
           "exceed_base": 1.3,
-          "exceed_rise_pp": 16.9,
+          "exceed_rise_pp": 15.4,
           "show": true,
           "form": "급격 악화",
-          "form_detail": "2026-12-26부터",
+          "form_detail": "2026-12-25부터",
           "slope_per10_pct": 18.0,
           "mk_significant": false,
           "ewma_ucl": 7.7,
@@ -31855,8 +31855,8 @@
           "dispersion": {
             "kind": "테스트 간 편차",
             "base": 1.37,
-            "recent": 14.41,
-            "ratio": 10.5
+            "recent": 10.72,
+            "ratio": 7.8
           },
           "series": [
             {
@@ -32037,7 +32037,7 @@
               "date": "2026-12-27",
               "time": "07:00",
               "shift": "오전",
-              "value": 36.4
+              "value": 29.11
             }
           ],
           "daily": [
@@ -32079,7 +32079,7 @@
             },
             {
               "date": "2026-12-27",
-              "value": 36.4
+              "value": 29.11
             }
           ],
           "shift_daily": [
@@ -32101,7 +32101,7 @@
             {
               "date": "2026-12-27",
               "shift": "오전",
-              "value": 36.4
+              "value": 29.11
             }
           ],
           "last10": [
@@ -32114,7 +32114,7 @@
             5.38,
             19.57,
             7.72,
-            36.4
+            29.11
           ],
           "last10_dates": [
             "2026-12-19",
@@ -32130,7 +32130,7 @@
           ],
           "last_date": "2026-12-27",
           "first_date": "2026-10-18",
-          "changepoint_date": "2026-12-26"
+          "changepoint_date": "2026-12-25"
         },
         {
           "key": [
@@ -62239,25 +62239,25 @@
       "spec": "205/50 R16 04LMU11",
       "metric": "LFV",
       "n": 63,
-      "recent": 5.63,
+      "recent": 5.25,
       "baseline": 2.92,
-      "pct": 93.1,
-      "spike_pct": 154.8,
-      "exceed_recent": 18.2,
+      "pct": 79.9,
+      "spike_pct": 115.3,
+      "exceed_recent": 16.7,
       "exceed_base": 0.0,
-      "exceed_rise_pp": 18.2,
+      "exceed_rise_pp": 16.7,
       "show": true,
       "form": "급격 악화",
       "form_detail": "2026-12-25부터",
-      "slope_per10_pct": -3.1,
+      "slope_per10_pct": -3.7,
       "mk_significant": false,
       "ewma_ucl": 3.4,
       "improving": false,
       "dispersion": {
         "kind": "테스트 간 편차",
         "base": 0.48,
-        "recent": 2.54,
-        "ratio": 5.2
+        "recent": 2.19,
+        "ratio": 4.5
       },
       "series": [
         {
@@ -62438,7 +62438,7 @@
           "date": "2026-12-27",
           "time": "07:00",
           "shift": "오전",
-          "value": 7.43
+          "value": 6.28
         }
       ],
       "daily": [
@@ -62480,7 +62480,7 @@
         },
         {
           "date": "2026-12-27",
-          "value": 7.43
+          "value": 6.28
         }
       ],
       "shift_daily": [
@@ -62502,7 +62502,7 @@
         {
           "date": "2026-12-27",
           "shift": "오전",
-          "value": 7.43
+          "value": 6.28
         }
       ],
       "last10": [
@@ -62515,7 +62515,7 @@
         3.0,
         6.74,
         2.73,
-        7.43
+        6.28
       ],
       "last10_dates": [
         "2026-12-19",
@@ -62543,16 +62543,16 @@
       "spec": "205/50 R16 04LMU11",
       "metric": "RFV",
       "n": 63,
-      "recent": 21.23,
+      "recent": 18.8,
       "baseline": 6.33,
-      "pct": 235.3,
-      "spike_pct": 474.9,
-      "exceed_recent": 18.2,
+      "pct": 196.9,
+      "spike_pct": 359.7,
+      "exceed_recent": 16.7,
       "exceed_base": 1.3,
-      "exceed_rise_pp": 16.9,
+      "exceed_rise_pp": 15.4,
       "show": true,
       "form": "급격 악화",
-      "form_detail": "2026-12-26부터",
+      "form_detail": "2026-12-25부터",
       "slope_per10_pct": 18.0,
       "mk_significant": false,
       "ewma_ucl": 7.7,
@@ -62560,8 +62560,8 @@
       "dispersion": {
         "kind": "테스트 간 편차",
         "base": 1.37,
-        "recent": 14.41,
-        "ratio": 10.5
+        "recent": 10.72,
+        "ratio": 7.8
       },
       "series": [
         {
@@ -62742,7 +62742,7 @@
           "date": "2026-12-27",
           "time": "07:00",
           "shift": "오전",
-          "value": 36.4
+          "value": 29.11
         }
       ],
       "daily": [
@@ -62784,7 +62784,7 @@
         },
         {
           "date": "2026-12-27",
-          "value": 36.4
+          "value": 29.11
         }
       ],
       "shift_daily": [
@@ -62806,7 +62806,7 @@
         {
           "date": "2026-12-27",
           "shift": "오전",
-          "value": 36.4
+          "value": 29.11
         }
       ],
       "last10": [
@@ -62819,7 +62819,7 @@
         5.38,
         19.57,
         7.72,
-        36.4
+        29.11
       ],
       "last10_dates": [
         "2026-12-19",
@@ -62835,7 +62835,7 @@
       ],
       "last_date": "2026-12-27",
       "first_date": "2026-10-18",
-      "changepoint_date": "2026-12-26"
+      "changepoint_date": "2026-12-25"
     },
     {
       "key": [
@@ -71743,22 +71743,22 @@
       "metric": "LFV",
       "spec": "205/50 R16 04LMU11",
       "machine": "E08",
-      "recent": 5.63,
+      "recent": 5.25,
       "baseline": 2.92,
-      "pct": 93.1,
+      "pct": 79.9,
       "last_date": "2026-12-27",
-      "exceed_recent": 18.2,
+      "exceed_recent": 16.7,
       "exceed_base": 0.0
     },
     {
       "metric": "RFV",
       "spec": "205/50 R16 04LMU11",
       "machine": "E08",
-      "recent": 21.23,
+      "recent": 18.8,
       "baseline": 6.33,
-      "pct": 235.3,
+      "pct": 196.9,
       "last_date": "2026-12-27",
-      "exceed_recent": 18.2,
+      "exceed_recent": 16.7,
       "exceed_base": 1.3
     },
     {

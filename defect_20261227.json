@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261227",
-  "generated_at": "2026-12-27 15:05:09",
+  "generated_at": "2026-12-27 16:05:07",
   "summary": {
     "qaas560_rows": 1,
-    "qaas250_rows": 1,
-    "qaas260_rows": 13,
-    "qaas260_bon": 13.0,
-    "dept993_pcrtot": 13.0,
-    "pcr_total_all_parts": 13.0,
+    "qaas250_rows": 10,
+    "qaas260_rows": 7,
+    "qaas260_bon": 7.0,
+    "dept993_pcrtot": 8.0,
+    "pcr_total_all_parts": 8.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "13.0",
-      "pcrbb": "0.0",
+      "pcraa": "5.0",
+      "pcrbb": "3.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "13.0"
+      "pcrtot": "8.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "866",
-      "tbrbb": "12",
+      "tbrbb": "122",
       "tbrcc": "0",
       "pcraa": "11060",
-      "pcrbb": "128",
+      "pcrbb": "1441",
       "pcrcc": "0",
-      "tbrtotal": "878",
-      "pcrtotal": "11188"
+      "tbrtotal": "988",
+      "pcrtotal": "12501"
     }
   ],
   "qaas250_rows": [
@@ -46,6 +46,87 @@
       "itchk": "",
       "bfrcod": "B11",
       "bfrsno": "25E01130C",
+      "b02day": "20261227"
+    },
+    {
+      "b02rem": "I/J, 반",
+      "itdsc": "ZT P215/65R16 SLLKH163E",
+      "itbcd": "7081",
+      "itchk": "",
+      "bfrcod": "I07",
+      "bfrsno": "26E05129A",
+      "b02day": "20261227"
+    },
+    {
+      "b02rem": "I/J, 압",
+      "itdsc": "ZT P215/65R16 SLLKH163E",
+      "itbcd": "7081",
+      "itchk": "",
+      "bfrcod": "I07",
+      "bfrsno": "26E05142A",
+      "b02day": "20261227"
+    },
+    {
+      "b02rem": "N 1.67",
+      "itdsc": "KH 205/65 R16 04LTA31H6",
+      "itbcd": "6674",
+      "itchk": "",
+      "bfrcod": "P08",
+      "bfrsno": "26E07070D",
+      "b02day": "20261227"
+    },
+    {
+      "b02rem": "(E) U:60.8",
+      "itdsc": "KH 215/60 R16 XLLHA327J",
+      "itbcd": "6629",
+      "itchk": "",
+      "bfrcod": "P06",
+      "bfrsno": "26E06158C",
+      "b02day": "20261227"
+    },
+    {
+      "b02rem": "G 15.4",
+      "itdsc": "KH 235/55 R19 04LHP71A7",
+      "itbcd": "6446",
+      "itchk": "",
+      "bfrcod": "P05",
+      "bfrsno": "19C05331A",
+      "b02day": "20261227"
+    },
+    {
+      "b02rem": "N:17.4",
+      "itdsc": "KH 215/60 R16 XLLHA327J",
+      "itbcd": "6629",
+      "itchk": "",
+      "bfrcod": "P01",
+      "bfrsno": "25E06012D",
+      "b02day": "20261227"
+    },
+    {
+      "b02rem": "N 1.63",
+      "itdsc": "KH 205/65 R16 04LTA31H6",
+      "itbcd": "6674",
+      "itchk": "",
+      "bfrcod": "P08",
+      "bfrsno": "26E07076C",
+      "b02day": "20261227"
+    },
+    {
+      "b02rem": "G-13.1",
+      "itdsc": "KH 235/55 R19 04LHP71A7",
+      "itbcd": "6446",
+      "itchk": "",
+      "bfrcod": "P05",
+      "bfrsno": "19C05323A",
+      "b02day": "20261227"
+    },
+    {
+      "b02rem": "(E) L:72",
+      "itdsc": "KH 215/60 R16 XLLHA327J",
+      "itbcd": "6629",
+      "itchk": "",
+      "bfrcod": "P06",
+      "bfrsno": "26E06043A",
       "b02day": "20261227"
     }
   ],
@@ -76,18 +157,6 @@
     },
     {
       "b02day": "20261227",
-      "b02tim": "1203",
-      "b02itdsc": "ZT P215/65R16 SLLKH163E",
-      "b02cod": "I07",
-      "a06bna": "INNER AIR",
-      "b02bon": "1",
-      "b02sno": "26E05129A",
-      "b02sho": "E05",
-      "b02rem": "I/J, 반",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261227",
       "b02tim": "1246",
       "b02itdsc": "KH 255/35 R19 XLLPS723X",
       "b02cod": "E26",
@@ -96,78 +165,6 @@
       "b02sno": "22C04238C",
       "b02sho": "C04",
       "b02rem": "바코드 이물, S/D",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261227",
-      "b02tim": "1359",
-      "b02itdsc": "ZT P215/65R16 SLLKH163E",
-      "b02cod": "I07",
-      "a06bna": "INNER AIR",
-      "b02bon": "1",
-      "b02sno": "26E05142A",
-      "b02sho": "E05",
-      "b02rem": "I/J, 압",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261227",
-      "b02tim": "0737",
-      "b02itdsc": "KH 205/65 R16 04LTA31H6",
-      "b02cod": "P08",
-      "a06bna": "LRO",
-      "b02bon": "1",
-      "b02sno": "26E07070D",
-      "b02sho": "E07",
-      "b02rem": "N 1.67",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261227",
-      "b02tim": "1009",
-      "b02itdsc": "KH 215/60 R16 XLLHA327J",
-      "b02cod": "P06",
-      "a06bna": "BALANCE",
-      "b02bon": "1",
-      "b02sno": "26E06158C",
-      "b02sho": "E06",
-      "b02rem": "(E) U:60.8",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261227",
-      "b02tim": "1053",
-      "b02itdsc": "KH 235/55 R19 04LHP71A7",
-      "b02cod": "P05",
-      "a06bna": "CON",
-      "b02bon": "1",
-      "b02sno": "19C05331A",
-      "b02sho": "C05",
-      "b02rem": "G 15.4",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261227",
-      "b02tim": "1140",
-      "b02itdsc": "KH 215/60 R16 XLLHA327J",
-      "b02cod": "P01",
-      "a06bna": "RFV",
-      "b02bon": "1",
-      "b02sno": "25E06012D",
-      "b02sho": "E06",
-      "b02rem": "N:17.4",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261227",
-      "b02tim": "1212",
-      "b02itdsc": "KH 205/65 R16 04LTA31H6",
-      "b02cod": "P08",
-      "a06bna": "LRO",
-      "b02bon": "1",
-      "b02sno": "26E07076C",
-      "b02sho": "E07",
-      "b02rem": "N 1.63",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -184,26 +181,38 @@
     },
     {
       "b02day": "20261227",
-      "b02tim": "1342",
-      "b02itdsc": "KH 235/55 R19 04LHP71A7",
+      "b02tim": "1515",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
       "b02cod": "P05",
       "a06bna": "CON",
       "b02bon": "1",
-      "b02sno": "19C05323A",
-      "b02sho": "C05",
-      "b02rem": "G-13.1",
+      "b02sno": "27D06056B",
+      "b02sho": "D06",
+      "b02rem": "-22.6",
       "deptn": "제조3-2파트(G)"
     },
     {
       "b02day": "20261227",
-      "b02tim": "1409",
-      "b02itdsc": "KH 215/60 R16 XLLHA327J",
-      "b02cod": "P06",
-      "a06bna": "BALANCE",
+      "b02tim": "1549",
+      "b02itdsc": "KH 215/55 R17 04LPS723Y",
+      "b02cod": "P10",
+      "a06bna": "DENT",
       "b02bon": "1",
-      "b02sno": "26E06043A",
-      "b02sho": "E06",
-      "b02rem": "(E) L:72",
+      "b02sno": "26D12028D",
+      "b02sho": "D12",
+      "b02rem": "0.96",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261227",
+      "b02tim": "1556",
+      "b02itdsc": "KH 215/55 R17 04LPS723Y",
+      "b02cod": "P10",
+      "a06bna": "DENT",
+      "b02bon": "1",
+      "b02sno": "26D12056D",
+      "b02sho": "D12",
+      "b02rem": "0.91",
       "deptn": "제조3-2파트(G)"
     }
   ]
