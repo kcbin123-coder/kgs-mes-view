@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261227",
-  "generated_at": "2026-12-28 01:05:06",
+  "generated_at": "2026-12-28 02:05:06",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 10,
-    "qaas260_rows": 31,
-    "qaas260_bon": 31.0,
-    "dept993_pcrtot": 33.0,
-    "pcr_total_all_parts": 33.0,
+    "qaas260_rows": 34,
+    "qaas260_bon": 34.0,
+    "dept993_pcrtot": 36.0,
+    "pcr_total_all_parts": 36.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "5.0",
       "pcrbb": "23.0",
-      "pcrcc": "5.0",
+      "pcrcc": "8.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "33.0"
+      "pcrtot": "36.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "866",
       "tbrbb": "965",
-      "tbrcc": "221",
+      "tbrcc": "349",
       "pcraa": "11060",
       "pcrbb": "10892",
-      "pcrcc": "2764",
-      "tbrtotal": "2052",
-      "pcrtotal": "24716"
+      "pcrcc": "4119",
+      "tbrtotal": "2180",
+      "pcrtotal": "26071"
     }
   ],
   "qaas250_rows": [
@@ -237,6 +237,18 @@
       "b02sno": "27E07121C",
       "b02sho": "E07",
       "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261227",
+      "b02tim": "0107",
+      "b02itdsc": "KH 185/65 R15 04LHS52H7",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "27D10005D",
+      "b02sho": "D10",
+      "b02rem": "압",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -501,6 +513,30 @@
       "b02sno": "18C04045C",
       "b02sho": "C04",
       "b02rem": "(E) U;66.2",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261227",
+      "b02tim": "0118",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
+      "b02cod": "P09",
+      "a06bna": "BULGE",
+      "b02bon": "1",
+      "b02sno": "27D06139C",
+      "b02sho": "D06",
+      "b02rem": "0.97",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261227",
+      "b02tim": "0136",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
+      "b02cod": "P09",
+      "a06bna": "BULGE",
+      "b02bon": "1",
+      "b02sno": "27D06127C",
+      "b02sho": "D06",
+      "b02rem": "1.0",
       "deptn": "제조3-2파트(G)"
     }
   ]
