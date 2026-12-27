@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261227",
-  "generated_at": "2026-12-27 18:05:07",
+  "generated_at": "2026-12-27 19:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 10,
-    "qaas260_rows": 14,
-    "qaas260_bon": 14.0,
-    "dept993_pcrtot": 15.0,
-    "pcr_total_all_parts": 15.0,
+    "qaas260_rows": 16,
+    "qaas260_bon": 16.0,
+    "dept993_pcrtot": 17.0,
+    "pcr_total_all_parts": 17.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "5.0",
-      "pcrbb": "10.0",
+      "pcrbb": "12.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "15.0"
+      "pcrtot": "17.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "866",
-      "tbrbb": "328",
+      "tbrbb": "436",
       "tbrcc": "0",
       "pcraa": "11060",
-      "pcrbb": "4130",
+      "pcrbb": "5512",
       "pcrcc": "0",
-      "tbrtotal": "1194",
-      "pcrtotal": "15190"
+      "tbrtotal": "1302",
+      "pcrtotal": "16572"
     }
   ],
   "qaas250_rows": [
@@ -297,6 +297,30 @@
       "b02sno": "26D12036D",
       "b02sho": "D12",
       "b02rem": "0.9",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261227",
+      "b02tim": "1829",
+      "b02itdsc": "KH 235/55 R19 XLLPS713R",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "09C04272B",
+      "b02sho": "C04",
+      "b02rem": "G-14.9",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261227",
+      "b02tim": "1823",
+      "b02itdsc": "KH 215/60 R16 XLLHA327J",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "26E06111A",
+      "b02sho": "E06",
+      "b02rem": "E U65",
       "deptn": "제조3-2파트(G)"
     }
   ]
