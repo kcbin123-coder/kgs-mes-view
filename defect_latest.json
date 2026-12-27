@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261227",
-  "generated_at": "2026-12-27 14:05:11",
+  "generated_at": "2026-12-27 15:05:09",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 1,
-    "qaas260_rows": 11,
-    "qaas260_bon": 11.0,
-    "dept993_pcrtot": 11.0,
-    "pcr_total_all_parts": 11.0,
+    "qaas260_rows": 13,
+    "qaas260_bon": 13.0,
+    "dept993_pcrtot": 13.0,
+    "pcr_total_all_parts": 13.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "11.0",
+      "pcraa": "13.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "11.0"
+      "pcrtot": "13.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "762",
-      "tbrbb": "0",
+      "tbraa": "866",
+      "tbrbb": "12",
       "tbrcc": "0",
-      "pcraa": "9788",
-      "pcrbb": "0",
+      "pcraa": "11060",
+      "pcrbb": "128",
       "pcrcc": "0",
-      "tbrtotal": "762",
-      "pcrtotal": "9788"
+      "tbrtotal": "878",
+      "pcrtotal": "11188"
     }
   ],
   "qaas250_rows": [
@@ -96,6 +96,18 @@
       "b02sno": "22C04238C",
       "b02sho": "C04",
       "b02rem": "바코드 이물, S/D",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261227",
+      "b02tim": "1359",
+      "b02itdsc": "ZT P215/65R16 SLLKH163E",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "26E05142A",
+      "b02sho": "E05",
+      "b02rem": "I/J, 압",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -180,6 +192,18 @@
       "b02sno": "19C05323A",
       "b02sho": "C05",
       "b02rem": "G-13.1",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261227",
+      "b02tim": "1409",
+      "b02itdsc": "KH 215/60 R16 XLLHA327J",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "26E06043A",
+      "b02sho": "E06",
+      "b02rem": "(E) L:72",
       "deptn": "제조3-2파트(G)"
     }
   ]
