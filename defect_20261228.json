@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261228",
-  "generated_at": "2026-12-28 14:05:06",
+  "generated_at": "2026-12-28 16:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 13,
-    "qaas260_bon": 13.0,
-    "dept993_pcrtot": 16.0,
-    "pcr_total_all_parts": 16.0,
+    "qaas260_rows": 18,
+    "qaas260_bon": 18.0,
+    "dept993_pcrtot": 18.0,
+    "pcr_total_all_parts": 18.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "16.0",
-      "pcrbb": "0.0",
+      "pcraa": "13.0",
+      "pcrbb": "5.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "16.0"
+      "pcrtot": "18.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "912",
-      "tbrbb": "0",
+      "tbraa": "1048",
+      "tbrbb": "144",
       "tbrcc": "0",
-      "pcraa": "9897",
-      "pcrbb": "0",
+      "pcraa": "11184",
+      "pcrbb": "1444",
       "pcrcc": "0",
-      "tbrtotal": "912",
-      "pcrtotal": "9897"
+      "tbrtotal": "1192",
+      "pcrtotal": "12628"
     }
   ],
   "qaas250_rows": [],
@@ -110,6 +110,42 @@
       "b02sno": "27E05037D",
       "b02sho": "E05",
       "b02rem": "I/J,여러개.",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "1515",
+      "b02itdsc": "ZT P215/65R16 SLLKH163E",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "26E05052A",
+      "b02sho": "E05",
+      "b02rem": "I/J 압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "1542",
+      "b02itdsc": "KH 245/40 R19 XLLTA517M",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "27C05058C",
+      "b02sho": "C05",
+      "b02rem": "반",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "1546",
+      "b02itdsc": "ZT P225/60R18 SLLKH163E",
+      "b02cod": "F07",
+      "a06bna": "바닥이물(흙,찌거기)",
+      "b02bon": "1",
+      "b02sno": "27E01260C",
+      "b02sho": "E01",
+      "b02rem": "",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -194,6 +230,30 @@
       "b02sno": "17D05179C",
       "b02sho": "D05",
       "b02rem": "G-15.1",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "1553",
+      "b02itdsc": "KH 175/65 R14 XLLKH27AT",
+      "b02cod": "P08",
+      "a06bna": "LRO",
+      "b02bon": "1",
+      "b02sno": "28D04100B",
+      "b02sho": "D04",
+      "b02rem": "1.55",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "1557",
+      "b02itdsc": "KH 215/55 R18 XLLPS713L",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "06D11073D",
+      "b02sho": "D11",
+      "b02rem": "13.3 G",
       "deptn": "제조3-2파트(G)"
     }
   ]
