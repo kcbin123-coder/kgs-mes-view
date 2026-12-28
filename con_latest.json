@@ -1,14 +1,14 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-29 06:26:06",
+  "generated_at": "2026-12-29 06:36:18",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 8340,
+    "tires": 8343,
     "tests": 2145,
     "flagged": 13,
     "candidates": 25,
     "alarms_today": 1,
-    "ge6_today": 5,
+    "ge6_today": 6,
     "ge10_today": 1,
     "operating": 0,
     "operating_total": 25,
@@ -547,8 +547,8 @@
       "machine": "C02",
       "spec": "235/50 R20 XLLWP52EE",
       "last_date": "2026-12-28",
-      "median_abs_last2": 4.11,
-      "latest_abs_mean": 2.5,
+      "median_abs_last2": 4.83,
+      "latest_abs_mean": 3.96,
       "alarm": false,
       "tests": [
         {
@@ -653,14 +653,14 @@
           "testnos": [
             "711"
           ],
-          "n": 2,
-          "mean": -2.5,
-          "abs_mean": 2.5,
-          "median_abs": 2.5,
-          "max_abs": 2.84,
-          "count_ge6": 0,
+          "n": 4,
+          "mean": 1.47,
+          "abs_mean": 3.96,
+          "median_abs": 3.84,
+          "max_abs": 6.02,
+          "count_ge6": 1,
           "count_ge10": 0,
-          "count_pos": 0,
+          "count_pos": 2,
           "count_neg": 2,
           "count_flipped": 0,
           "alarm": false,
@@ -677,6 +677,20 @@
               "time": "05:57",
               "bulot": "C0228A203",
               "insp": "20261229055729",
+              "flipped": false
+            },
+            {
+              "value": 4.85,
+              "time": "06:16",
+              "bulot": "C0228A204",
+              "insp": "20261229061620",
+              "flipped": false
+            },
+            {
+              "value": 6.02,
+              "time": "06:33",
+              "bulot": "C0228A207",
+              "insp": "20261229063316",
               "flipped": false
             }
           ]
@@ -752,6 +766,16 @@
           "dt": "20261229055729",
           "value": -2.15,
           "flipped": false
+        },
+        {
+          "dt": "20261229061620",
+          "value": 4.85,
+          "flipped": false
+        },
+        {
+          "dt": "20261229063316",
+          "value": 6.02,
+          "flipped": false
         }
       ],
       "test_points": [
@@ -773,7 +797,7 @@
         {
           "date": "2026-12-28",
           "shift": "야간",
-          "abs_mean": 2.5
+          "abs_mean": 3.96
         }
       ],
       "full_series": [],
@@ -817,9 +841,9 @@
       "basis": "구간 기준",
       "solo": false,
       "low_streak": 1,
-      "median_seg_last2": 4.11,
+      "median_seg_last2": 4.83,
       "median_full_last2": 2.5,
-      "latest_seg": 2.5,
+      "latest_seg": 3.96,
       "latest_full": 2.5,
       "form": "",
       "form_basis": "샘플",
@@ -6917,7 +6941,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 245,
-      "bbon": 239.0,
+      "bbon": 240.0,
       "drat": 94.6,
       "detim": "",
       "dstim": ""
@@ -6959,7 +6983,7 @@
       "basis": "샘플 본 최신 성형",
       "operating": false,
       "pqty": 270,
-      "bbon": 264.5,
+      "bbon": 265.5,
       "drat": 97.5,
       "detim": "",
       "dstim": ""
@@ -6987,8 +7011,8 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 230,
-      "bbon": 218.8,
-      "drat": 76.9,
+      "bbon": 225.2,
+      "drat": 74.8,
       "detim": "",
       "dstim": ""
     },
@@ -7085,7 +7109,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 340,
-      "bbon": 341.8,
+      "bbon": 349.8,
       "drat": 94.0,
       "detim": "",
       "dstim": ""
@@ -7141,7 +7165,7 @@
       "basis": "샘플 본 최신 성형",
       "operating": false,
       "pqty": 230,
-      "bbon": 231.8,
+      "bbon": 232.8,
       "drat": 68.3,
       "detim": "",
       "dstim": ""
@@ -7710,13 +7734,13 @@
         "testnos": [
           "885"
         ],
-        "n": 8,
-        "mean": -1.38,
-        "abs_mean": 1.38,
+        "n": 9,
+        "mean": -1.39,
+        "abs_mean": 1.39,
         "count_ge6": 0,
         "count_ge10": 0,
         "count_pos": 0,
-        "count_neg": 8,
+        "count_neg": 9,
         "count_flipped": 0,
         "alarm": false,
         "recent10": [
@@ -7751,16 +7775,13 @@
           {
             "value": -1.93,
             "flipped": false
+          },
+          {
+            "value": -1.47,
+            "flipped": false
           }
         ],
         "samples": [
-          {
-            "value": -1.96,
-            "time": "15:48",
-            "bulot": "E1128B006",
-            "insp": "20261228154859",
-            "flipped": false
-          },
           {
             "value": -1.96,
             "time": "15:48",
@@ -7780,6 +7801,13 @@
             "time": "15:49",
             "bulot": "E1128B014",
             "insp": "20261228154940",
+            "flipped": false
+          },
+          {
+            "value": -1.47,
+            "time": "06:32",
+            "bulot": "E1128B018",
+            "insp": "20261229063258",
             "flipped": false
           }
         ],
@@ -8133,7 +8161,7 @@
         "current_spec": "215/70 R16 04LHA323H",
         "operating": false,
         "pqty": 230,
-        "drat": 76.9,
+        "drat": 74.8,
         "detim": ""
       },
       {
@@ -8477,12 +8505,12 @@
         "testnos": [
           "711"
         ],
-        "n": 2,
-        "mean": -2.5,
-        "abs_mean": 2.5,
-        "count_ge6": 0,
+        "n": 4,
+        "mean": 1.47,
+        "abs_mean": 3.96,
+        "count_ge6": 1,
         "count_ge10": 0,
-        "count_pos": 0,
+        "count_pos": 2,
         "count_neg": 2,
         "count_flipped": 0,
         "alarm": false,
@@ -8493,6 +8521,14 @@
           },
           {
             "value": -2.15,
+            "flipped": false
+          },
+          {
+            "value": 4.85,
+            "flipped": false
+          },
+          {
+            "value": 6.02,
             "flipped": false
           }
         ],
@@ -8509,6 +8545,20 @@
             "time": "05:57",
             "bulot": "C0228A203",
             "insp": "20261229055729",
+            "flipped": false
+          },
+          {
+            "value": 4.85,
+            "time": "06:16",
+            "bulot": "C0228A204",
+            "insp": "20261229061620",
+            "flipped": false
+          },
+          {
+            "value": 6.02,
+            "time": "06:33",
+            "bulot": "C0228A207",
+            "insp": "20261229063316",
             "flipped": false
           }
         ],
