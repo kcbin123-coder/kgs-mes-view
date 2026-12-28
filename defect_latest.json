@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261228",
-  "generated_at": "2026-12-28 13:05:08",
+  "generated_at": "2026-12-28 14:05:06",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 12,
-    "qaas260_bon": 12.0,
-    "dept993_pcrtot": 12.0,
-    "pcr_total_all_parts": 12.0,
+    "qaas260_rows": 13,
+    "qaas260_bon": 13.0,
+    "dept993_pcrtot": 16.0,
+    "pcr_total_all_parts": 16.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "12.0",
+      "pcraa": "16.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "12.0"
+      "pcrtot": "16.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "778",
+      "tbraa": "912",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "8493",
+      "pcraa": "9897",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "778",
-      "pcrtotal": "8493"
+      "tbrtotal": "912",
+      "pcrtotal": "9897"
     }
   ],
   "qaas250_rows": [],
@@ -98,6 +98,18 @@
       "b02sno": "28C05001B",
       "b02sho": "C05",
       "b02rem": "open, 압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "1342",
+      "b02itdsc": "ZT 235/60 R16 04LKH253E",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "27E05037D",
+      "b02sho": "E05",
+      "b02rem": "I/J,여러개.",
       "deptn": "제조3-2파트(G)"
     },
     {
