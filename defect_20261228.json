@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261228",
-  "generated_at": "2026-12-29 03:05:06",
+  "generated_at": "2026-12-29 04:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 5,
-    "qaas260_rows": 35,
-    "qaas260_bon": 35.0,
-    "dept993_pcrtot": 35.0,
-    "pcr_total_all_parts": 35.0,
+    "qaas260_rows": 39,
+    "qaas260_bon": 39.0,
+    "dept993_pcrtot": 39.0,
+    "pcr_total_all_parts": 39.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "9.0",
       "pcrbb": "13.0",
-      "pcrcc": "13.0",
+      "pcrcc": "17.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "35.0"
+      "pcrtot": "39.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1048",
       "tbrbb": "1201",
-      "tbrcc": "581",
+      "tbrcc": "743",
       "pcraa": "11184",
       "pcrbb": "11238",
-      "pcrcc": "5711",
-      "tbrtotal": "2830",
-      "pcrtotal": "28133"
+      "pcrcc": "7125",
+      "tbrtotal": "2992",
+      "pcrtotal": "29547"
     }
   ],
   "qaas250_rows": [
@@ -504,6 +504,54 @@
       "b02sno": "28D06173C",
       "b02sho": "D06",
       "b02rem": "11.5",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "0314",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
+      "b02cod": "P09",
+      "a06bna": "BULGE",
+      "b02bon": "1",
+      "b02sno": "28D06099C",
+      "b02sho": "D06",
+      "b02rem": "0.99",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "0324",
+      "b02itdsc": "KH 215/60 R16 04LTA217M",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "26D05146C",
+      "b02sho": "D05",
+      "b02rem": "G 13.06",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "0332",
+      "b02itdsc": "KH 225/50 R17 XLLPS723Y",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "28E04119C",
+      "b02sho": "E04",
+      "b02rem": "-18.1",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "0400",
+      "b02itdsc": "KH 235/45 R19 XLLTA91H3",
+      "b02cod": "P08",
+      "a06bna": "LRO",
+      "b02bon": "1",
+      "b02sno": "28C03365C",
+      "b02sho": "C03",
+      "b02rem": ".1.99",
       "deptn": "제조3-2파트(G)"
     }
   ]
