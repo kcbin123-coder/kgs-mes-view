@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261228",
-  "generated_at": "2026-12-29 04:05:07",
+  "generated_at": "2026-12-29 05:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 5,
-    "qaas260_rows": 39,
-    "qaas260_bon": 39.0,
-    "dept993_pcrtot": 39.0,
-    "pcr_total_all_parts": 39.0,
+    "qaas260_rows": 44,
+    "qaas260_bon": 44.0,
+    "dept993_pcrtot": 44.0,
+    "pcr_total_all_parts": 44.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "9.0",
       "pcrbb": "13.0",
-      "pcrcc": "17.0",
+      "pcrcc": "22.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "39.0"
+      "pcrtot": "44.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1048",
       "tbrbb": "1201",
-      "tbrcc": "743",
+      "tbrcc": "887",
       "pcraa": "11184",
       "pcrbb": "11238",
-      "pcrcc": "7125",
-      "tbrtotal": "2992",
-      "pcrtotal": "29547"
+      "pcrcc": "8538",
+      "tbrtotal": "3136",
+      "pcrtotal": "30960"
     }
   ],
   "qaas250_rows": [
@@ -552,6 +552,66 @@
       "b02sno": "28C03365C",
       "b02sho": "C03",
       "b02rem": ".1.99",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "0432",
+      "b02itdsc": "KH 225/50 R17 XLLPS723Y",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "28E04120C",
+      "b02sho": "E04",
+      "b02rem": "G -11.2",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "0438",
+      "b02itdsc": "KH 215/70 R16 04LHA323H",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "28D06018A",
+      "b02sho": "D06",
+      "b02rem": "10.5",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "0446",
+      "b02itdsc": "KH 215/70 R16 04LHA323H",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "28D06008A",
+      "b02sho": "D06",
+      "b02rem": "-11.7",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "0449",
+      "b02itdsc": "ZT 225/65 R17 04LKL213E",
+      "b02cod": "P09",
+      "a06bna": "BULGE",
+      "b02bon": "1",
+      "b02sno": "28D03002A",
+      "b02sho": "D03",
+      "b02rem": "1.04",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "0456",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "27D12043D",
+      "b02sho": "D12",
+      "b02rem": "(E) S/T:1664",
       "deptn": "제조3-2파트(G)"
     }
   ]
