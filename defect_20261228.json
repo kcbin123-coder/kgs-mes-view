@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261228",
-  "generated_at": "2026-12-28 16:05:07",
+  "generated_at": "2026-12-28 17:05:06",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 18,
-    "qaas260_bon": 18.0,
-    "dept993_pcrtot": 18.0,
-    "pcr_total_all_parts": 18.0,
+    "qaas260_rows": 21,
+    "qaas260_bon": 21.0,
+    "dept993_pcrtot": 21.0,
+    "pcr_total_all_parts": 21.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "13.0",
-      "pcrbb": "5.0",
+      "pcrbb": "8.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "18.0"
+      "pcrtot": "21.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1048",
-      "tbrbb": "144",
+      "tbrbb": "286",
       "tbrcc": "0",
       "pcraa": "11184",
-      "pcrbb": "1444",
+      "pcrbb": "2821",
       "pcrcc": "0",
-      "tbrtotal": "1192",
-      "pcrtotal": "12628"
+      "tbrtotal": "1334",
+      "pcrtotal": "14005"
     }
   ],
   "qaas250_rows": [],
@@ -150,6 +150,18 @@
     },
     {
       "b02day": "20261228",
+      "b02tim": "1653",
+      "b02itdsc": "KH 185/65 R15 04LHA323H",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "28D04113A",
+      "b02sho": "D04",
+      "b02rem": "RFID 이물",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
       "b02tim": "0717",
       "b02itdsc": "KH 215/55 R17 XLLHS524E",
       "b02cod": "P05",
@@ -254,6 +266,30 @@
       "b02sno": "06D11073D",
       "b02sho": "D11",
       "b02rem": "13.3 G",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "1611",
+      "b02itdsc": "KH 215/60 R16 XLLHA327J",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "27E06213C",
+      "b02sho": "E06",
+      "b02rem": "(E) L:98.9",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261228",
+      "b02tim": "1627",
+      "b02itdsc": "KH 205/55 R16 04LHS52V3",
+      "b02cod": "P10",
+      "a06bna": "DENT",
+      "b02bon": "1",
+      "b02sno": "28D07151B",
+      "b02sho": "D07",
+      "b02rem": "1.36",
       "deptn": "제조3-2파트(G)"
     }
   ]
