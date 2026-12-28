@@ -1,29 +1,92 @@
 {
   "kind": "defect_3-2",
   "date": "20261229",
-  "generated_at": "2026-12-29 07:05:07",
+  "generated_at": "2026-12-29 08:05:07",
   "summary": {
-    "qaas560_rows": 0,
+    "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 0,
-    "qaas260_bon": 0,
-    "dept993_pcrtot": null,
-    "pcr_total_all_parts": 0,
-    "tbr_total_all_parts": 0
+    "qaas260_rows": 4,
+    "qaas260_bon": 4.0,
+    "dept993_pcrtot": 4.0,
+    "pcr_total_all_parts": 4.0,
+    "tbr_total_all_parts": 0.0
   },
-  "qaas560_rows": [],
+  "qaas560_rows": [
+    {
+      "tbraa": "0.0",
+      "tbrbb": "0.0",
+      "tbrcc": "0.0",
+      "pcraa": "4.0",
+      "pcrbb": "0.0",
+      "pcrcc": "0.0",
+      "pl07": "25",
+      "deptn": "제조3-2파트(G)",
+      "tbrtot": "0.0",
+      "dept": "993",
+      "pcrtot": "4.0"
+    }
+  ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "2",
+      "tbraa": "132",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "121",
+      "pcraa": "1482",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "2",
-      "pcrtotal": "121"
+      "tbrtotal": "132",
+      "pcrtotal": "1482"
     }
   ],
   "qaas250_rows": [],
-  "qaas260_rows": []
+  "qaas260_rows": [
+    {
+      "b02day": "20261229",
+      "b02tim": "0712",
+      "b02itdsc": "KH 215/55 R17 04LPS723Y",
+      "b02cod": "P10",
+      "a06bna": "DENT",
+      "b02bon": "1",
+      "b02sno": "26D12105D",
+      "b02sho": "D12",
+      "b02rem": "0.89",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "0714",
+      "b02itdsc": "ZT 235/60 R16 04LKH253E",
+      "b02cod": "P09",
+      "a06bna": "BULGE",
+      "b02bon": "1",
+      "b02sno": "27E05138C",
+      "b02sho": "E05",
+      "b02rem": "0.96",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "0714",
+      "b02itdsc": "KH 215/55 R17 04LPS723Y",
+      "b02cod": "P10",
+      "a06bna": "DENT",
+      "b02bon": "1",
+      "b02sno": "26D12111D",
+      "b02sho": "D12",
+      "b02rem": "0.92",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "0721",
+      "b02itdsc": "KH 215/70 R16 04LHA323H",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "28D06174C",
+      "b02sho": "D06",
+      "b02rem": "12.1",
+      "deptn": "제조3-2파트(G)"
+    }
+  ]
 }
