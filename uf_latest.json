@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-29 01:06:10",
+  "generated_at": "2026-12-29 02:06:42",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) · 제조3-2 25대",
   "machines_32": [
     "C02",
@@ -10050,10 +10050,10 @@
       "spec": "235/35 R19 XLLHA323Y",
       "metric": "BAL",
       "n": 6,
-      "recent": 0.48,
+      "recent": 0.49,
       "baseline": 0.35,
-      "pct": 37.8,
-      "spike_pct": 91.0,
+      "pct": 39.0,
+      "spike_pct": 94.5,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
@@ -10067,8 +10067,8 @@
       "dispersion": {
         "kind": "테스트 간 편차",
         "base": 0.03,
-        "recent": 0.16,
-        "ratio": 5.4
+        "recent": 0.17,
+        "ratio": 5.6
       },
       "series": [
         {
@@ -10105,7 +10105,7 @@
           "date": "2026-12-26",
           "time": "23:00",
           "shift": "야간",
-          "value": 0.67
+          "value": 0.68
         }
       ],
       "daily": [
@@ -10131,7 +10131,7 @@
         },
         {
           "date": "2026-12-26",
-          "value": 0.67
+          "value": 0.68
         }
       ],
       "shift_daily": [
@@ -10148,7 +10148,7 @@
         {
           "date": "2026-12-26",
           "shift": "야간",
-          "value": 0.67
+          "value": 0.68
         }
       ],
       "last10": [
@@ -10157,7 +10157,7 @@
         0.39,
         0.37,
         0.41,
-        0.67
+        0.68
       ],
       "last10_dates": [
         "2026-11-02",
@@ -15762,17 +15762,17 @@
       "spec": "",
       "metric": "BAL",
       "n": 27,
-      "recent": 0.35,
+      "recent": 0.36,
       "baseline": 0.3,
-      "pct": 18.2,
-      "spike_pct": 23.6,
+      "pct": 20.1,
+      "spike_pct": 29.1,
       "exceed_recent": 0.0,
       "exceed_base": 1.1,
       "exceed_rise_pp": -1.1,
       "show": true,
-      "form": "악화",
-      "form_detail": "",
-      "slope_per10_pct": 21.0,
+      "form": "서서히 악화",
+      "form_detail": "최근 20개 기울기 10개당 +21.6%",
+      "slope_per10_pct": 21.6,
       "mk_significant": true,
       "ewma_ucl": 0.44,
       "improving": false,
@@ -15938,7 +15938,7 @@
           "date": "2026-12-28",
           "time": "15:00",
           "shift": "오후",
-          "value": 0.37
+          "value": 0.38
         }
       ],
       "daily": [
@@ -15980,7 +15980,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 0.37
+          "value": 0.38
         }
       ],
       "shift_daily": [
@@ -15997,7 +15997,7 @@
         {
           "date": "2026-12-28",
           "shift": "오후",
-          "value": 0.37
+          "value": 0.38
         }
       ],
       "last10": [
@@ -16010,7 +16010,7 @@
         0.32,
         0.4,
         0.29,
-        0.37
+        0.38
       ],
       "last10_dates": [
         "2026-11-18",
@@ -16041,15 +16041,15 @@
       "n": 27,
       "recent": 0.94,
       "baseline": 0.7,
-      "pct": 35.4,
-      "spike_pct": 27.2,
+      "pct": 35.0,
+      "spike_pct": 25.9,
       "exceed_recent": 0.0,
       "exceed_base": 1.1,
       "exceed_rise_pp": -1.1,
       "show": true,
       "form": "급격 악화",
       "form_detail": "2026-12-27부터",
-      "slope_per10_pct": 14.8,
+      "slope_per10_pct": 14.6,
       "mk_significant": true,
       "ewma_ucl": 0.82,
       "improving": false,
@@ -16215,7 +16215,7 @@
           "date": "2026-12-28",
           "time": "15:00",
           "shift": "오후",
-          "value": 0.89
+          "value": 0.88
         }
       ],
       "daily": [
@@ -16257,7 +16257,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 0.89
+          "value": 0.88
         }
       ],
       "shift_daily": [
@@ -16274,7 +16274,7 @@
         {
           "date": "2026-12-28",
           "shift": "오후",
-          "value": 0.89
+          "value": 0.88
         }
       ],
       "last10": [
@@ -16287,7 +16287,7 @@
         0.7,
         0.72,
         1.22,
-        0.89
+        0.88
       ],
       "last10_dates": [
         "2026-11-18",
@@ -16316,17 +16316,17 @@
       "spec": "",
       "metric": "RFV",
       "n": 27,
-      "recent": 6.67,
+      "recent": 6.68,
       "baseline": 5.7,
-      "pct": 17.0,
-      "spike_pct": 15.6,
+      "pct": 17.1,
+      "spike_pct": 15.9,
       "exceed_recent": 0.0,
       "exceed_base": 2.3,
       "exceed_rise_pp": -2.3,
       "show": true,
       "form": "악화",
       "form_detail": "",
-      "slope_per10_pct": 10.1,
+      "slope_per10_pct": 10.2,
       "mk_significant": false,
       "ewma_ucl": 6.66,
       "improving": false,
@@ -16492,7 +16492,7 @@
           "date": "2026-12-28",
           "time": "15:00",
           "shift": "오후",
-          "value": 6.59
+          "value": 6.61
         }
       ],
       "daily": [
@@ -16534,7 +16534,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 6.59
+          "value": 6.61
         }
       ],
       "shift_daily": [
@@ -16551,7 +16551,7 @@
         {
           "date": "2026-12-28",
           "shift": "오후",
-          "value": 6.59
+          "value": 6.61
         }
       ],
       "last10": [
@@ -16564,7 +16564,7 @@
         6.28,
         5.49,
         7.93,
-        6.59
+        6.61
       ],
       "last10_dates": [
         "2026-11-18",
@@ -51445,9 +51445,9 @@
       "spec": "215/65 R16 04LKH353H",
       "metric": "LRO",
       "n": 73,
-      "recent": 0.79,
+      "recent": 0.78,
       "baseline": 0.7,
-      "pct": 11.7,
+      "pct": 11.3,
       "spike_pct": 17.6,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
@@ -51633,7 +51633,7 @@
           "date": "2026-12-28",
           "time": "15:00",
           "shift": "오후",
-          "value": 0.89
+          "value": 0.88
         },
         {
           "date": "2026-12-28",
@@ -51681,7 +51681,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 0.86
+          "value": 0.85
         }
       ],
       "shift_daily": [
@@ -51713,7 +51713,7 @@
         {
           "date": "2026-12-28",
           "shift": "오후",
-          "value": 0.86
+          "value": 0.85
         }
       ],
       "last10": [
@@ -51725,7 +51725,7 @@
         1.22,
         0.84,
         0.65,
-        0.89,
+        0.88,
         0.83
       ],
       "last10_dates": [
@@ -59033,14 +59033,14 @@
       "n": 20,
       "recent": 0.39,
       "baseline": 0.37,
-      "pct": 5.1,
-      "spike_pct": 81.7,
+      "pct": 6.2,
+      "spike_pct": 85.1,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "급격 악화",
-      "form_detail": "최근 1개 +81.7% 급등",
+      "form_detail": "최근 1개 +85.1% 급등",
       "slope_per10_pct": -21.2,
       "mk_significant": false,
       "ewma_ucl": 0.45,
@@ -59165,7 +59165,7 @@
           "date": "2026-12-26",
           "time": "23:00",
           "shift": "야간",
-          "value": 0.67
+          "value": 0.68
         }
       ],
       "daily": [
@@ -59207,7 +59207,7 @@
         },
         {
           "date": "2026-12-26",
-          "value": 0.67
+          "value": 0.68
         }
       ],
       "shift_daily": [
@@ -59224,7 +59224,7 @@
         {
           "date": "2026-12-26",
           "shift": "야간",
-          "value": 0.67
+          "value": 0.68
         }
       ],
       "last10": [
@@ -59237,7 +59237,7 @@
         0.33,
         0.26,
         0.23,
-        0.67
+        0.68
       ],
       "last10_dates": [
         "2026-11-27",
@@ -59265,10 +59265,10 @@
           "spec": "235/35 R19 XLLHA323Y",
           "metric": "BAL",
           "n": 6,
-          "recent": 0.48,
+          "recent": 0.49,
           "baseline": 0.35,
-          "pct": 37.8,
-          "spike_pct": 91.0,
+          "pct": 39.0,
+          "spike_pct": 94.5,
           "exceed_recent": 0.0,
           "exceed_base": 0.0,
           "exceed_rise_pp": 0.0,
@@ -59282,8 +59282,8 @@
           "dispersion": {
             "kind": "테스트 간 편차",
             "base": 0.03,
-            "recent": 0.16,
-            "ratio": 5.4
+            "recent": 0.17,
+            "ratio": 5.6
           },
           "series": [
             {
@@ -59320,7 +59320,7 @@
               "date": "2026-12-26",
               "time": "23:00",
               "shift": "야간",
-              "value": 0.67
+              "value": 0.68
             }
           ],
           "daily": [
@@ -59346,7 +59346,7 @@
             },
             {
               "date": "2026-12-26",
-              "value": 0.67
+              "value": 0.68
             }
           ],
           "shift_daily": [
@@ -59363,7 +59363,7 @@
             {
               "date": "2026-12-26",
               "shift": "야간",
-              "value": 0.67
+              "value": 0.68
             }
           ],
           "last10": [
@@ -59372,7 +59372,7 @@
             0.39,
             0.37,
             0.41,
-            0.67
+            0.68
           ],
           "last10_dates": [
             "2026-11-02",
@@ -73443,10 +73443,10 @@
       "spec": "235/35 R19 XLLHA323Y",
       "metric": "BAL",
       "n": 6,
-      "recent": 0.48,
+      "recent": 0.49,
       "baseline": 0.35,
-      "pct": 37.8,
-      "spike_pct": 91.0,
+      "pct": 39.0,
+      "spike_pct": 94.5,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
@@ -73460,8 +73460,8 @@
       "dispersion": {
         "kind": "테스트 간 편차",
         "base": 0.03,
-        "recent": 0.16,
-        "ratio": 5.4
+        "recent": 0.17,
+        "ratio": 5.6
       },
       "series": [
         {
@@ -73498,7 +73498,7 @@
           "date": "2026-12-26",
           "time": "23:00",
           "shift": "야간",
-          "value": 0.67
+          "value": 0.68
         }
       ],
       "daily": [
@@ -73524,7 +73524,7 @@
         },
         {
           "date": "2026-12-26",
-          "value": 0.67
+          "value": 0.68
         }
       ],
       "shift_daily": [
@@ -73541,7 +73541,7 @@
         {
           "date": "2026-12-26",
           "shift": "야간",
-          "value": 0.67
+          "value": 0.68
         }
       ],
       "last10": [
@@ -73550,7 +73550,7 @@
         0.39,
         0.37,
         0.41,
-        0.67
+        0.68
       ],
       "last10_dates": [
         "2026-11-02",
@@ -78622,9 +78622,9 @@
       "metric": "BAL",
       "spec": "235/35 R19 XLLHA323Y",
       "machine": "C04",
-      "recent": 0.48,
+      "recent": 0.49,
       "baseline": 0.35,
-      "pct": 37.8,
+      "pct": 39.0,
       "last_date": "2026-12-26",
       "exceed_recent": 0.0,
       "exceed_base": 0.0
@@ -79021,9 +79021,9 @@
       "metric": "BAL",
       "n": 6,
       "last_date": "2026-12-26",
-      "recent": 0.48,
+      "recent": 0.49,
       "baseline": 0.35,
-      "pct": 37.8,
+      "pct": 39.0,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "form": "급격 악화",
@@ -79033,7 +79033,7 @@
         0.39,
         0.37,
         0.41,
-        0.67
+        0.68
       ],
       "dates": [
         "2026-11-02",
