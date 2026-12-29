@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261229",
-  "generated_at": "2026-12-29 08:05:07",
+  "generated_at": "2026-12-29 09:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 4,
-    "qaas260_bon": 4.0,
-    "dept993_pcrtot": 4.0,
-    "pcr_total_all_parts": 4.0,
+    "qaas260_rows": 8,
+    "qaas260_bon": 8.0,
+    "dept993_pcrtot": 8.0,
+    "pcr_total_all_parts": 8.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,30 +16,66 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "4.0",
+      "pcraa": "8.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "4.0"
+      "pcrtot": "8.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "132",
+      "tbraa": "256",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "1482",
+      "pcraa": "2895",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "132",
-      "pcrtotal": "1482"
+      "tbrtotal": "256",
+      "pcrtotal": "2895"
     }
   ],
   "qaas250_rows": [],
   "qaas260_rows": [
+    {
+      "b02day": "20261229",
+      "b02tim": "0833",
+      "b02itdsc": "AR 225/40 R18 XLLKU393E",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "28D02121A",
+      "b02sho": "D02",
+      "b02rem": "반",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "0840",
+      "b02itdsc": "KH 235/60 R18 XLLHP723N",
+      "b02cod": "T15",
+      "a06bna": "TREAD OFF CENTER",
+      "b02bon": "1",
+      "b02sno": "28E01124C",
+      "b02sho": "E01",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "0845",
+      "b02itdsc": "AR 225/40 R18 XLLKU393E",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "28D02122A",
+      "b02sho": "D02",
+      "b02rem": "반",
+      "deptn": "제조3-2파트(G)"
+    },
     {
       "b02day": "20261229",
       "b02tim": "0712",
@@ -86,6 +122,18 @@
       "b02sno": "28D06174C",
       "b02sho": "D06",
       "b02rem": "12.1",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "0847",
+      "b02itdsc": "KH 225/50 R17 XLLPS723Y",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "28E04117C",
+      "b02sho": "E04",
+      "b02rem": "G -14.5",
       "deptn": "제조3-2파트(G)"
     }
   ]
