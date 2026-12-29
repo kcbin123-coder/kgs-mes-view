@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261229",
-  "generated_at": "2026-12-29 16:05:07",
+  "generated_at": "2026-12-29 17:05:09",
   "summary": {
     "qaas560_rows": 1,
-    "qaas250_rows": 0,
-    "qaas260_rows": 35,
-    "qaas260_bon": 35.0,
-    "dept993_pcrtot": 36.0,
-    "pcr_total_all_parts": 36.0,
+    "qaas250_rows": 1,
+    "qaas260_rows": 38,
+    "qaas260_bon": 38.0,
+    "dept993_pcrtot": 40.0,
+    "pcr_total_all_parts": 40.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,28 +17,38 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "31.0",
-      "pcrbb": "5.0",
+      "pcrbb": "9.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "36.0"
+      "pcrtot": "40.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1166",
-      "tbrbb": "144",
+      "tbrbb": "294",
       "tbrcc": "0",
       "pcraa": "11215",
-      "pcrbb": "1536",
+      "pcrbb": "2933",
       "pcrcc": "0",
-      "tbrtotal": "1310",
-      "pcrtotal": "12751"
+      "tbrtotal": "1460",
+      "pcrtotal": "14148"
     }
   ],
-  "qaas250_rows": [],
+  "qaas250_rows": [
+    {
+      "b02rem": "",
+      "itdsc": "KH 225/40 R18 XLLHA323Y",
+      "itbcd": "5735",
+      "itchk": "",
+      "bfrcod": "F07",
+      "bfrsno": "28D02018A",
+      "b02day": "20261229"
+    }
+  ],
   "qaas260_rows": [
     {
       "b02day": "20261229",
@@ -206,6 +216,18 @@
       "b02sno": "29C03151B",
       "b02sho": "C03",
       "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "1644",
+      "b02itdsc": "AR 225/40 R18 XLLKU393E",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "29D02071B",
+      "b02sho": "D02",
+      "b02rem": "압",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -458,6 +480,30 @@
       "b02sno": "27C03014A",
       "b02sho": "C03",
       "b02rem": "G 16.1",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "1625",
+      "b02itdsc": "KH 185/65 R15 04LES31VH",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "28D09205C",
+      "b02sho": "D09",
+      "b02rem": "E S/T1415",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "1626",
+      "b02itdsc": "KH 235/45 R19 XLLTA91H3",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "28C03181A",
+      "b02sho": "C03",
+      "b02rem": "E S/T2350",
       "deptn": "제조3-2파트(G)"
     }
   ]
