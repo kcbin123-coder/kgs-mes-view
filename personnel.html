@@ -62,9 +62,11 @@
   </section>
 
   <footer class="note">
-    전반 = 현재원 + 잔업, 후반 = 현재원 + 조출로 계산합니다 (잔업·조출은 해당 교대에 붙는 인원 기준, 33명 상한).
+    전반 = 현재원 + 잔업 + 후반차×0.5 − 전반차×0.5, 후반 = 현재원 + 조출 + 전반차×0.5 − 후반차×0.5로 계산합니다
+    (잔업·조출은 해당 교대에 붙는 인원 기준, 33명 상한). 반차는 앞 4시간 쉬면 전반차, 뒷 4시간 쉬면 후반차입니다.
     부족은 필요 인원 33명에서 전반·후반을 뺀 값입니다. 현재원에는 휴근이 이미 포함돼 있습니다.
     날짜를 고르면 그날 투입인원 현황을 볼 수 있습니다. 내일·모레는 신청 등록분 기준이라 당일에 바뀔 수 있습니다.
+    날짜는 가동일 기준이라 당일 07:00부터 해당일로 표기하고, 새벽 07:00 전까지는 전날 표가 오늘로 나옵니다.
   </footer>
 </main>
 
@@ -104,14 +106,18 @@ function render(data) {
   var html = "<thead><tr><th>교대</th><th>조</th><th class='num'>현재원</th>" +
     "<th class='num'>전반</th><th class='num'>후반</th><th class='num'>부족(전반)</th>" +
     "<th class='num'>부족(후반)</th><th class='num'>휴근</th><th class='num'>잔업</th>" +
-    "<th class='num'>조출</th><th class='num'>년차</th><th class='num'>반차</th>" +
-    "<th class='num'>유휴</th><th class='num'>산재공상</th></tr></thead><tbody>";
+    "<th class='num'>조출</th><th class='num'>년차</th><th class='num'>전반차</th>" +
+    "<th class='num'>후반차</th><th class='num'>유휴</th><th class='num'>산재공상</th></tr></thead><tbody>";
   ["1", "2", "3"].forEach(function (s) {
     var now = f("nowp", s);
+    // 반차: ban21+교대 = 전반차(앞 4시간), ban22+교대 = 후반차(뒷 4시간)
+    // 현재원에는 반차 1명당 0.5가 이미 빠져 있어, 일하는 쪽 절반에 0.5를 되돌리고 쉬는 쪽에서 0.5를 더 뺀다
+    var banFirst = num(r["ban21" + s]);
+    var banSecond = num(r["ban22" + s]);
     // GER3150W 잔업(etwp)·조출(earp)은 붙는 교대 기준으로 이미 집계됨
     // 전반 = 현재원 + 그 교대 잔업, 후반 = 현재원 + 그 교대 조출, 33명 상한
-    var first = Math.min(33, now + f("etwp", s));
-    var second = Math.min(33, now + f("earp", s));
+    var first = Math.min(33, now + f("etwp", s) + 0.5 * banSecond - 0.5 * banFirst);
+    var second = Math.min(33, now + f("earp", s) + 0.5 * banFirst - 0.5 * banSecond);
     var short1 = Math.max(0, 33 - first);
     var short2 = Math.max(0, 33 - second);
     html += "<tr><td>" + SHIFT_NAME[s] + "</td><td>" + esc(r["gswork" + s] || "-") + "조</td>" +
@@ -121,8 +127,8 @@ function render(data) {
       "<td class='num" + (short2 > 0 ? " short" : "") + "'>" + fmt(short2) + "</td>" +
       "<td class='num'>" + fmt(f("holp", s)) + "</td><td class='num'>" + fmt(f("etwp", s)) +
       "</td><td class='num'>" + fmt(f("earp", s)) + "</td><td class='num'>" + fmt(f("yerp", s)) +
-      "</td><td class='num'>" + fmt(num(r["ban22" + s])) + "</td><td class='num'>" +
-      fmt(f("uhu", s)) + "</td><td class='num'>" + fmt(f("nwrk", s)) + "</td></tr>";
+      "</td><td class='num'>" + fmt(banFirst) + "</td><td class='num'>" + fmt(banSecond) +
+      "</td><td class='num'>" + fmt(f("uhu", s)) + "</td><td class='num'>" + fmt(f("nwrk", s)) + "</td></tr>";
   });
   html += "</tbody>";
   document.getElementById("shiftTable").innerHTML = html;
@@ -136,7 +142,15 @@ function render(data) {
     if (!list.length) { out += "<p class='empty'>명단이 없습니다.</p>"; return; }
     out += "<div class='tbl-wrap'><table><thead><tr><th>구분</th><th class='num'>인원</th><th>명단</th></tr></thead><tbody>";
     list.forEach(function (x) {
-      out += "<tr><td>" + esc(String(x.gwgubnstr || "").replace(/\s+/g, "")) +
+      var gubun = String(x.gwgubnstr || "").replace(/\s+/g, "");
+      if (gubun === "반차") {
+        // 명단에는 앞/뒤 표시가 없어 집계표 전반차·후반차 수로 표기한다
+        var bf = num(r["ban21" + s]), bs = num(r["ban22" + s]);
+        if (bf > 0 && bs === 0) gubun = "전반차";
+        else if (bs > 0 && bf === 0) gubun = "후반차";
+        else if (bf > 0 && bs > 0) gubun = "반차(전반 " + fmt(bf) + "·후반 " + fmt(bs) + ")";
+      }
+      out += "<tr><td>" + esc(gubun) +
         "</td><td class='num'>" + fmt(x.gwcnt) + "</td><td class='names'>" +
         esc(String(x.gwname || "").trim().split(/\s+/).join(", ")) + "</td></tr>";
     });
@@ -157,7 +171,9 @@ function load(file) {
 }
 
 function loadOffset(days) {
+  // 가동일 기준: 당일 07:00부터 해당일로 표기, 07:00 전에는 전날 가동일
   var d = new Date();
+  if (d.getHours() < 7) d.setDate(d.getDate() - 1);
   d.setDate(d.getDate() + days);
   var ymd = d.getFullYear() + "-" +
     String(d.getMonth() + 1).padStart(2, "0") + "-" +
@@ -177,7 +193,7 @@ document.getElementById("loadDateBtn").addEventListener("click", function () {
   load("personnel_" + v.replace(/-/g, "") + ".json");
 });
 
-load("personnel_latest.json");
+loadOffset(0);
 </script>
 </body>
 </html>
