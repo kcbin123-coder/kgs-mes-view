@@ -337,8 +337,8 @@ function renderKgToday(genDateStr) {
   if (today.getDay() === 1) {
     note.textContent = "월요일 금일 값은 휴일(토·일) 포함 입력분입니다. 전일(일요일)과 단순 비교하지 마세요.";
     note.style.display = "";
-  } else if (!t) {
-    note.textContent = "금일 중량 스크랩은 아직 입력 전입니다.";
+  } else if (!t || kgSum(t) === 0) {
+    note.textContent = "금일 중량 스크랩은 아직 입력 전입니다. (입력되면 매시간 갱신)";
     note.style.display = "";
   } else {
     note.style.display = "none";
