@@ -1,12 +1,12 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29 13:36:16",
+  "generated_at": "2026-12-29 13:46:27",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 8402,
+    "tires": 8406,
     "tests": 2160,
     "flagged": 13,
-    "candidates": 24,
+    "candidates": 23,
     "alarms_today": 0,
     "ge6_today": 0,
     "ge10_today": 0,
@@ -580,8 +580,8 @@
       "machine": "D06",
       "spec": "215/65 R16 04LKH353H",
       "last_date": "2026-12-28",
-      "median_abs_last2": 8.47,
-      "latest_abs_mean": 10.52,
+      "median_abs_last2": 8.14,
+      "latest_abs_mean": 9.86,
       "alarm": true,
       "tests": [
         {
@@ -714,15 +714,15 @@
           "testnos": [
             "762"
           ],
-          "n": 4,
-          "mean": -10.52,
-          "abs_mean": 10.52,
-          "median_abs": 8.84,
+          "n": 7,
+          "mean": -9.86,
+          "abs_mean": 9.86,
+          "median_abs": 8.93,
           "max_abs": 16.24,
-          "count_ge6": 4,
+          "count_ge6": 7,
           "count_ge10": 1,
           "count_pos": 0,
-          "count_neg": 4,
+          "count_neg": 7,
           "count_flipped": 0,
           "alarm": true,
           "samples": [
@@ -752,6 +752,27 @@
               "time": "13:00",
               "bulot": "D0628A044",
               "insp": "20261229130018",
+              "flipped": false
+            },
+            {
+              "value": -9.32,
+              "time": "13:22",
+              "bulot": "D0628A034",
+              "insp": "20261229132217",
+              "flipped": false
+            },
+            {
+              "value": -8.31,
+              "time": "13:33",
+              "bulot": "D0628A057",
+              "insp": "20261229133314",
+              "flipped": false
+            },
+            {
+              "value": -9.3,
+              "time": "13:42",
+              "bulot": "D0628A051",
+              "insp": "20261229134229",
               "flipped": false
             }
           ]
@@ -877,6 +898,21 @@
           "dt": "20261229130018",
           "value": -8.13,
           "flipped": false
+        },
+        {
+          "dt": "20261229132217",
+          "value": -9.32,
+          "flipped": false
+        },
+        {
+          "dt": "20261229133314",
+          "value": -8.31,
+          "flipped": false
+        },
+        {
+          "dt": "20261229134229",
+          "value": -9.3,
+          "flipped": false
         }
       ],
       "test_points": [
@@ -903,7 +939,7 @@
         {
           "date": "2026-12-28",
           "shift": "야간",
-          "abs_mean": 10.52
+          "abs_mean": 9.86
         }
       ],
       "full_series": [],
@@ -972,9 +1008,9 @@
       "basis": "구간+후반 상승 기준",
       "solo": false,
       "low_streak": 0,
-      "median_seg_last2": 8.47,
+      "median_seg_last2": 8.14,
       "median_full_last2": 6.71,
-      "latest_seg": 10.52,
+      "latest_seg": 9.86,
       "latest_full": 6.09,
       "form": "방향 편중형",
       "form_basis": "샘플",
@@ -7192,7 +7228,7 @@
       "operating": true,
       "pqty": 310,
       "bbon": 282.0,
-      "drat": 80.4,
+      "drat": 78.3,
       "detim": "12:26",
       "dstim": "07:00"
     },
@@ -7205,9 +7241,9 @@
       "basis": "샘플 본 최신 성형",
       "operating": true,
       "pqty": 350,
-      "bbon": 311.9,
+      "bbon": 322.9,
       "drat": 60.0,
-      "detim": "13:34",
+      "detim": "13:46",
       "dstim": "07:01"
     },
     {
@@ -7219,9 +7255,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 320,
-      "bbon": 331.3,
+      "bbon": 342.3,
       "drat": 88.3,
-      "detim": "13:36",
+      "detim": "13:46",
       "dstim": "07:00"
     },
     {
@@ -7233,9 +7269,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 320,
-      "bbon": 309.0,
+      "bbon": 319.0,
       "drat": 87.7,
-      "detim": "13:36",
+      "detim": "13:45",
       "dstim": "07:00"
     },
     {
@@ -7247,9 +7283,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 215,
-      "bbon": 183.8,
+      "bbon": 190.8,
       "drat": 75.7,
-      "detim": "13:35",
+      "detim": "13:45",
       "dstim": "07:02"
     },
     {
@@ -7261,9 +7297,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 170,
-      "bbon": 169.0,
+      "bbon": 172.0,
       "drat": 84.5,
-      "detim": "13:29",
+      "detim": "13:45",
       "dstim": "07:00"
     },
     {
@@ -7275,9 +7311,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 180,
-      "bbon": 201.2,
+      "bbon": 206.2,
       "drat": 58.0,
-      "detim": "13:35",
+      "detim": "13:45",
       "dstim": "07:00"
     },
     {
@@ -7303,9 +7339,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 250,
-      "bbon": 208.0,
+      "bbon": 215.0,
       "drat": 85.8,
-      "detim": "13:35",
+      "detim": "13:44",
       "dstim": "07:01"
     },
     {
@@ -7317,9 +7353,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 148,
-      "bbon": 156.8,
+      "bbon": 159.8,
       "drat": 25.4,
-      "detim": "13:36",
+      "detim": "13:40",
       "dstim": "07:01"
     },
     {
@@ -7331,9 +7367,9 @@
       "basis": "샘플 본 최신 성형",
       "operating": true,
       "pqty": 230,
-      "bbon": 163.0,
+      "bbon": 170.0,
       "drat": 72.8,
-      "detim": "13:31",
+      "detim": "13:45",
       "dstim": "07:01"
     },
     {
@@ -7401,9 +7437,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 410,
-      "bbon": 358.2,
+      "bbon": 367.2,
       "drat": 77.5,
-      "detim": "13:35",
+      "detim": "13:45",
       "dstim": "07:00"
     },
     {
@@ -7415,9 +7451,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 380,
-      "bbon": 279.0,
+      "bbon": 288.0,
       "drat": 91.9,
-      "detim": "13:35",
+      "detim": "13:45",
       "dstim": "07:01"
     },
     {
@@ -7429,9 +7465,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 210,
-      "bbon": 207.0,
+      "bbon": 210.0,
       "drat": 88.8,
-      "detim": "13:34",
+      "detim": "13:39",
       "dstim": "07:00"
     },
     {
@@ -7443,9 +7479,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 180,
-      "bbon": 171.9,
+      "bbon": 178.9,
       "drat": 82.4,
-      "detim": "13:34",
+      "detim": "13:45",
       "dstim": "07:01"
     },
     {
@@ -7471,9 +7507,9 @@
       "basis": "샘플 본 최신 성형",
       "operating": true,
       "pqty": 230,
-      "bbon": 215.0,
+      "bbon": 222.0,
       "drat": 88.7,
-      "detim": "13:35",
+      "detim": "13:45",
       "dstim": "07:03"
     },
     {
@@ -7485,9 +7521,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 220,
-      "bbon": 147.5,
+      "bbon": 152.5,
       "drat": 73.7,
-      "detim": "13:34",
+      "detim": "13:44",
       "dstim": "07:06"
     },
     {
@@ -7499,9 +7535,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 215,
-      "bbon": 202.8,
+      "bbon": 207.8,
       "drat": 79.5,
-      "detim": "13:36",
+      "detim": "13:46",
       "dstim": "07:01"
     },
     {
@@ -7513,9 +7549,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 245,
-      "bbon": 143.5,
+      "bbon": 148.5,
       "drat": 69.4,
-      "detim": "13:35",
+      "detim": "13:42",
       "dstim": "07:02"
     },
     {
@@ -7527,9 +7563,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 230,
-      "bbon": 159.0,
+      "bbon": 164.0,
       "drat": 72.7,
-      "detim": "13:35",
+      "detim": "13:45",
       "dstim": "07:00"
     }
   ],
@@ -7603,7 +7639,7 @@
         "operating": true,
         "pqty": 320,
         "drat": 88.3,
-        "detim": "13:36"
+        "detim": "13:46"
       },
       {
         "machine": "D01",
@@ -7611,13 +7647,13 @@
         "testnos": [
           "872"
         ],
-        "n": 2,
-        "mean": -0.96,
-        "abs_mean": 4.0,
+        "n": 3,
+        "mean": -0.86,
+        "abs_mean": 2.9,
         "count_ge6": 0,
         "count_ge10": 0,
         "count_pos": 1,
-        "count_neg": 1,
+        "count_neg": 2,
         "count_flipped": 0,
         "alarm": false,
         "recent10": [
@@ -7627,6 +7663,10 @@
           },
           {
             "value": -4.96,
+            "flipped": false
+          },
+          {
+            "value": -0.68,
             "flipped": false
           }
         ],
@@ -7644,6 +7684,13 @@
             "bulot": "D0129B088",
             "insp": "20261229133221",
             "flipped": false
+          },
+          {
+            "value": -0.68,
+            "time": "13:37",
+            "bulot": "D0129B082",
+            "insp": "20261229133757",
+            "flipped": false
           }
         ],
         "current_status": "이전 규격",
@@ -7651,7 +7698,7 @@
         "operating": true,
         "pqty": 215,
         "drat": 75.7,
-        "detim": "13:35"
+        "detim": "13:45"
       },
       {
         "machine": "D02",
@@ -7721,7 +7768,7 @@
         "operating": true,
         "pqty": 170,
         "drat": 84.5,
-        "detim": "13:29"
+        "detim": "13:45"
       },
       {
         "machine": "D02",
@@ -7780,7 +7827,7 @@
         "operating": true,
         "pqty": 170,
         "drat": 84.5,
-        "detim": "13:29"
+        "detim": "13:45"
       },
       {
         "machine": "D09",
@@ -7990,7 +8037,7 @@
         "operating": true,
         "pqty": 180,
         "drat": 82.4,
-        "detim": "13:34"
+        "detim": "13:45"
       },
       {
         "machine": "E09",
@@ -8060,7 +8107,7 @@
         "operating": true,
         "pqty": 215,
         "drat": 79.5,
-        "detim": "13:36"
+        "detim": "13:46"
       }
     ],
     "오후": [],
