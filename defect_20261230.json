@@ -1,29 +1,68 @@
 {
   "kind": "defect_3-2",
   "date": "20261230",
-  "generated_at": "2026-12-30 07:05:06",
+  "generated_at": "2026-12-30 08:05:07",
   "summary": {
-    "qaas560_rows": 0,
+    "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 0,
-    "qaas260_bon": 0,
-    "dept993_pcrtot": null,
-    "pcr_total_all_parts": 0,
-    "tbr_total_all_parts": 0
+    "qaas260_rows": 2,
+    "qaas260_bon": 2.0,
+    "dept993_pcrtot": 2.0,
+    "pcr_total_all_parts": 2.0,
+    "tbr_total_all_parts": 0.0
   },
-  "qaas560_rows": [],
+  "qaas560_rows": [
+    {
+      "tbraa": "0.0",
+      "tbrbb": "0.0",
+      "tbrcc": "0.0",
+      "pcraa": "2.0",
+      "pcrbb": "0.0",
+      "pcrcc": "0.0",
+      "pl07": "25",
+      "deptn": "제조3-2파트(G)",
+      "tbrtot": "0.0",
+      "dept": "993",
+      "pcrtot": "2.0"
+    }
+  ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "16",
+      "tbraa": "166",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "114",
+      "pcraa": "1499",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "16",
-      "pcrtotal": "114"
+      "tbrtotal": "166",
+      "pcrtotal": "1499"
     }
   ],
   "qaas250_rows": [],
-  "qaas260_rows": []
+  "qaas260_rows": [
+    {
+      "b02day": "20261230",
+      "b02tim": "0750",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "29D12358A",
+      "b02sho": "D12",
+      "b02rem": "반",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "0718",
+      "b02itdsc": "KH 185/65 R15 04LES31VH",
+      "b02cod": "P10",
+      "a06bna": "DENT",
+      "b02bon": "1",
+      "b02sno": "29D09006A",
+      "b02sho": "D09",
+      "b02rem": "1.11",
+      "deptn": "제조3-2파트(G)"
+    }
+  ]
 }
