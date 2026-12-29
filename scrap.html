@@ -41,7 +41,7 @@
 </style>
 </head>
 <body>
-<nav style="display:flex;gap:6px;align-items:center;background:#1f3a5f;padding:9px 14px;font-size:14px;"><a href="index.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">불량</a><span style="color:#fff;font-weight:bold;background:#3f6fb5;padding:4px 12px;border-radius:4px;">스크랩</span><a href="personnel.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">인원</a><a href="uf.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">성능추적</a><a href="condef.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">CON</a></nav>
+<nav style="display:flex;gap:6px;align-items:center;background:#1f3a5f;padding:9px 14px;font-size:14px;"><a href="index.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">불량</a><span style="color:#fff;font-weight:bold;background:#3f6fb5;padding:4px 12px;border-radius:4px;">스크랩</span><a href="personnel.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">인원</a><a href="uf.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">성능추적</a><a href="condef.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">CON</a><a href="gc.html" style="color:#c9d6e8;text-decoration:none;padding:4px 12px;border:1px solid #3f6fb5;border-radius:4px;">가류불가동</a></nav>
 <header>
   <h1>제조3-2파트 스크랩현황</h1>
   <div class="meta">조회 범위: <b id="rangeLabel">-</b> · 생성 시각: <b id="genAt">-</b></div>
@@ -59,6 +59,22 @@
   </div>
 </header>
 <main>
+  <section>
+    <h2>중량 스크랩 현황 (kg) <span class="sub">제조3-2파트 · STEEL / FABRIC / CASE(G/C) · 오늘·어제 입력 기준</span></h2>
+    <div class="tbl-wrap"><table id="kgTodayTable"></table></div>
+    <p class="empty" id="kgNote" style="display:none"></p>
+    <div class="controls" style="margin:12px 0 8px">
+      <label style="color:#33475e">기간
+        <input type="date" id="kgStart"> ~ <input type="date" id="kgEnd">
+      </label>
+      <button id="kgSearchBtn" type="button">조회</button>
+      <span id="kgMsg" style="color:#b07a00;font-size:13px"></span>
+    </div>
+    <div class="tbl-wrap"><table id="kgPeriodTable"></table></div>
+    <div class="tbl-wrap" style="margin-top:10px"><table id="kgDailyTable"></table></div>
+  </section>
+
+  <h2 style="font-size:16px;color:#1f3a5f;margin:22px 0 10px">G/C(CASE) 스크랩 현황 <span style="font-size:12px;color:#7a8a9e;font-weight:400">본수 · 호기/규격/사유별</span></h2>
   <div class="kpis">
     <div class="kpi main"><div class="kpi-label">제조3-2 스크랩 합계 (본)</div><div class="kpi-value" id="kpiTotal">-</div></div>
     <div class="kpi"><div class="kpi-label">전체 스크랩 (전 라인, 월 기준)</div><div class="kpi-value" id="kpiAll">-</div></div>
@@ -277,6 +293,120 @@ fetch("scrap_latest.json", { cache: "no-store" })
     }
   })
   .catch(function () { setMsg("scrap_latest.json을 읽지 못했습니다."); });
+
+// ---- 중량 스크랩 (kg): 금일/전일 + 기간 검색 ----
+var kgDays = {};   // "YYYYMMDD" -> {STEEL, FABRIC, CASE}
+var KG_MATS = ["STEEL", "FABRIC", "CASE"];
+var KG_LABEL = { STEEL: "STEEL", FABRIC: "FABRIC", CASE: "CASE (G/C)" };
+
+function kgFmt(v) {
+  return v == null ? "-" : Number(v).toLocaleString("ko-KR",
+    { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+}
+function kgSum(d) {
+  return d ? KG_MATS.reduce(function (a, m) { return a + (Number(d[m]) || 0); }, 0) : null;
+}
+function ymd(dateObj) {
+  return "" + dateObj.getFullYear() +
+    ("0" + (dateObj.getMonth() + 1)).slice(-2) +
+    ("0" + dateObj.getDate()).slice(-2);
+}
+
+function renderKgToday(genDateStr) {
+  var today = new Date(genDateStr + "T00:00:00");
+  var yest = new Date(today); yest.setDate(yest.getDate() - 1);
+  var tKey = ymd(today), yKey = ymd(yest);
+  var t = kgDays[tKey], y = kgDays[yKey];
+  var rows = KG_MATS.concat(["합계"]).map(function (m) {
+    var tv = m === "합계" ? kgSum(t) : (t ? t[m] : null);
+    var yv = m === "합계" ? kgSum(y) : (y ? y[m] : null);
+    var diff = (tv == null || yv == null) ? null : tv - yv;
+    var diffTxt = diff == null ? "-" :
+      (diff > 0 ? "+" : "") + kgFmt(diff);
+    var bold = m === "합계" ? " style='font-weight:700'" : "";
+    return "<tr" + bold + "><td>" + (KG_LABEL[m] || m) + "</td>" +
+      "<td class='num'>" + kgFmt(yv) + "</td>" +
+      "<td class='num'>" + kgFmt(tv) + "</td>" +
+      "<td class='num'>" + diffTxt + "</td></tr>";
+  }).join("");
+  table("kgTodayTable",
+    "<th>구분</th><th class='num'>전일 " + fmtDate(yKey) + " (kg)</th>" +
+    "<th class='num'>금일 " + fmtDate(tKey) + " (kg)</th><th class='num'>증감</th>",
+    rows);
+  var note = document.getElementById("kgNote");
+  if (today.getDay() === 1) {
+    note.textContent = "월요일 금일 값은 휴일(토·일) 포함 입력분입니다. 전일(일요일)과 단순 비교하지 마세요.";
+    note.style.display = "";
+  } else if (!t) {
+    note.textContent = "금일 중량 스크랩은 아직 입력 전입니다.";
+    note.style.display = "";
+  } else {
+    note.style.display = "none";
+  }
+}
+
+function renderKgPeriod(start, end) {
+  var keys = Object.keys(kgDays).filter(function (k) {
+    return k >= start && k <= end;
+  }).sort();
+  var sums = { STEEL: 0, FABRIC: 0, CASE: 0 };
+  keys.forEach(function (k) {
+    KG_MATS.forEach(function (m) { sums[m] += Number(kgDays[k][m]) || 0; });
+  });
+  table("kgPeriodTable",
+    "<th>기간 합계 " + fmtDate(start) + " ~ " + fmtDate(end) + "</th>" +
+    "<th class='num'>STEEL</th><th class='num'>FABRIC</th>" +
+    "<th class='num'>CASE (G/C)</th><th class='num'>합계</th>",
+    "<tr><td>" + keys.length + "일</td>" +
+    KG_MATS.map(function (m) {
+      return "<td class='num'>" + kgFmt(sums[m]) + "</td>";
+    }).join("") +
+    "<td class='num' style='font-weight:700'>" + kgFmt(kgSum(sums)) + "</td></tr>");
+  table("kgDailyTable",
+    "<th>날짜</th><th class='num'>STEEL</th><th class='num'>FABRIC</th>" +
+    "<th class='num'>CASE (G/C)</th><th class='num'>합계</th>",
+    keys.map(function (k) {
+      var d = kgDays[k];
+      var dow = "일월화수목금토"[new Date(
+        k.slice(0, 4) + "-" + k.slice(4, 6) + "-" + k.slice(6, 8) +
+        "T00:00:00").getDay()];
+      return "<tr><td>" + fmtDate(k) + " (" + dow + ")</td>" +
+        KG_MATS.map(function (m) {
+          return "<td class='num'>" + kgFmt(d[m]) + "</td>";
+        }).join("") +
+        "<td class='num'>" + kgFmt(kgSum(d)) + "</td></tr>";
+    }).join(""));
+  document.getElementById("kgMsg").textContent = keys.length
+    ? "" : "해당 기간 중량 데이터가 없습니다.";
+}
+
+document.getElementById("kgSearchBtn").addEventListener("click", function () {
+  var s = document.getElementById("kgStart").value;
+  var e = document.getElementById("kgEnd").value;
+  if (!s || !e) {
+    document.getElementById("kgMsg").textContent = "시작·종료 날짜를 선택하세요.";
+    return;
+  }
+  if (s > e) { var t = s; s = e; e = t; }
+  renderKgPeriod(s.replace(/-/g, ""), e.replace(/-/g, ""));
+});
+
+fetch("scrap_kg.json", { cache: "no-store" })
+  .then(function (res) { if (!res.ok) throw new Error(res.status); return res.json(); })
+  .then(function (d) {
+    (d.days || []).forEach(function (x) { kgDays[x.date] = x; });
+    var genDate = (d.generated_at || "").slice(0, 10);
+    renderKgToday(genDate);
+    var monthStart = genDate.slice(0, 8) + "01";
+    document.getElementById("kgStart").value = monthStart;
+    document.getElementById("kgEnd").value = genDate;
+    renderKgPeriod(monthStart.replace(/-/g, ""), genDate.replace(/-/g, ""));
+  })
+  .catch(function () {
+    document.getElementById("kgMsg").textContent =
+      "중량 데이터(scrap_kg.json)가 아직 없습니다. 수집기를 한 번 실행해 주세요.";
+    table("kgTodayTable", "", "");
+  });
 </script>
 </body>
 </html>
