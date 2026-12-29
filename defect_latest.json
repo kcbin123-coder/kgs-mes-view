@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261229",
-  "generated_at": "2026-12-30 03:05:06",
+  "generated_at": "2026-12-30 04:05:05",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 16,
-    "qaas260_rows": 41,
-    "qaas260_bon": 41.0,
-    "dept993_pcrtot": 44.0,
-    "pcr_total_all_parts": 44.0,
+    "qaas260_rows": 45,
+    "qaas260_bon": 45.0,
+    "dept993_pcrtot": 48.0,
+    "pcr_total_all_parts": 48.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "17.0",
       "pcrbb": "17.0",
-      "pcrcc": "10.0",
+      "pcrcc": "14.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "44.0"
+      "pcrtot": "48.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1166",
       "tbrbb": "1180",
-      "tbrcc": "614",
+      "tbrcc": "776",
       "pcraa": "11215",
       "pcrbb": "11492",
-      "pcrcc": "5591",
-      "tbrtotal": "2960",
-      "pcrtotal": "28298"
+      "pcrcc": "6936",
+      "tbrtotal": "3122",
+      "pcrtotal": "29643"
     }
   ],
   "qaas250_rows": [
@@ -675,6 +675,54 @@
       "b02sno": "29E06142B",
       "b02sho": "E06",
       "b02rem": "-12.5",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "0314",
+      "b02itdsc": "KH 235/55 R17 XLLPS723Y",
+      "b02cod": "P01",
+      "a06bna": "RFV",
+      "b02bon": "1",
+      "b02sno": "18E10011C",
+      "b02sho": "E10",
+      "b02rem": "N 16.8",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "0331",
+      "b02itdsc": "KH 235/55 R19 XLLVX51EE",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "22C03328D",
+      "b02sho": "C03",
+      "b02rem": "G -12.7",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "0333",
+      "b02itdsc": "KH 235/55 R19 XLLVX51EE",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "22C03329D",
+      "b02sho": "C03",
+      "b02rem": "G 14.4",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "0353",
+      "b02itdsc": "KH 215/55 R18 XLLPS71EE",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "19E09043B",
+      "b02sho": "E09",
+      "b02rem": "G-15.8",
       "deptn": "제조3-2파트(G)"
     }
   ]
