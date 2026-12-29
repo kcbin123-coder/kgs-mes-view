@@ -1,12 +1,12 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-30 06:46:07",
+  "generated_at": "2026-12-30 06:56:23",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 8502,
+    "tires": 8503,
     "tests": 2184,
     "flagged": 12,
-    "candidates": 23,
+    "candidates": 24,
     "alarms_today": 0,
     "ge6_today": 4,
     "ge10_today": 0,
@@ -6479,7 +6479,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 320,
-      "bbon": 369.3,
+      "bbon": 370.3,
       "drat": 98.3,
       "detim": "",
       "dstim": ""
@@ -6493,7 +6493,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 320,
-      "bbon": 399.7,
+      "bbon": 400.7,
       "drat": 89.8,
       "detim": "",
       "dstim": ""
@@ -8804,18 +8804,22 @@
         "testnos": [
           "651"
         ],
-        "n": 1,
-        "mean": -0.83,
-        "abs_mean": 0.83,
+        "n": 2,
+        "mean": -2.6,
+        "abs_mean": 2.6,
         "count_ge6": 0,
         "count_ge10": 0,
         "count_pos": 0,
-        "count_neg": 1,
+        "count_neg": 2,
         "count_flipped": 0,
         "alarm": false,
         "recent10": [
           {
             "value": -0.83,
+            "flipped": false
+          },
+          {
+            "value": -4.36,
             "flipped": false
           }
         ],
@@ -8825,6 +8829,13 @@
             "time": "06:24",
             "bulot": "E1129A144",
             "insp": "20261230062432",
+            "flipped": false
+          },
+          {
+            "value": -4.36,
+            "time": "06:35",
+            "bulot": "E1129A142",
+            "insp": "20261230063539",
             "flipped": false
           }
         ],
