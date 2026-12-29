@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261229",
-  "generated_at": "2026-12-29 13:05:08",
+  "generated_at": "2026-12-29 14:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 23,
-    "qaas260_bon": 23.0,
-    "dept993_pcrtot": 24.0,
-    "pcr_total_all_parts": 24.0,
+    "qaas260_rows": 28,
+    "qaas260_bon": 28.0,
+    "dept993_pcrtot": 29.0,
+    "pcr_total_all_parts": 29.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "24.0",
+      "pcraa": "29.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "24.0"
+      "pcrtot": "29.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "852",
+      "tbraa": "1022",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "8523",
+      "pcraa": "9898",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "852",
-      "pcrtotal": "8523"
+      "tbrtotal": "1022",
+      "pcrtotal": "9898"
     }
   ],
   "qaas250_rows": [],
@@ -133,6 +133,30 @@
       "b02bon": "1",
       "b02sno": "14E11144B",
       "b02sho": "E11",
+      "b02rem": "WIRE사 이탈성형",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "1330",
+      "b02itdsc": "KH 245/45 R20 XLLPS713L",
+      "b02cod": "F07",
+      "a06bna": "바닥이물(흙,찌거기)",
+      "b02bon": "1",
+      "b02sno": "28C02189A",
+      "b02sho": "C02",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "1336",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "C11",
+      "a06bna": "WIRE/CORD사　이탈（성형）",
+      "b02bon": "1",
+      "b02sno": "29D12070B",
+      "b02sho": "D12",
       "b02rem": "WIRE사 이탈성형",
       "deptn": "제조3-2파트(G)"
     },
@@ -314,6 +338,42 @@
       "b02sno": "28D06054A",
       "b02sho": "D06",
       "b02rem": "11.1",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "1325",
+      "b02itdsc": "KH 185/70 R14 04LTA217M",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "12D04100D",
+      "b02sho": "D04",
+      "b02rem": "G-13.4",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "1322",
+      "b02itdsc": "KH 235/60 R18 XLLHP723N",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "28E01127C",
+      "b02sho": "E01",
+      "b02rem": "(E) L:55.0",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261229",
+      "b02tim": "1345",
+      "b02itdsc": "KH 245/40 R19 XLLTA517M",
+      "b02cod": "P02",
+      "a06bna": "R*H",
+      "b02bon": "1",
+      "b02sno": "25C04057A",
+      "b02sho": "C04",
+      "b02rem": "N 11.1",
       "deptn": "제조3-2파트(G)"
     }
   ]
