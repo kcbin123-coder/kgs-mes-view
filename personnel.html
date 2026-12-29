@@ -150,9 +150,17 @@ function render(data) {
         else if (bs > 0 && bf === 0) gubun = "후반차";
         else if (bf > 0 && bs > 0) gubun = "반차(전반 " + fmt(bf) + "·후반 " + fmt(bs) + ")";
       }
+      var names = String(x.gwname || "").trim().split(/\s+/).filter(Boolean);
+      if (gubun === "년차" || gubun === "휴근") {
+        // 인원현황표 기준 교체원·유니포미티(U/F) 표기
+        var ROLE = { "배철휘":"교체원","김병주":"교체원","최경진":"교체원","김정호":"교체원",
+                     "최영훈":"교체원","김민석":"교체원","허윤식":"교체원","조재영":"교체원",
+                     "이봉열":"U/F","윤재학":"U/F","안규홍":"U/F","박재춘":"U/F" };
+        names = names.map(function (n) { return ROLE[n] ? n + "(" + ROLE[n] + ")" : n; });
+      }
       out += "<tr><td>" + esc(gubun) +
         "</td><td class='num'>" + fmt(x.gwcnt) + "</td><td class='names'>" +
-        esc(String(x.gwname || "").trim().split(/\s+/).join(", ")) + "</td></tr>";
+        esc(names.join(", ")) + "</td></tr>";
     });
     out += "</tbody></table></div>";
   });
