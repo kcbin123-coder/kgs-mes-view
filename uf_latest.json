@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29 09:06:12",
+  "generated_at": "2026-12-29 12:06:05",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) · 제조3-2 25대",
   "machines_32": [
     "C02",
@@ -30,9 +30,9 @@
     "E11"
   ],
   "summary": {
-    "records": 8604,
-    "pairs": 428,
-    "flagged": 65,
+    "records": 8624,
+    "pairs": 432,
+    "flagged": 67,
     "dispersion": 27,
     "improving": 16
   },
@@ -4876,6 +4876,258 @@
     },
     {
       "key": [
+        "E09",
+        "215/50 R17 RFLKU213W",
+        "LRO"
+      ],
+      "machine": "E09",
+      "spec": "215/50 R17 RFLKU213W",
+      "metric": "LRO",
+      "n": 6,
+      "recent": 0.73,
+      "baseline": 0.59,
+      "pct": 23.5,
+      "spike_pct": 49.2,
+      "exceed_recent": 0.0,
+      "exceed_base": 0.0,
+      "exceed_rise_pp": 0.0,
+      "show": true,
+      "form": "급격 악화",
+      "form_detail": "2026-11-01부터",
+      "slope_per10_pct": 58.1,
+      "mk_significant": false,
+      "ewma_ucl": 0.7,
+      "improving": false,
+      "dispersion": null,
+      "series": [
+        {
+          "date": "2026-10-20",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.71
+        },
+        {
+          "date": "2026-10-21",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.57
+        },
+        {
+          "date": "2026-10-23",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.49
+        },
+        {
+          "date": "2026-10-26",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.65
+        },
+        {
+          "date": "2026-11-01",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.67
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.89
+        }
+      ],
+      "daily": [
+        {
+          "date": "2026-10-20",
+          "value": 0.71
+        },
+        {
+          "date": "2026-10-21",
+          "value": 0.57
+        },
+        {
+          "date": "2026-10-23",
+          "value": 0.49
+        },
+        {
+          "date": "2026-10-26",
+          "value": 0.65
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.67
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.89
+        }
+      ],
+      "shift_daily": [
+        {
+          "date": "2026-10-26",
+          "shift": "오후",
+          "value": 0.65
+        },
+        {
+          "date": "2026-11-01",
+          "shift": "오전",
+          "value": 0.67
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 0.89
+        }
+      ],
+      "last10": [
+        0.71,
+        0.57,
+        0.49,
+        0.65,
+        0.67,
+        0.89
+      ],
+      "last10_dates": [
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-11-01",
+        "2026-12-29"
+      ],
+      "last_date": "2026-12-29",
+      "first_date": "2026-10-20",
+      "changepoint_date": "2026-11-01"
+    },
+    {
+      "key": [
+        "E09",
+        "215/50 R17 RFLKU213W",
+        "RFV"
+      ],
+      "machine": "E09",
+      "spec": "215/50 R17 RFLKU213W",
+      "metric": "RFV",
+      "n": 6,
+      "recent": 6.4,
+      "baseline": 5.9,
+      "pct": 8.5,
+      "spike_pct": 43.6,
+      "exceed_recent": 8.3,
+      "exceed_base": 0.0,
+      "exceed_rise_pp": 8.3,
+      "show": true,
+      "form": "급격 악화",
+      "form_detail": "최근 1개 +43.6% 급등",
+      "slope_per10_pct": -4.7,
+      "mk_significant": false,
+      "ewma_ucl": 6.68,
+      "improving": false,
+      "dispersion": null,
+      "series": [
+        {
+          "date": "2026-10-20",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 6.57
+        },
+        {
+          "date": "2026-10-21",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 5.04
+        },
+        {
+          "date": "2026-10-23",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 6.08
+        },
+        {
+          "date": "2026-10-26",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 5.77
+        },
+        {
+          "date": "2026-11-01",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 4.96
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 8.47
+        }
+      ],
+      "daily": [
+        {
+          "date": "2026-10-20",
+          "value": 6.57
+        },
+        {
+          "date": "2026-10-21",
+          "value": 5.04
+        },
+        {
+          "date": "2026-10-23",
+          "value": 6.08
+        },
+        {
+          "date": "2026-10-26",
+          "value": 5.77
+        },
+        {
+          "date": "2026-11-01",
+          "value": 4.96
+        },
+        {
+          "date": "2026-12-29",
+          "value": 8.47
+        }
+      ],
+      "shift_daily": [
+        {
+          "date": "2026-10-26",
+          "shift": "오후",
+          "value": 5.77
+        },
+        {
+          "date": "2026-11-01",
+          "shift": "오전",
+          "value": 4.96
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 8.47
+        }
+      ],
+      "last10": [
+        6.57,
+        5.04,
+        6.08,
+        5.77,
+        4.96,
+        8.47
+      ],
+      "last10_dates": [
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-11-01",
+        "2026-12-29"
+      ],
+      "last_date": "2026-12-29",
+      "first_date": "2026-10-20",
+      "changepoint_date": "2026-11-01"
+    },
+    {
+      "key": [
         "D01",
         "205/50 R16 04LMU11",
         "RFV"
@@ -5065,186 +5317,6 @@
       "last_date": "2026-11-30",
       "first_date": "2026-10-21",
       "changepoint_date": "2026-10-31"
-    },
-    {
-      "key": [
-        "D11",
-        "245/40 R18 RFLKU213W",
-        "BAL"
-      ],
-      "machine": "D11",
-      "spec": "245/40 R18 RFLKU213W",
-      "metric": "BAL",
-      "n": 11,
-      "recent": 0.36,
-      "baseline": 0.24,
-      "pct": 49.8,
-      "spike_pct": 38.4,
-      "exceed_recent": 0.0,
-      "exceed_base": 0.0,
-      "exceed_rise_pp": 0.0,
-      "show": true,
-      "form": "급격 악화",
-      "form_detail": "2026-12-12부터",
-      "slope_per10_pct": 67.4,
-      "mk_significant": false,
-      "ewma_ucl": 0.33,
-      "improving": false,
-      "dispersion": null,
-      "series": [
-        {
-          "date": "2026-10-21",
-          "time": "23:00",
-          "shift": "야간",
-          "value": 0.28
-        },
-        {
-          "date": "2026-11-07",
-          "time": "07:00",
-          "shift": "오전",
-          "value": 0.29
-        },
-        {
-          "date": "2026-11-08",
-          "time": "15:00",
-          "shift": "오후",
-          "value": 0.1
-        },
-        {
-          "date": "2026-11-09",
-          "time": "07:00",
-          "shift": "오전",
-          "value": 0.28
-        },
-        {
-          "date": "2026-11-10",
-          "time": "15:00",
-          "shift": "오후",
-          "value": 0.17
-        },
-        {
-          "date": "2026-11-11",
-          "time": "23:00",
-          "shift": "야간",
-          "value": 0.24
-        },
-        {
-          "date": "2026-11-13",
-          "time": "07:00",
-          "shift": "오전",
-          "value": 0.17
-        },
-        {
-          "date": "2026-12-12",
-          "time": "07:00",
-          "shift": "오전",
-          "value": 0.4
-        },
-        {
-          "date": "2026-12-13",
-          "time": "15:00",
-          "shift": "오후",
-          "value": 0.41
-        },
-        {
-          "date": "2026-12-15",
-          "time": "15:00",
-          "shift": "오후",
-          "value": 0.34
-        },
-        {
-          "date": "2026-12-17",
-          "time": "15:00",
-          "shift": "오후",
-          "value": 0.34
-        }
-      ],
-      "daily": [
-        {
-          "date": "2026-11-07",
-          "value": 0.29
-        },
-        {
-          "date": "2026-11-08",
-          "value": 0.1
-        },
-        {
-          "date": "2026-11-09",
-          "value": 0.28
-        },
-        {
-          "date": "2026-11-10",
-          "value": 0.17
-        },
-        {
-          "date": "2026-11-11",
-          "value": 0.24
-        },
-        {
-          "date": "2026-11-13",
-          "value": 0.17
-        },
-        {
-          "date": "2026-12-12",
-          "value": 0.4
-        },
-        {
-          "date": "2026-12-13",
-          "value": 0.41
-        },
-        {
-          "date": "2026-12-15",
-          "value": 0.34
-        },
-        {
-          "date": "2026-12-17",
-          "value": 0.34
-        }
-      ],
-      "shift_daily": [
-        {
-          "date": "2026-12-13",
-          "shift": "오후",
-          "value": 0.41
-        },
-        {
-          "date": "2026-12-15",
-          "shift": "오후",
-          "value": 0.34
-        },
-        {
-          "date": "2026-12-17",
-          "shift": "오후",
-          "value": 0.34
-        }
-      ],
-      "last10": [
-        0.29,
-        0.1,
-        0.28,
-        0.17,
-        0.24,
-        0.17,
-        0.4,
-        0.41,
-        0.34,
-        0.34
-      ],
-      "last10_dates": [
-        "2026-11-07",
-        "2026-11-08",
-        "2026-11-09",
-        "2026-11-10",
-        "2026-11-11",
-        "2026-11-13",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-15",
-        "2026-12-17"
-      ],
-      "last_date": "2026-12-17",
-      "first_date": "2026-10-21",
-      "changepoint_date": "2026-12-12"
     },
     {
       "key": [
@@ -9313,13 +9385,13 @@
       "spec": "225/40 R18 XLLKU273W",
       "metric": "RFV",
       "n": 14,
-      "recent": 8.67,
+      "recent": 8.62,
       "baseline": 7.06,
-      "pct": 22.9,
-      "spike_pct": 10.8,
-      "exceed_recent": 10.0,
+      "pct": 22.2,
+      "spike_pct": 8.8,
+      "exceed_recent": 9.1,
       "exceed_base": 0.0,
-      "exceed_rise_pp": 10.0,
+      "exceed_rise_pp": 9.1,
       "show": true,
       "form": "서서히 악화",
       "form_detail": "최근 20개 기울기 10개당 +32.1%",
@@ -9411,7 +9483,7 @@
           "date": "2026-12-29",
           "time": "07:00",
           "shift": "오전",
-          "value": 7.82
+          "value": 7.68
         }
       ],
       "daily": [
@@ -9453,7 +9525,7 @@
         },
         {
           "date": "2026-12-29",
-          "value": 7.82
+          "value": 7.68
         }
       ],
       "shift_daily": [
@@ -9475,7 +9547,7 @@
         {
           "date": "2026-12-29",
           "shift": "오전",
-          "value": 7.82
+          "value": 7.68
         }
       ],
       "last10": [
@@ -9488,7 +9560,7 @@
         5.88,
         8.01,
         10.19,
-        7.82
+        7.68
       ],
       "last10_dates": [
         "2026-11-09",
@@ -9649,26 +9721,26 @@
       "machine": "C04",
       "spec": "235/35 R19 XLLHA323Y",
       "metric": "BAL",
-      "n": 6,
-      "recent": 0.49,
-      "baseline": 0.35,
-      "pct": 39.0,
-      "spike_pct": 94.5,
+      "n": 7,
+      "recent": 0.57,
+      "baseline": 0.36,
+      "pct": 59.3,
+      "spike_pct": 70.8,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "급격 악화",
-      "form_detail": "2026-12-06부터",
-      "slope_per10_pct": 81.9,
+      "form_detail": "2026-12-26부터",
+      "slope_per10_pct": 126.5,
       "mk_significant": true,
       "ewma_ucl": 0.38,
       "improving": false,
       "dispersion": {
         "kind": "테스트 간 편차",
         "base": 0.03,
-        "recent": 0.17,
-        "ratio": 5.6
+        "recent": 0.14,
+        "ratio": 5.3
       },
       "series": [
         {
@@ -9706,6 +9778,12 @@
           "time": "23:00",
           "shift": "야간",
           "value": 0.68
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.61
         }
       ],
       "daily": [
@@ -9732,14 +9810,13 @@
         {
           "date": "2026-12-26",
           "value": 0.68
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.61
         }
       ],
       "shift_daily": [
-        {
-          "date": "2026-12-04",
-          "shift": "오후",
-          "value": 0.37
-        },
         {
           "date": "2026-12-06",
           "shift": "오전",
@@ -9749,6 +9826,11 @@
           "date": "2026-12-26",
           "shift": "야간",
           "value": 0.68
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 0.61
         }
       ],
       "last10": [
@@ -9757,7 +9839,8 @@
         0.39,
         0.37,
         0.41,
-        0.68
+        0.68,
+        0.61
       ],
       "last10_dates": [
         "2026-11-02",
@@ -9765,11 +9848,12 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-06",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-29"
       ],
-      "last_date": "2026-12-26",
+      "last_date": "2026-12-29",
       "first_date": "2026-11-02",
-      "changepoint_date": "2026-12-06"
+      "changepoint_date": "2026-12-26"
     },
     {
       "key": [
@@ -12309,6 +12393,132 @@
     },
     {
       "key": [
+        "E11",
+        "225/40 R18 XLLKU273W",
+        "LFV"
+      ],
+      "machine": "E11",
+      "spec": "225/40 R18 XLLKU273W",
+      "metric": "LFV",
+      "n": 6,
+      "recent": 5.19,
+      "baseline": 4.35,
+      "pct": 19.4,
+      "spike_pct": 41.3,
+      "exceed_recent": 0.0,
+      "exceed_base": 0.0,
+      "exceed_rise_pp": 0.0,
+      "show": true,
+      "form": "급격 악화",
+      "form_detail": "최근 1개 +41.3% 급등",
+      "slope_per10_pct": 81.5,
+      "mk_significant": false,
+      "ewma_ucl": 4.87,
+      "improving": false,
+      "dispersion": null,
+      "series": [
+        {
+          "date": "2026-12-05",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 3.77
+        },
+        {
+          "date": "2026-12-07",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 4.47
+        },
+        {
+          "date": "2026-12-08",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 4.8
+        },
+        {
+          "date": "2026-12-26",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 4.83
+        },
+        {
+          "date": "2026-12-27",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 4.6
+        },
+        {
+          "date": "2026-12-28",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 6.14
+        }
+      ],
+      "daily": [
+        {
+          "date": "2026-12-05",
+          "value": 3.77
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4.47
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4.8
+        },
+        {
+          "date": "2026-12-26",
+          "value": 4.83
+        },
+        {
+          "date": "2026-12-27",
+          "value": 4.6
+        },
+        {
+          "date": "2026-12-28",
+          "value": 6.14
+        }
+      ],
+      "shift_daily": [
+        {
+          "date": "2026-12-26",
+          "shift": "오전",
+          "value": 4.83
+        },
+        {
+          "date": "2026-12-27",
+          "shift": "오전",
+          "value": 4.6
+        },
+        {
+          "date": "2026-12-28",
+          "shift": "야간",
+          "value": 6.14
+        }
+      ],
+      "last10": [
+        3.77,
+        4.47,
+        4.8,
+        4.83,
+        4.6,
+        6.14
+      ],
+      "last10_dates": [
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28"
+      ],
+      "last_date": "2026-12-28",
+      "first_date": "2026-12-05",
+      "changepoint_date": "2026-12-08"
+    },
+    {
+      "key": [
         "D07",
         "195/50 R16 XLLHS513V",
         "RFV"
@@ -12582,6 +12792,311 @@
     }
   ],
   "falling_machines": [
+    {
+      "key": [
+        "C04",
+        "",
+        "BAL"
+      ],
+      "machine": "C04",
+      "spec": "",
+      "metric": "BAL",
+      "n": 174,
+      "recent": 0.36,
+      "baseline": 0.36,
+      "pct": 1.8,
+      "spike_pct": 69.9,
+      "exceed_recent": 0.0,
+      "exceed_base": 0.0,
+      "exceed_rise_pp": 0.0,
+      "show": true,
+      "form": "급격 악화",
+      "form_detail": "최근 1개 +69.9% 급등",
+      "slope_per10_pct": 2.6,
+      "mk_significant": false,
+      "ewma_ucl": 0.57,
+      "improving": false,
+      "dispersion": null,
+      "series": [
+        {
+          "date": "2026-12-18",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.35
+        },
+        {
+          "date": "2026-12-18",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.24
+        },
+        {
+          "date": "2026-12-18",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.17
+        },
+        {
+          "date": "2026-12-19",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.15
+        },
+        {
+          "date": "2026-12-19",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.24
+        },
+        {
+          "date": "2026-12-19",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.48
+        },
+        {
+          "date": "2026-12-20",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.12
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.77
+        },
+        {
+          "date": "2026-12-20",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.15
+        },
+        {
+          "date": "2026-12-20",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.15
+        },
+        {
+          "date": "2026-12-21",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.22
+        },
+        {
+          "date": "2026-12-21",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.43
+        },
+        {
+          "date": "2026-12-22",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.26
+        },
+        {
+          "date": "2026-12-22",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.29
+        },
+        {
+          "date": "2026-12-22",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.71
+        },
+        {
+          "date": "2026-12-22",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.15
+        },
+        {
+          "date": "2026-12-23",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.23
+        },
+        {
+          "date": "2026-12-23",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.21
+        },
+        {
+          "date": "2026-12-23",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.59
+        },
+        {
+          "date": "2026-12-24",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.22
+        },
+        {
+          "date": "2026-12-25",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.26
+        },
+        {
+          "date": "2026-12-25",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.57
+        },
+        {
+          "date": "2026-12-25",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.49
+        },
+        {
+          "date": "2026-12-25",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.17
+        },
+        {
+          "date": "2026-12-26",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.68
+        },
+        {
+          "date": "2026-12-27",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.4
+        },
+        {
+          "date": "2026-12-27",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.2
+        },
+        {
+          "date": "2026-12-28",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.33
+        },
+        {
+          "date": "2026-12-28",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.16
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.61
+        }
+      ],
+      "daily": [
+        {
+          "date": "2026-12-20",
+          "value": 0.3
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.32
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0.35
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0.34
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0.22
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0.37
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0.68
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0.3
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0.24
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.61
+        }
+      ],
+      "shift_daily": [
+        {
+          "date": "2026-12-27",
+          "shift": "오후",
+          "value": 0.4
+        },
+        {
+          "date": "2026-12-27",
+          "shift": "야간",
+          "value": 0.2
+        },
+        {
+          "date": "2026-12-28",
+          "shift": "오전",
+          "value": 0.33
+        },
+        {
+          "date": "2026-12-28",
+          "shift": "오후",
+          "value": 0.16
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 0.61
+        }
+      ],
+      "last10": [
+        0.26,
+        0.57,
+        0.49,
+        0.17,
+        0.68,
+        0.4,
+        0.2,
+        0.33,
+        0.16,
+        0.61
+      ],
+      "last10_dates": [
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "last_date": "2026-12-29",
+      "first_date": "2026-10-18",
+      "changepoint_date": "2026-12-23",
+      "main_spec": "235/40 R19 XLLPS713Y"
+    },
     {
       "key": [
         "C05",
@@ -13832,17 +14347,17 @@
       "spec": "",
       "metric": "LFV",
       "n": 118,
-      "recent": 6.28,
+      "recent": 6.38,
       "baseline": 4.67,
-      "pct": 34.5,
-      "spike_pct": 29.7,
+      "pct": 36.7,
+      "spike_pct": 36.2,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "급격 악화",
       "form_detail": "2026-12-28부터",
-      "slope_per10_pct": 3.8,
+      "slope_per10_pct": 4.6,
       "mk_significant": false,
       "ewma_ucl": 5.45,
       "improving": false,
@@ -14026,7 +14541,7 @@
           "date": "2026-12-29",
           "time": "07:00",
           "shift": "오전",
-          "value": 6.05
+          "value": 6.35
         }
       ],
       "daily": [
@@ -14068,7 +14583,7 @@
         },
         {
           "date": "2026-12-29",
-          "value": 6.05
+          "value": 6.35
         }
       ],
       "shift_daily": [
@@ -14095,7 +14610,7 @@
         {
           "date": "2026-12-29",
           "shift": "오전",
-          "value": 6.05
+          "value": 6.35
         }
       ],
       "last10": [
@@ -14108,7 +14623,7 @@
         4.77,
         5.39,
         7.39,
-        6.05
+        6.35
       ],
       "last10_dates": [
         "2026-12-24",
@@ -14137,13 +14652,13 @@
       "spec": "",
       "metric": "RFV",
       "n": 118,
-      "recent": 8.67,
+      "recent": 8.62,
       "baseline": 7.44,
-      "pct": 16.5,
-      "spike_pct": 5.1,
-      "exceed_recent": 10.0,
+      "pct": 15.9,
+      "spike_pct": 3.2,
+      "exceed_recent": 9.1,
       "exceed_base": 0.0,
-      "exceed_rise_pp": 10.0,
+      "exceed_rise_pp": 9.1,
       "show": true,
       "form": "악화",
       "form_detail": "",
@@ -14331,7 +14846,7 @@
           "date": "2026-12-29",
           "time": "07:00",
           "shift": "오전",
-          "value": 7.82
+          "value": 7.68
         }
       ],
       "daily": [
@@ -14373,7 +14888,7 @@
         },
         {
           "date": "2026-12-29",
-          "value": 7.82
+          "value": 7.68
         }
       ],
       "shift_daily": [
@@ -14400,7 +14915,7 @@
         {
           "date": "2026-12-29",
           "shift": "오전",
-          "value": 7.82
+          "value": 7.68
         }
       ],
       "last10": [
@@ -14413,7 +14928,7 @@
         6.88,
         8.01,
         10.19,
-        7.82
+        7.68
       ],
       "last10_dates": [
         "2026-12-24",
@@ -18577,29 +19092,23 @@
       "machine": "D09",
       "spec": "",
       "metric": "BAL",
-      "n": 96,
-      "recent": 0.2,
+      "n": 97,
+      "recent": 0.19,
       "baseline": 0.1,
-      "pct": 109.8,
-      "spike_pct": 149.5,
+      "pct": 88.7,
+      "spike_pct": 162.6,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "악화",
       "form_detail": "",
-      "slope_per10_pct": 0.0,
+      "slope_per10_pct": 13.1,
       "mk_significant": false,
       "ewma_ucl": 0.23,
       "improving": false,
       "dispersion": null,
       "series": [
-        {
-          "date": "2026-11-24",
-          "time": "15:00",
-          "shift": "오후",
-          "value": 0.15
-        },
         {
           "date": "2026-11-24",
           "time": "23:00",
@@ -18772,14 +19281,16 @@
           "date": "2026-12-28",
           "time": "23:00",
           "shift": "야간",
-          "value": 0.24
+          "value": 0.23
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.26
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-06",
-          "value": 0.0
-        },
         {
           "date": "2026-12-07",
           "value": 0.35
@@ -18814,15 +19325,14 @@
         },
         {
           "date": "2026-12-28",
-          "value": 0.24
+          "value": 0.23
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.26
         }
       ],
       "shift_daily": [
-        {
-          "date": "2026-12-25",
-          "shift": "오전",
-          "value": 0.3
-        },
         {
           "date": "2026-12-27",
           "shift": "오후",
@@ -18831,11 +19341,15 @@
         {
           "date": "2026-12-28",
           "shift": "야간",
-          "value": 0.24
+          "value": 0.23
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 0.26
         }
       ],
       "last10": [
-        0.0,
         0.0,
         0.0,
         0.23,
@@ -18844,10 +19358,10 @@
         0.35,
         0.3,
         0.07,
-        0.24
+        0.23,
+        0.26
       ],
       "last10_dates": [
-        "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-10",
@@ -18856,9 +19370,10 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
-      "last_date": "2026-12-28",
+      "last_date": "2026-12-29",
       "first_date": "2026-10-16",
       "changepoint_date": "2026-12-24",
       "main_spec": "205/60 R16 04LKR263H"
@@ -18872,11 +19387,11 @@
       "machine": "D09",
       "spec": "",
       "metric": "LRO",
-      "n": 96,
-      "recent": 0.55,
-      "baseline": 0.25,
-      "pct": 119.1,
-      "spike_pct": 197.8,
+      "n": 97,
+      "recent": 0.46,
+      "baseline": 0.27,
+      "pct": 68.4,
+      "spike_pct": 80.1,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
@@ -18885,21 +19400,15 @@
       "form_detail": "",
       "slope_per10_pct": 0.0,
       "mk_significant": false,
-      "ewma_ucl": 0.59,
+      "ewma_ucl": 0.63,
       "improving": false,
       "dispersion": {
         "kind": "테스트 내 산포",
-        "base": 0.08,
-        "recent": 0.25,
-        "ratio": 3.1
+        "base": 0.07,
+        "recent": 0.24,
+        "ratio": 3.6
       },
       "series": [
-        {
-          "date": "2026-11-24",
-          "time": "15:00",
-          "shift": "오후",
-          "value": 0.3
-        },
         {
           "date": "2026-11-24",
           "time": "23:00",
@@ -19072,14 +19581,16 @@
           "date": "2026-12-28",
           "time": "23:00",
           "shift": "야간",
-          "value": 0.75
+          "value": 0.71
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.49
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-06",
-          "value": 0.0
-        },
         {
           "date": "2026-12-07",
           "value": 0.58
@@ -19114,15 +19625,14 @@
         },
         {
           "date": "2026-12-28",
-          "value": 0.75
+          "value": 0.71
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.49
         }
       ],
       "shift_daily": [
-        {
-          "date": "2026-12-25",
-          "shift": "오전",
-          "value": 0.73
-        },
         {
           "date": "2026-12-27",
           "shift": "오후",
@@ -19131,11 +19641,15 @@
         {
           "date": "2026-12-28",
           "shift": "야간",
-          "value": 0.75
+          "value": 0.71
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 0.49
         }
       ],
       "last10": [
-        0.0,
         0.0,
         0.0,
         0.79,
@@ -19144,10 +19658,10 @@
         1.0,
         0.73,
         0.17,
-        0.75
+        0.71,
+        0.49
       ],
       "last10_dates": [
-        "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-10",
@@ -19156,9 +19670,10 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
-      "last_date": "2026-12-28",
+      "last_date": "2026-12-29",
       "first_date": "2026-10-16",
       "changepoint_date": "2026-12-24",
       "main_spec": "205/60 R15 04LHS513V"
@@ -19772,29 +20287,23 @@
       "machine": "D11",
       "spec": "",
       "metric": "LRO",
-      "n": 105,
-      "recent": 0.61,
+      "n": 106,
+      "recent": 0.56,
       "baseline": 0.48,
-      "pct": 27.7,
-      "spike_pct": 92.0,
+      "pct": 15.3,
+      "spike_pct": -12.1,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "악화",
       "form_detail": "",
-      "slope_per10_pct": 29.4,
+      "slope_per10_pct": 1.9,
       "mk_significant": false,
-      "ewma_ucl": 0.74,
+      "ewma_ucl": 0.75,
       "improving": false,
       "dispersion": null,
       "series": [
-        {
-          "date": "2026-12-04",
-          "time": "23:00",
-          "shift": "야간",
-          "value": 0.2
-        },
         {
           "date": "2026-12-05",
           "time": "15:00",
@@ -19968,13 +20477,15 @@
           "time": "23:00",
           "shift": "야간",
           "value": 0.92
+        },
+        {
+          "date": "2026-12-28",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.42
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-14",
-          "value": 0.1
-        },
         {
           "date": "2026-12-15",
           "value": 0.65
@@ -20010,14 +20521,13 @@
         {
           "date": "2026-12-27",
           "value": 0.62
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0.42
         }
       ],
       "shift_daily": [
-        {
-          "date": "2026-12-24",
-          "shift": "야간",
-          "value": 0.14
-        },
         {
           "date": "2026-12-25",
           "shift": "오전",
@@ -20032,10 +20542,14 @@
           "date": "2026-12-27",
           "shift": "야간",
           "value": 0.92
+        },
+        {
+          "date": "2026-12-28",
+          "shift": "야간",
+          "value": 0.42
         }
       ],
       "last10": [
-        0.87,
         0.5,
         0.98,
         0.48,
@@ -20044,10 +20558,10 @@
         0.14,
         0.58,
         0.33,
-        0.92
+        0.92,
+        0.42
       ],
       "last10_dates": [
-        "2026-12-17",
         "2026-12-19",
         "2026-12-19",
         "2026-12-20",
@@ -20056,9 +20570,10 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-27",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
-      "last_date": "2026-12-27",
+      "last_date": "2026-12-28",
       "first_date": "2026-10-02",
       "changepoint_date": "2026-12-15",
       "main_spec": "235/45 R18 XLLTA913M"
@@ -21843,20 +22358,20 @@
       "machine": "E05",
       "spec": "",
       "metric": "LFV",
-      "n": 22,
-      "recent": 3.5,
-      "baseline": 3.14,
-      "pct": 11.5,
-      "spike_pct": 43.4,
+      "n": 23,
+      "recent": 4.08,
+      "baseline": 3.13,
+      "pct": 30.3,
+      "spike_pct": 55.7,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "급격 악화",
-      "form_detail": "최근 1개 +43.4% 급등",
-      "slope_per10_pct": 6.3,
+      "form_detail": "2026-12-27부터",
+      "slope_per10_pct": 8.4,
       "mk_significant": false,
-      "ewma_ucl": 3.8,
+      "ewma_ucl": 3.78,
       "improving": false,
       "dispersion": null,
       "series": [
@@ -21991,13 +22506,15 @@
           "time": "15:00",
           "shift": "오후",
           "value": 4.5
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 4.88
         }
       ],
       "daily": [
-        {
-          "date": "2026-11-23",
-          "value": 3.7
-        },
         {
           "date": "2026-11-27",
           "value": 3.56
@@ -22033,19 +22550,13 @@
         {
           "date": "2026-12-27",
           "value": 4.5
+        },
+        {
+          "date": "2026-12-29",
+          "value": 4.88
         }
       ],
       "shift_daily": [
-        {
-          "date": "2026-12-19",
-          "shift": "오전",
-          "value": 3.73
-        },
-        {
-          "date": "2026-12-19",
-          "shift": "오후",
-          "value": 3.12
-        },
         {
           "date": "2026-12-25",
           "shift": "야간",
@@ -22055,10 +22566,14 @@
           "date": "2026-12-27",
           "shift": "오후",
           "value": 4.5
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 4.88
         }
       ],
       "last10": [
-        3.56,
         2.76,
         2.46,
         2.46,
@@ -22067,10 +22582,10 @@
         3.73,
         3.12,
         2.88,
-        4.5
+        4.5,
+        4.88
       ],
       "last10_dates": [
-        "2026-11-27",
         "2026-11-30",
         "2026-12-03",
         "2026-12-04",
@@ -22079,11 +22594,12 @@
         "2026-12-19",
         "2026-12-19",
         "2026-12-25",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-29"
       ],
-      "last_date": "2026-12-27",
+      "last_date": "2026-12-29",
       "first_date": "2026-11-10",
-      "changepoint_date": "2026-11-19",
+      "changepoint_date": "2026-12-27",
       "main_spec": null
     },
     {
@@ -22095,20 +22611,20 @@
       "machine": "E05",
       "spec": "",
       "metric": "RFV",
-      "n": 22,
-      "recent": 5.68,
-      "baseline": 4.74,
-      "pct": 19.8,
-      "spike_pct": 41.8,
+      "n": 23,
+      "recent": 5.94,
+      "baseline": 4.76,
+      "pct": 24.9,
+      "spike_pct": 20.9,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "급격 악화",
-      "form_detail": "최근 1개 +41.8% 급등",
-      "slope_per10_pct": 11.3,
+      "form_detail": "2026-12-27부터",
+      "slope_per10_pct": 10.8,
       "mk_significant": false,
-      "ewma_ucl": 5.64,
+      "ewma_ucl": 5.63,
       "improving": false,
       "dispersion": null,
       "series": [
@@ -22243,13 +22759,15 @@
           "time": "15:00",
           "shift": "오후",
           "value": 6.73
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 5.75
         }
       ],
       "daily": [
-        {
-          "date": "2026-11-23",
-          "value": 4.89
-        },
         {
           "date": "2026-11-27",
           "value": 6.08
@@ -22285,19 +22803,13 @@
         {
           "date": "2026-12-27",
           "value": 6.73
+        },
+        {
+          "date": "2026-12-29",
+          "value": 5.75
         }
       ],
       "shift_daily": [
-        {
-          "date": "2026-12-19",
-          "shift": "오전",
-          "value": 4.18
-        },
-        {
-          "date": "2026-12-19",
-          "shift": "오후",
-          "value": 4.97
-        },
         {
           "date": "2026-12-25",
           "shift": "야간",
@@ -22307,10 +22819,14 @@
           "date": "2026-12-27",
           "shift": "오후",
           "value": 6.73
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 5.75
         }
       ],
       "last10": [
-        6.08,
         4.87,
         5.3,
         4.04,
@@ -22319,10 +22835,10 @@
         4.18,
         4.97,
         5.35,
-        6.73
+        6.73,
+        5.75
       ],
       "last10_dates": [
-        "2026-11-27",
         "2026-11-30",
         "2026-12-03",
         "2026-12-04",
@@ -22331,11 +22847,12 @@
         "2026-12-19",
         "2026-12-19",
         "2026-12-25",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-29"
       ],
-      "last_date": "2026-12-27",
+      "last_date": "2026-12-29",
       "first_date": "2026-11-10",
-      "changepoint_date": "2026-12-25",
+      "changepoint_date": "2026-12-27",
       "main_spec": null
     },
     {
@@ -23867,29 +24384,23 @@
       "machine": "E09",
       "spec": "",
       "metric": "BAL",
-      "n": 41,
-      "recent": 0.51,
+      "n": 42,
+      "recent": 0.47,
       "baseline": 0.34,
-      "pct": 47.6,
-      "spike_pct": 25.2,
+      "pct": 34.8,
+      "spike_pct": 10.9,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
-      "form": "급격 악화",
-      "form_detail": "2026-12-14부터",
-      "slope_per10_pct": 34.5,
-      "mk_significant": true,
+      "form": "악화",
+      "form_detail": "",
+      "slope_per10_pct": 26.7,
+      "mk_significant": false,
       "ewma_ucl": 0.49,
       "improving": false,
       "dispersion": null,
       "series": [
-        {
-          "date": "2026-10-26",
-          "time": "23:00",
-          "shift": "야간",
-          "value": 0.3
-        },
         {
           "date": "2026-10-27",
           "time": "23:00",
@@ -24063,13 +24574,15 @@
           "time": "15:00",
           "shift": "오후",
           "value": 0.43
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.38
         }
       ],
       "daily": [
-        {
-          "date": "2026-11-25",
-          "value": 0.39
-        },
         {
           "date": "2026-11-26",
           "value": 0.0
@@ -24105,14 +24618,13 @@
         {
           "date": "2026-12-27",
           "value": 0.43
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.38
         }
       ],
       "shift_daily": [
-        {
-          "date": "2026-12-14",
-          "shift": "야간",
-          "value": 0.51
-        },
         {
           "date": "2026-12-25",
           "shift": "야간",
@@ -24122,10 +24634,14 @@
           "date": "2026-12-27",
           "shift": "오후",
           "value": 0.43
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 0.38
         }
       ],
       "last10": [
-        0.19,
         0.49,
         0.08,
         0.46,
@@ -24134,10 +24650,10 @@
         0.47,
         0.51,
         0.58,
-        0.43
+        0.43,
+        0.38
       ],
       "last10_dates": [
-        "2026-11-28",
         "2026-11-28",
         "2026-11-30",
         "2026-11-30",
@@ -24146,12 +24662,308 @@
         "2026-12-10",
         "2026-12-14",
         "2026-12-25",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-29"
       ],
-      "last_date": "2026-12-27",
+      "last_date": "2026-12-29",
       "first_date": "2026-10-19",
-      "changepoint_date": "2026-12-14",
+      "changepoint_date": "2026-12-10",
       "main_spec": "215/65 R17C06LKC53H4"
+    },
+    {
+      "key": [
+        "E09",
+        "",
+        "LRO"
+      ],
+      "machine": "E09",
+      "spec": "",
+      "metric": "LRO",
+      "n": 42,
+      "recent": 0.79,
+      "baseline": 0.64,
+      "pct": 22.3,
+      "spike_pct": 37.4,
+      "exceed_recent": 0.0,
+      "exceed_base": 0.0,
+      "exceed_rise_pp": 0.0,
+      "show": true,
+      "form": "악화",
+      "form_detail": "",
+      "slope_per10_pct": 4.7,
+      "mk_significant": false,
+      "ewma_ucl": 0.87,
+      "improving": false,
+      "dispersion": null,
+      "series": [
+        {
+          "date": "2026-10-27",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.12
+        },
+        {
+          "date": "2026-10-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.59
+        },
+        {
+          "date": "2026-10-30",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.21
+        },
+        {
+          "date": "2026-10-31",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.6
+        },
+        {
+          "date": "2026-11-01",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.67
+        },
+        {
+          "date": "2026-11-01",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.56
+        },
+        {
+          "date": "2026-11-03",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.76
+        },
+        {
+          "date": "2026-11-03",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.57
+        },
+        {
+          "date": "2026-11-04",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.61
+        },
+        {
+          "date": "2026-11-04",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.55
+        },
+        {
+          "date": "2026-11-05",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.61
+        },
+        {
+          "date": "2026-11-05",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.77
+        },
+        {
+          "date": "2026-11-06",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.61
+        },
+        {
+          "date": "2026-11-07",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.96
+        },
+        {
+          "date": "2026-11-09",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.58
+        },
+        {
+          "date": "2026-11-10",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.95
+        },
+        {
+          "date": "2026-11-25",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.58
+        },
+        {
+          "date": "2026-11-26",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.87
+        },
+        {
+          "date": "2026-11-28",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.42
+        },
+        {
+          "date": "2026-11-28",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.71
+        },
+        {
+          "date": "2026-11-30",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.27
+        },
+        {
+          "date": "2026-11-30",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.86
+        },
+        {
+          "date": "2026-12-09",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.84
+        },
+        {
+          "date": "2026-12-10",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.73
+        },
+        {
+          "date": "2026-12-10",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.72
+        },
+        {
+          "date": "2026-12-14",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.66
+        },
+        {
+          "date": "2026-12-25",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.96
+        },
+        {
+          "date": "2026-12-27",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.52
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.89
+        }
+      ],
+      "daily": [
+        {
+          "date": "2026-11-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "value": 0.87
+        },
+        {
+          "date": "2026-11-28",
+          "value": 0.56
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0.56
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0.84
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0.73
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0.66
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0.96
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0.52
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.89
+        }
+      ],
+      "shift_daily": [
+        {
+          "date": "2026-12-25",
+          "shift": "야간",
+          "value": 0.96
+        },
+        {
+          "date": "2026-12-27",
+          "shift": "오후",
+          "value": 0.52
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 0.89
+        }
+      ],
+      "last10": [
+        0.71,
+        0.27,
+        0.86,
+        0.84,
+        0.73,
+        0.72,
+        0.66,
+        0.96,
+        0.52,
+        0.89
+      ],
+      "last10_dates": [
+        "2026-11-28",
+        "2026-11-30",
+        "2026-11-30",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-29"
+      ],
+      "last_date": "2026-12-29",
+      "first_date": "2026-10-19",
+      "changepoint_date": "2026-11-30",
+      "main_spec": "215/50 R17 RFLKU213W"
     },
     {
       "key": [
@@ -24162,29 +24974,23 @@
       "machine": "E09",
       "spec": "",
       "metric": "RFV",
-      "n": 41,
-      "recent": 8.06,
-      "baseline": 7.2,
-      "pct": 12.1,
-      "spike_pct": 4.6,
-      "exceed_recent": 11.1,
+      "n": 42,
+      "recent": 8.3,
+      "baseline": 7.28,
+      "pct": 14.0,
+      "spike_pct": 16.3,
+      "exceed_recent": 16.7,
       "exceed_base": 8.9,
-      "exceed_rise_pp": 2.3,
+      "exceed_rise_pp": 7.8,
       "show": true,
       "form": "악화",
       "form_detail": "",
-      "slope_per10_pct": 14.3,
+      "slope_per10_pct": 16.5,
       "mk_significant": true,
-      "ewma_ucl": 8.75,
+      "ewma_ucl": 8.82,
       "improving": false,
       "dispersion": null,
       "series": [
-        {
-          "date": "2026-10-26",
-          "time": "23:00",
-          "shift": "야간",
-          "value": 8.93
-        },
         {
           "date": "2026-10-27",
           "time": "23:00",
@@ -24358,13 +25164,15 @@
           "time": "15:00",
           "shift": "오후",
           "value": 7.53
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 8.47
         }
       ],
       "daily": [
-        {
-          "date": "2026-11-25",
-          "value": 7.63
-        },
         {
           "date": "2026-11-26",
           "value": 5.83
@@ -24400,14 +25208,13 @@
         {
           "date": "2026-12-27",
           "value": 7.53
+        },
+        {
+          "date": "2026-12-29",
+          "value": 8.47
         }
       ],
       "shift_daily": [
-        {
-          "date": "2026-12-14",
-          "shift": "야간",
-          "value": 7.77
-        },
         {
           "date": "2026-12-25",
           "shift": "야간",
@@ -24417,10 +25224,14 @@
           "date": "2026-12-27",
           "shift": "오후",
           "value": 7.53
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 8.47
         }
       ],
       "last10": [
-        5.88,
         8.6,
         6.66,
         8.29,
@@ -24429,10 +25240,10 @@
         9.55,
         7.77,
         8.89,
-        7.53
+        7.53,
+        8.47
       ],
       "last10_dates": [
-        "2026-11-28",
         "2026-11-28",
         "2026-11-30",
         "2026-11-30",
@@ -24441,12 +25252,13 @@
         "2026-12-10",
         "2026-12-14",
         "2026-12-25",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-29"
       ],
-      "last_date": "2026-12-27",
+      "last_date": "2026-12-29",
       "first_date": "2026-10-19",
       "changepoint_date": "2026-11-10",
-      "main_spec": null
+      "main_spec": "215/50 R17 RFLKU213W"
     },
     {
       "key": [
@@ -24763,17 +25575,17 @@
       "spec": "",
       "metric": "BAL",
       "n": 107,
-      "recent": 0.18,
+      "recent": 0.21,
       "baseline": 0.16,
-      "pct": 16.9,
-      "spike_pct": -100.0,
+      "pct": 32.9,
+      "spike_pct": -52.0,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "악화",
       "form_detail": "",
-      "slope_per10_pct": 20.6,
+      "slope_per10_pct": 28.8,
       "mk_significant": false,
       "ewma_ucl": 0.29,
       "improving": false,
@@ -24957,7 +25769,7 @@
           "date": "2026-12-28",
           "time": "23:00",
           "shift": "야간",
-          "value": 0.0
+          "value": 0.07
         }
       ],
       "daily": [
@@ -24999,7 +25811,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 0.18
+          "value": 0.21
         }
       ],
       "shift_daily": [
@@ -25031,7 +25843,7 @@
         {
           "date": "2026-12-28",
           "shift": "야간",
-          "value": 0.0
+          "value": 0.07
         }
       ],
       "last10": [
@@ -25044,7 +25856,7 @@
         0.07,
         0.0,
         0.55,
-        0.0
+        0.07
       ],
       "last10_dates": [
         "2026-12-24",
@@ -25060,7 +25872,7 @@
       ],
       "last_date": "2026-12-28",
       "first_date": "2026-10-19",
-      "changepoint_date": "2026-12-19",
+      "changepoint_date": "2026-12-28",
       "main_spec": "245/40 R18 XLLTA913W"
     },
     {
@@ -25073,17 +25885,17 @@
       "spec": "",
       "metric": "LFV",
       "n": 107,
-      "recent": 4.59,
+      "recent": 4.8,
       "baseline": 3.73,
-      "pct": 23.0,
-      "spike_pct": 47.6,
+      "pct": 28.7,
+      "spike_pct": 64.8,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "서서히 악화",
-      "form_detail": "최근 20개 기울기 10개당 +22.4%",
-      "slope_per10_pct": 22.4,
+      "form_detail": "최근 20개 기울기 10개당 +23.4%",
+      "slope_per10_pct": 23.4,
       "mk_significant": true,
       "ewma_ucl": 4.58,
       "improving": false,
@@ -25267,7 +26079,7 @@
           "date": "2026-12-28",
           "time": "23:00",
           "shift": "야간",
-          "value": 5.5
+          "value": 6.14
         }
       ],
       "daily": [
@@ -25309,7 +26121,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 4.59
+          "value": 4.8
         }
       ],
       "shift_daily": [
@@ -25341,7 +26153,7 @@
         {
           "date": "2026-12-28",
           "shift": "야간",
-          "value": 5.5
+          "value": 6.14
         }
       ],
       "last10": [
@@ -25354,7 +26166,7 @@
         4.6,
         2.99,
         5.26,
-        5.5
+        6.14
       ],
       "last10_dates": [
         "2026-12-24",
@@ -25383,17 +26195,17 @@
       "spec": "",
       "metric": "RFV",
       "n": 107,
-      "recent": 8.32,
+      "recent": 8.27,
       "baseline": 6.83,
-      "pct": 22.0,
-      "spike_pct": -8.2,
+      "pct": 21.2,
+      "spike_pct": -10.4,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "급격 악화",
       "form_detail": "2026-12-28부터",
-      "slope_per10_pct": 7.3,
+      "slope_per10_pct": 7.0,
       "mk_significant": false,
       "ewma_ucl": 8.25,
       "improving": false,
@@ -25577,7 +26389,7 @@
           "date": "2026-12-28",
           "time": "23:00",
           "shift": "야간",
-          "value": 6.26
+          "value": 6.11
         }
       ],
       "daily": [
@@ -25619,7 +26431,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 8.32
+          "value": 8.27
         }
       ],
       "shift_daily": [
@@ -25651,7 +26463,7 @@
         {
           "date": "2026-12-28",
           "shift": "야간",
-          "value": 6.26
+          "value": 6.11
         }
       ],
       "last10": [
@@ -25664,7 +26476,7 @@
         6.21,
         8.94,
         9.78,
-        6.26
+        6.11
       ],
       "last10_dates": [
         "2026-12-24",
@@ -29101,29 +29913,23 @@
       "machine": "",
       "spec": "185/65 R15 04LHS52H7",
       "metric": "LFV",
-      "n": 37,
-      "recent": 2.84,
-      "baseline": 2.32,
-      "pct": 22.3,
-      "spike_pct": 39.9,
+      "n": 38,
+      "recent": 2.65,
+      "baseline": 2.33,
+      "pct": 13.6,
+      "spike_pct": 11.1,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
-      "form": "급격 악화",
-      "form_detail": "2026-12-25부터",
-      "slope_per10_pct": 7.8,
+      "form": "악화",
+      "form_detail": "",
+      "slope_per10_pct": 9.4,
       "mk_significant": false,
-      "ewma_ucl": 2.71,
+      "ewma_ucl": 2.74,
       "improving": false,
       "dispersion": null,
       "series": [
-        {
-          "date": "2026-11-13",
-          "time": "15:00",
-          "shift": "오후",
-          "value": 2.09
-        },
         {
           "date": "2026-11-14",
           "time": "15:00",
@@ -29296,14 +30102,16 @@
           "date": "2026-12-28",
           "time": "23:00",
           "shift": "야간",
-          "value": 3.25
+          "value": 3.21
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 2.59
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-15",
-          "value": 2.58
-        },
         {
           "date": "2026-12-16",
           "value": 1.61
@@ -29338,15 +30146,14 @@
         },
         {
           "date": "2026-12-28",
-          "value": 3.25
+          "value": 3.21
+        },
+        {
+          "date": "2026-12-29",
+          "value": 2.59
         }
       ],
       "shift_daily": [
-        {
-          "date": "2026-12-25",
-          "shift": "오전",
-          "value": 3.12
-        },
         {
           "date": "2026-12-26",
           "shift": "야간",
@@ -29355,11 +30162,15 @@
         {
           "date": "2026-12-28",
           "shift": "야간",
-          "value": 3.25
+          "value": 3.21
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 2.59
         }
       ],
       "last10": [
-        1.61,
         2.36,
         2.77,
         1.89,
@@ -29368,10 +30179,10 @@
         2.45,
         3.12,
         2.15,
-        3.25
+        3.21,
+        2.59
       ],
       "last10_dates": [
-        "2026-12-16",
         "2026-12-17",
         "2026-12-19",
         "2026-12-21",
@@ -29380,11 +30191,12 @@
         "2026-12-23",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
-      "last_date": "2026-12-28",
+      "last_date": "2026-12-29",
       "first_date": "2026-10-20",
-      "changepoint_date": "2026-12-25",
+      "changepoint_date": "2026-12-28",
       "per_machine": [
         {
           "key": [
@@ -43755,29 +44567,23 @@
       "machine": "",
       "spec": "215/50 R17 RFLKU213W",
       "metric": "BAL",
-      "n": 40,
-      "recent": 0.47,
-      "baseline": 0.33,
-      "pct": 41.8,
-      "spike_pct": 48.0,
+      "n": 41,
+      "recent": 0.45,
+      "baseline": 0.34,
+      "pct": 33.4,
+      "spike_pct": 13.0,
       "exceed_recent": 0.0,
       "exceed_base": 1.2,
       "exceed_rise_pp": -1.2,
       "show": true,
       "form": "악화",
       "form_detail": "",
-      "slope_per10_pct": 30.1,
+      "slope_per10_pct": 25.9,
       "mk_significant": false,
       "ewma_ucl": 0.48,
       "improving": false,
       "dispersion": null,
       "series": [
-        {
-          "date": "2026-11-01",
-          "time": "07:00",
-          "shift": "오전",
-          "value": 0.28
-        },
         {
           "date": "2026-11-03",
           "time": "07:00",
@@ -43951,13 +44757,15 @@
           "time": "23:00",
           "shift": "야간",
           "value": 0.49
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.38
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-11",
-          "value": 0.3
-        },
         {
           "date": "2026-12-12",
           "value": 0.41
@@ -43993,19 +44801,13 @@
         {
           "date": "2026-12-27",
           "value": 0.49
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.38
         }
       ],
       "shift_daily": [
-        {
-          "date": "2026-12-22",
-          "shift": "오전",
-          "value": 0.27
-        },
-        {
-          "date": "2026-12-22",
-          "shift": "야간",
-          "value": 0.28
-        },
         {
           "date": "2026-12-26",
           "shift": "오전",
@@ -44025,10 +44827,14 @@
           "date": "2026-12-27",
           "shift": "야간",
           "value": 0.49
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 0.38
         }
       ],
       "last10": [
-        0.56,
         0.41,
         0.28,
         0.25,
@@ -44037,10 +44843,10 @@
         0.54,
         0.44,
         0.48,
-        0.49
+        0.49,
+        0.38
       ],
       "last10_dates": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-20",
         "2026-12-21",
@@ -44049,11 +44855,12 @@
         "2026-12-26",
         "2026-12-26",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-29"
       ],
-      "last_date": "2026-12-27",
+      "last_date": "2026-12-29",
       "first_date": "2026-10-19",
-      "changepoint_date": "2026-11-30",
+      "changepoint_date": "2026-12-11",
       "per_machine": [
         {
           "key": [
@@ -44443,9 +45250,2601 @@
           "last_date": "2026-12-26",
           "first_date": "2026-10-27",
           "changepoint_date": "2026-12-21"
+        },
+        {
+          "key": [
+            "E09",
+            "215/50 R17 RFLKU213W",
+            "BAL"
+          ],
+          "machine": "E09",
+          "spec": "215/50 R17 RFLKU213W",
+          "metric": "BAL",
+          "n": 6,
+          "recent": 0.35,
+          "baseline": 0.37,
+          "pct": -7.8,
+          "spike_pct": 2.2,
+          "exceed_recent": 0.0,
+          "exceed_base": 0.0,
+          "exceed_rise_pp": 0.0,
+          "show": false,
+          "form": null,
+          "form_detail": "",
+          "slope_per10_pct": -50.1,
+          "mk_significant": false,
+          "ewma_ucl": 0.46,
+          "improving": false,
+          "dispersion": null,
+          "series": [
+            {
+              "date": "2026-10-20",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 0.47
+            },
+            {
+              "date": "2026-10-21",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 0.34
+            },
+            {
+              "date": "2026-10-23",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.32
+            },
+            {
+              "date": "2026-10-26",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 0.38
+            },
+            {
+              "date": "2026-11-01",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.28
+            },
+            {
+              "date": "2026-12-29",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.38
+            }
+          ],
+          "daily": [
+            {
+              "date": "2026-10-20",
+              "value": 0.47
+            },
+            {
+              "date": "2026-10-21",
+              "value": 0.34
+            },
+            {
+              "date": "2026-10-23",
+              "value": 0.32
+            },
+            {
+              "date": "2026-10-26",
+              "value": 0.38
+            },
+            {
+              "date": "2026-11-01",
+              "value": 0.28
+            },
+            {
+              "date": "2026-12-29",
+              "value": 0.38
+            }
+          ],
+          "shift_daily": [
+            {
+              "date": "2026-10-26",
+              "shift": "오후",
+              "value": 0.38
+            },
+            {
+              "date": "2026-11-01",
+              "shift": "오전",
+              "value": 0.28
+            },
+            {
+              "date": "2026-12-29",
+              "shift": "오전",
+              "value": 0.38
+            }
+          ],
+          "last10": [
+            0.47,
+            0.34,
+            0.32,
+            0.38,
+            0.28,
+            0.38
+          ],
+          "last10_dates": [
+            "2026-10-20",
+            "2026-10-21",
+            "2026-10-23",
+            "2026-10-26",
+            "2026-11-01",
+            "2026-12-29"
+          ],
+          "last_date": "2026-12-29",
+          "first_date": "2026-10-20",
+          "changepoint_date": "2026-10-23"
         }
       ],
       "same_form_in_pair": true
+    },
+    {
+      "key": [
+        "",
+        "215/50 R17 RFLKU213W",
+        "LFV"
+      ],
+      "machine": "",
+      "spec": "215/50 R17 RFLKU213W",
+      "metric": "LFV",
+      "n": 41,
+      "recent": 3.75,
+      "baseline": 3.32,
+      "pct": 12.9,
+      "spike_pct": 36.0,
+      "exceed_recent": 0.0,
+      "exceed_base": 0.0,
+      "exceed_rise_pp": 0.0,
+      "show": true,
+      "form": "급격 악화",
+      "form_detail": "최근 1개 +36.0% 급등",
+      "slope_per10_pct": 14.8,
+      "mk_significant": false,
+      "ewma_ucl": 4.02,
+      "improving": false,
+      "dispersion": null,
+      "series": [
+        {
+          "date": "2026-11-03",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 3.63
+        },
+        {
+          "date": "2026-11-05",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 2.75
+        },
+        {
+          "date": "2026-11-06",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 2.85
+        },
+        {
+          "date": "2026-11-07",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 2.63
+        },
+        {
+          "date": "2026-11-08",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 2.5
+        },
+        {
+          "date": "2026-11-10",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 3.21
+        },
+        {
+          "date": "2026-11-25",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 3.5
+        },
+        {
+          "date": "2026-11-26",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 3.6
+        },
+        {
+          "date": "2026-11-27",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 2.36
+        },
+        {
+          "date": "2026-11-28",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 2.84
+        },
+        {
+          "date": "2026-11-29",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 3.02
+        },
+        {
+          "date": "2026-11-30",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 2.95
+        },
+        {
+          "date": "2026-11-30",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 3.19
+        },
+        {
+          "date": "2026-12-11",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 3.04
+        },
+        {
+          "date": "2026-12-12",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 3.31
+        },
+        {
+          "date": "2026-12-12",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 2.39
+        },
+        {
+          "date": "2026-12-17",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 4.04
+        },
+        {
+          "date": "2026-12-18",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 2.65
+        },
+        {
+          "date": "2026-12-19",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 5.22
+        },
+        {
+          "date": "2026-12-19",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 2.27
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 3.66
+        },
+        {
+          "date": "2026-12-20",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 3.8
+        },
+        {
+          "date": "2026-12-21",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 3.67
+        },
+        {
+          "date": "2026-12-22",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 3.25
+        },
+        {
+          "date": "2026-12-22",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 3.98
+        },
+        {
+          "date": "2026-12-26",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 3.76
+        },
+        {
+          "date": "2026-12-26",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 3.4
+        },
+        {
+          "date": "2026-12-26",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 2.94
+        },
+        {
+          "date": "2026-12-27",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 3.8
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 4.51
+        }
+      ],
+      "daily": [
+        {
+          "date": "2026-12-12",
+          "value": 2.85
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4.04
+        },
+        {
+          "date": "2026-12-18",
+          "value": 2.65
+        },
+        {
+          "date": "2026-12-19",
+          "value": 3.74
+        },
+        {
+          "date": "2026-12-20",
+          "value": 3.73
+        },
+        {
+          "date": "2026-12-21",
+          "value": 3.67
+        },
+        {
+          "date": "2026-12-22",
+          "value": 3.62
+        },
+        {
+          "date": "2026-12-26",
+          "value": 3.36
+        },
+        {
+          "date": "2026-12-27",
+          "value": 3.8
+        },
+        {
+          "date": "2026-12-29",
+          "value": 4.51
+        }
+      ],
+      "shift_daily": [
+        {
+          "date": "2026-12-26",
+          "shift": "오전",
+          "value": 3.76
+        },
+        {
+          "date": "2026-12-26",
+          "shift": "오후",
+          "value": 3.4
+        },
+        {
+          "date": "2026-12-26",
+          "shift": "야간",
+          "value": 2.94
+        },
+        {
+          "date": "2026-12-27",
+          "shift": "야간",
+          "value": 3.8
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 4.51
+        }
+      ],
+      "last10": [
+        3.66,
+        3.8,
+        3.67,
+        3.25,
+        3.98,
+        3.76,
+        3.4,
+        2.94,
+        3.8,
+        4.51
+      ],
+      "last10_dates": [
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29"
+      ],
+      "last_date": "2026-12-29",
+      "first_date": "2026-10-19",
+      "changepoint_date": "2026-12-27",
+      "per_machine": [
+        {
+          "key": [
+            "E10",
+            "215/50 R17 RFLKU213W",
+            "LFV"
+          ],
+          "machine": "E10",
+          "spec": "215/50 R17 RFLKU213W",
+          "metric": "LFV",
+          "n": 14,
+          "recent": 3.27,
+          "baseline": 3.07,
+          "pct": 6.2,
+          "spike_pct": -4.4,
+          "exceed_recent": 0.0,
+          "exceed_base": 0.0,
+          "exceed_rise_pp": 0.0,
+          "show": false,
+          "form": null,
+          "form_detail": "",
+          "slope_per10_pct": -3.8,
+          "mk_significant": false,
+          "ewma_ucl": 3.51,
+          "improving": false,
+          "dispersion": null,
+          "series": [
+            {
+              "date": "2026-10-27",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 3.81
+            },
+            {
+              "date": "2026-10-27",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 3.62
+            },
+            {
+              "date": "2026-11-03",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 3.63
+            },
+            {
+              "date": "2026-11-05",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 2.75
+            },
+            {
+              "date": "2026-11-06",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 2.85
+            },
+            {
+              "date": "2026-11-07",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 2.63
+            },
+            {
+              "date": "2026-11-08",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 2.5
+            },
+            {
+              "date": "2026-11-10",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 3.21
+            },
+            {
+              "date": "2026-11-28",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 2.84
+            },
+            {
+              "date": "2026-11-29",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 3.02
+            },
+            {
+              "date": "2026-11-30",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 2.95
+            },
+            {
+              "date": "2026-11-30",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 3.19
+            },
+            {
+              "date": "2026-12-21",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 3.67
+            },
+            {
+              "date": "2026-12-26",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 2.94
+            }
+          ],
+          "daily": [
+            {
+              "date": "2026-11-05",
+              "value": 2.75
+            },
+            {
+              "date": "2026-11-06",
+              "value": 2.85
+            },
+            {
+              "date": "2026-11-07",
+              "value": 2.63
+            },
+            {
+              "date": "2026-11-08",
+              "value": 2.5
+            },
+            {
+              "date": "2026-11-10",
+              "value": 3.21
+            },
+            {
+              "date": "2026-11-28",
+              "value": 2.84
+            },
+            {
+              "date": "2026-11-29",
+              "value": 3.02
+            },
+            {
+              "date": "2026-11-30",
+              "value": 3.07
+            },
+            {
+              "date": "2026-12-21",
+              "value": 3.67
+            },
+            {
+              "date": "2026-12-26",
+              "value": 2.94
+            }
+          ],
+          "shift_daily": [
+            {
+              "date": "2026-11-30",
+              "shift": "오전",
+              "value": 2.95
+            },
+            {
+              "date": "2026-11-30",
+              "shift": "야간",
+              "value": 3.19
+            },
+            {
+              "date": "2026-12-21",
+              "shift": "야간",
+              "value": 3.67
+            },
+            {
+              "date": "2026-12-26",
+              "shift": "야간",
+              "value": 2.94
+            }
+          ],
+          "last10": [
+            2.85,
+            2.63,
+            2.5,
+            3.21,
+            2.84,
+            3.02,
+            2.95,
+            3.19,
+            3.67,
+            2.94
+          ],
+          "last10_dates": [
+            "2026-11-06",
+            "2026-11-07",
+            "2026-11-08",
+            "2026-11-10",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-11-30",
+            "2026-12-21",
+            "2026-12-26"
+          ],
+          "last_date": "2026-12-26",
+          "first_date": "2026-10-27",
+          "changepoint_date": "2026-11-05"
+        },
+        {
+          "key": [
+            "D03",
+            "215/50 R17 RFLKU213W",
+            "LFV"
+          ],
+          "machine": "D03",
+          "spec": "215/50 R17 RFLKU213W",
+          "metric": "LFV",
+          "n": 12,
+          "recent": 3.19,
+          "baseline": 3.1,
+          "pct": 2.9,
+          "spike_pct": 4.9,
+          "exceed_recent": 0.0,
+          "exceed_base": 0.0,
+          "exceed_rise_pp": 0.0,
+          "show": false,
+          "form": null,
+          "form_detail": "",
+          "slope_per10_pct": 10.2,
+          "mk_significant": false,
+          "ewma_ucl": 3.71,
+          "improving": false,
+          "dispersion": null,
+          "series": [
+            {
+              "date": "2026-10-19",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 2.54
+            },
+            {
+              "date": "2026-10-21",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 3.43
+            },
+            {
+              "date": "2026-10-29",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 2.69
+            },
+            {
+              "date": "2026-11-25",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 3.5
+            },
+            {
+              "date": "2026-11-26",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 3.6
+            },
+            {
+              "date": "2026-11-27",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 2.36
+            },
+            {
+              "date": "2026-12-12",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 3.31
+            },
+            {
+              "date": "2026-12-12",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 2.39
+            },
+            {
+              "date": "2026-12-17",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 4.04
+            },
+            {
+              "date": "2026-12-18",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 2.65
+            },
+            {
+              "date": "2026-12-20",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 3.66
+            },
+            {
+              "date": "2026-12-22",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 3.25
+            }
+          ],
+          "daily": [
+            {
+              "date": "2026-10-21",
+              "value": 3.43
+            },
+            {
+              "date": "2026-10-29",
+              "value": 2.69
+            },
+            {
+              "date": "2026-11-25",
+              "value": 3.5
+            },
+            {
+              "date": "2026-11-26",
+              "value": 3.6
+            },
+            {
+              "date": "2026-11-27",
+              "value": 2.36
+            },
+            {
+              "date": "2026-12-12",
+              "value": 2.85
+            },
+            {
+              "date": "2026-12-17",
+              "value": 4.04
+            },
+            {
+              "date": "2026-12-18",
+              "value": 2.65
+            },
+            {
+              "date": "2026-12-20",
+              "value": 3.66
+            },
+            {
+              "date": "2026-12-22",
+              "value": 3.25
+            }
+          ],
+          "shift_daily": [
+            {
+              "date": "2026-12-18",
+              "shift": "오전",
+              "value": 2.65
+            },
+            {
+              "date": "2026-12-20",
+              "shift": "오후",
+              "value": 3.66
+            },
+            {
+              "date": "2026-12-22",
+              "shift": "오전",
+              "value": 3.25
+            }
+          ],
+          "last10": [
+            2.69,
+            3.5,
+            3.6,
+            2.36,
+            3.31,
+            2.39,
+            4.04,
+            2.65,
+            3.66,
+            3.25
+          ],
+          "last10_dates": [
+            "2026-10-29",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-12-12",
+            "2026-12-12",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-20",
+            "2026-12-22"
+          ],
+          "last_date": "2026-12-22",
+          "first_date": "2026-10-19",
+          "changepoint_date": "2026-12-17"
+        },
+        {
+          "key": [
+            "E09",
+            "215/50 R17 RFLKU213W",
+            "LFV"
+          ],
+          "machine": "E09",
+          "spec": "215/50 R17 RFLKU213W",
+          "metric": "LFV",
+          "n": 6,
+          "recent": 3.41,
+          "baseline": 3.66,
+          "pct": -6.8,
+          "spike_pct": 23.4,
+          "exceed_recent": 0.0,
+          "exceed_base": 0.0,
+          "exceed_rise_pp": 0.0,
+          "show": false,
+          "form": null,
+          "form_detail": "",
+          "slope_per10_pct": -31.0,
+          "mk_significant": false,
+          "ewma_ucl": 4.96,
+          "improving": false,
+          "dispersion": null,
+          "series": [
+            {
+              "date": "2026-10-20",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 5.08
+            },
+            {
+              "date": "2026-10-21",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 2.53
+            },
+            {
+              "date": "2026-10-23",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 3.36
+            },
+            {
+              "date": "2026-10-26",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 3.0
+            },
+            {
+              "date": "2026-11-01",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 2.7
+            },
+            {
+              "date": "2026-12-29",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 4.51
+            }
+          ],
+          "daily": [
+            {
+              "date": "2026-10-20",
+              "value": 5.08
+            },
+            {
+              "date": "2026-10-21",
+              "value": 2.53
+            },
+            {
+              "date": "2026-10-23",
+              "value": 3.36
+            },
+            {
+              "date": "2026-10-26",
+              "value": 3.0
+            },
+            {
+              "date": "2026-11-01",
+              "value": 2.7
+            },
+            {
+              "date": "2026-12-29",
+              "value": 4.51
+            }
+          ],
+          "shift_daily": [
+            {
+              "date": "2026-10-26",
+              "shift": "오후",
+              "value": 3.0
+            },
+            {
+              "date": "2026-11-01",
+              "shift": "오전",
+              "value": 2.7
+            },
+            {
+              "date": "2026-12-29",
+              "shift": "오전",
+              "value": 4.51
+            }
+          ],
+          "last10": [
+            5.08,
+            2.53,
+            3.36,
+            3.0,
+            2.7,
+            4.51
+          ],
+          "last10_dates": [
+            "2026-10-20",
+            "2026-10-21",
+            "2026-10-23",
+            "2026-10-26",
+            "2026-11-01",
+            "2026-12-29"
+          ],
+          "last_date": "2026-12-29",
+          "first_date": "2026-10-20",
+          "changepoint_date": "2026-10-23"
+        }
+      ],
+      "same_form_in_pair": false
+    },
+    {
+      "key": [
+        "",
+        "215/50 R17 RFLKU213W",
+        "LRO"
+      ],
+      "machine": "",
+      "spec": "215/50 R17 RFLKU213W",
+      "metric": "LRO",
+      "n": 41,
+      "recent": 0.84,
+      "baseline": 0.72,
+      "pct": 16.9,
+      "spike_pct": 23.0,
+      "exceed_recent": 0.0,
+      "exceed_base": 0.0,
+      "exceed_rise_pp": 0.0,
+      "show": true,
+      "form": "악화",
+      "form_detail": "",
+      "slope_per10_pct": 6.5,
+      "mk_significant": false,
+      "ewma_ucl": 0.9,
+      "improving": false,
+      "dispersion": null,
+      "series": [
+        {
+          "date": "2026-11-03",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.66
+        },
+        {
+          "date": "2026-11-05",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.62
+        },
+        {
+          "date": "2026-11-06",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.83
+        },
+        {
+          "date": "2026-11-07",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.47
+        },
+        {
+          "date": "2026-11-08",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.97
+        },
+        {
+          "date": "2026-11-10",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.74
+        },
+        {
+          "date": "2026-11-25",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.76
+        },
+        {
+          "date": "2026-11-26",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.69
+        },
+        {
+          "date": "2026-11-27",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.47
+        },
+        {
+          "date": "2026-11-28",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.77
+        },
+        {
+          "date": "2026-11-29",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.69
+        },
+        {
+          "date": "2026-11-30",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.58
+        },
+        {
+          "date": "2026-11-30",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.89
+        },
+        {
+          "date": "2026-12-11",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.42
+        },
+        {
+          "date": "2026-12-12",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.89
+        },
+        {
+          "date": "2026-12-12",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.53
+        },
+        {
+          "date": "2026-12-17",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.84
+        },
+        {
+          "date": "2026-12-18",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.9
+        },
+        {
+          "date": "2026-12-19",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.46
+        },
+        {
+          "date": "2026-12-19",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.98
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.83
+        },
+        {
+          "date": "2026-12-20",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.86
+        },
+        {
+          "date": "2026-12-21",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 1.03
+        },
+        {
+          "date": "2026-12-22",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.53
+        },
+        {
+          "date": "2026-12-22",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.68
+        },
+        {
+          "date": "2026-12-26",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.8
+        },
+        {
+          "date": "2026-12-26",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.57
+        },
+        {
+          "date": "2026-12-26",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.84
+        },
+        {
+          "date": "2026-12-27",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.79
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.89
+        }
+      ],
+      "daily": [
+        {
+          "date": "2026-12-12",
+          "value": 0.71
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0.84
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0.9
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0.72
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0.84
+        },
+        {
+          "date": "2026-12-21",
+          "value": 1.03
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0.6
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0.74
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0.79
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.89
+        }
+      ],
+      "shift_daily": [
+        {
+          "date": "2026-12-26",
+          "shift": "오전",
+          "value": 0.8
+        },
+        {
+          "date": "2026-12-26",
+          "shift": "오후",
+          "value": 0.57
+        },
+        {
+          "date": "2026-12-26",
+          "shift": "야간",
+          "value": 0.84
+        },
+        {
+          "date": "2026-12-27",
+          "shift": "야간",
+          "value": 0.79
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 0.89
+        }
+      ],
+      "last10": [
+        0.83,
+        0.86,
+        1.03,
+        0.53,
+        0.68,
+        0.8,
+        0.57,
+        0.84,
+        0.79,
+        0.89
+      ],
+      "last10_dates": [
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29"
+      ],
+      "last_date": "2026-12-29",
+      "first_date": "2026-10-19",
+      "changepoint_date": "2026-12-12",
+      "per_machine": [
+        {
+          "key": [
+            "E10",
+            "215/50 R17 RFLKU213W",
+            "LRO"
+          ],
+          "machine": "E10",
+          "spec": "215/50 R17 RFLKU213W",
+          "metric": "LRO",
+          "n": 14,
+          "recent": 0.92,
+          "baseline": 0.67,
+          "pct": 36.8,
+          "spike_pct": 25.6,
+          "exceed_recent": 0.0,
+          "exceed_base": 0.0,
+          "exceed_rise_pp": 0.0,
+          "show": true,
+          "form": "급격 악화",
+          "form_detail": "2026-11-30부터",
+          "slope_per10_pct": 39.0,
+          "mk_significant": true,
+          "ewma_ucl": 0.82,
+          "improving": false,
+          "dispersion": null,
+          "series": [
+            {
+              "date": "2026-10-27",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 0.53
+            },
+            {
+              "date": "2026-10-27",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 0.53
+            },
+            {
+              "date": "2026-11-03",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.66
+            },
+            {
+              "date": "2026-11-05",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 0.62
+            },
+            {
+              "date": "2026-11-06",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.83
+            },
+            {
+              "date": "2026-11-07",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.47
+            },
+            {
+              "date": "2026-11-08",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 0.97
+            },
+            {
+              "date": "2026-11-10",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.74
+            },
+            {
+              "date": "2026-11-28",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 0.77
+            },
+            {
+              "date": "2026-11-29",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 0.69
+            },
+            {
+              "date": "2026-11-30",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.58
+            },
+            {
+              "date": "2026-11-30",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 0.89
+            },
+            {
+              "date": "2026-12-21",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 1.03
+            },
+            {
+              "date": "2026-12-26",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 0.84
+            }
+          ],
+          "daily": [
+            {
+              "date": "2026-11-05",
+              "value": 0.62
+            },
+            {
+              "date": "2026-11-06",
+              "value": 0.83
+            },
+            {
+              "date": "2026-11-07",
+              "value": 0.47
+            },
+            {
+              "date": "2026-11-08",
+              "value": 0.97
+            },
+            {
+              "date": "2026-11-10",
+              "value": 0.74
+            },
+            {
+              "date": "2026-11-28",
+              "value": 0.77
+            },
+            {
+              "date": "2026-11-29",
+              "value": 0.69
+            },
+            {
+              "date": "2026-11-30",
+              "value": 0.73
+            },
+            {
+              "date": "2026-12-21",
+              "value": 1.03
+            },
+            {
+              "date": "2026-12-26",
+              "value": 0.84
+            }
+          ],
+          "shift_daily": [
+            {
+              "date": "2026-11-30",
+              "shift": "오전",
+              "value": 0.58
+            },
+            {
+              "date": "2026-11-30",
+              "shift": "야간",
+              "value": 0.89
+            },
+            {
+              "date": "2026-12-21",
+              "shift": "야간",
+              "value": 1.03
+            },
+            {
+              "date": "2026-12-26",
+              "shift": "야간",
+              "value": 0.84
+            }
+          ],
+          "last10": [
+            0.83,
+            0.47,
+            0.97,
+            0.74,
+            0.77,
+            0.69,
+            0.58,
+            0.89,
+            1.03,
+            0.84
+          ],
+          "last10_dates": [
+            "2026-11-06",
+            "2026-11-07",
+            "2026-11-08",
+            "2026-11-10",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-11-30",
+            "2026-12-21",
+            "2026-12-26"
+          ],
+          "last_date": "2026-12-26",
+          "first_date": "2026-10-27",
+          "changepoint_date": "2026-11-30"
+        },
+        {
+          "key": [
+            "E09",
+            "215/50 R17 RFLKU213W",
+            "LRO"
+          ],
+          "machine": "E09",
+          "spec": "215/50 R17 RFLKU213W",
+          "metric": "LRO",
+          "n": 6,
+          "recent": 0.73,
+          "baseline": 0.59,
+          "pct": 23.5,
+          "spike_pct": 49.2,
+          "exceed_recent": 0.0,
+          "exceed_base": 0.0,
+          "exceed_rise_pp": 0.0,
+          "show": true,
+          "form": "급격 악화",
+          "form_detail": "2026-11-01부터",
+          "slope_per10_pct": 58.1,
+          "mk_significant": false,
+          "ewma_ucl": 0.7,
+          "improving": false,
+          "dispersion": null,
+          "series": [
+            {
+              "date": "2026-10-20",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 0.71
+            },
+            {
+              "date": "2026-10-21",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 0.57
+            },
+            {
+              "date": "2026-10-23",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.49
+            },
+            {
+              "date": "2026-10-26",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 0.65
+            },
+            {
+              "date": "2026-11-01",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.67
+            },
+            {
+              "date": "2026-12-29",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.89
+            }
+          ],
+          "daily": [
+            {
+              "date": "2026-10-20",
+              "value": 0.71
+            },
+            {
+              "date": "2026-10-21",
+              "value": 0.57
+            },
+            {
+              "date": "2026-10-23",
+              "value": 0.49
+            },
+            {
+              "date": "2026-10-26",
+              "value": 0.65
+            },
+            {
+              "date": "2026-11-01",
+              "value": 0.67
+            },
+            {
+              "date": "2026-12-29",
+              "value": 0.89
+            }
+          ],
+          "shift_daily": [
+            {
+              "date": "2026-10-26",
+              "shift": "오후",
+              "value": 0.65
+            },
+            {
+              "date": "2026-11-01",
+              "shift": "오전",
+              "value": 0.67
+            },
+            {
+              "date": "2026-12-29",
+              "shift": "오전",
+              "value": 0.89
+            }
+          ],
+          "last10": [
+            0.71,
+            0.57,
+            0.49,
+            0.65,
+            0.67,
+            0.89
+          ],
+          "last10_dates": [
+            "2026-10-20",
+            "2026-10-21",
+            "2026-10-23",
+            "2026-10-26",
+            "2026-11-01",
+            "2026-12-29"
+          ],
+          "last_date": "2026-12-29",
+          "first_date": "2026-10-20",
+          "changepoint_date": "2026-11-01"
+        },
+        {
+          "key": [
+            "D03",
+            "215/50 R17 RFLKU213W",
+            "LRO"
+          ],
+          "machine": "D03",
+          "spec": "215/50 R17 RFLKU213W",
+          "metric": "LRO",
+          "n": 12,
+          "recent": 0.75,
+          "baseline": 0.62,
+          "pct": 21.6,
+          "spike_pct": -14.4,
+          "exceed_recent": 0.0,
+          "exceed_base": 0.0,
+          "exceed_rise_pp": 0.0,
+          "show": true,
+          "form": "악화",
+          "form_detail": "",
+          "slope_per10_pct": 28.6,
+          "mk_significant": false,
+          "ewma_ucl": 0.85,
+          "improving": false,
+          "dispersion": null,
+          "series": [
+            {
+              "date": "2026-10-19",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 0.72
+            },
+            {
+              "date": "2026-10-21",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 0.14
+            },
+            {
+              "date": "2026-10-29",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 0.52
+            },
+            {
+              "date": "2026-11-25",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 0.76
+            },
+            {
+              "date": "2026-11-26",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 0.69
+            },
+            {
+              "date": "2026-11-27",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 0.47
+            },
+            {
+              "date": "2026-12-12",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.89
+            },
+            {
+              "date": "2026-12-12",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 0.53
+            },
+            {
+              "date": "2026-12-17",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.84
+            },
+            {
+              "date": "2026-12-18",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.9
+            },
+            {
+              "date": "2026-12-20",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 0.83
+            },
+            {
+              "date": "2026-12-22",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.53
+            }
+          ],
+          "daily": [
+            {
+              "date": "2026-10-21",
+              "value": 0.14
+            },
+            {
+              "date": "2026-10-29",
+              "value": 0.52
+            },
+            {
+              "date": "2026-11-25",
+              "value": 0.76
+            },
+            {
+              "date": "2026-11-26",
+              "value": 0.69
+            },
+            {
+              "date": "2026-11-27",
+              "value": 0.47
+            },
+            {
+              "date": "2026-12-12",
+              "value": 0.71
+            },
+            {
+              "date": "2026-12-17",
+              "value": 0.84
+            },
+            {
+              "date": "2026-12-18",
+              "value": 0.9
+            },
+            {
+              "date": "2026-12-20",
+              "value": 0.83
+            },
+            {
+              "date": "2026-12-22",
+              "value": 0.53
+            }
+          ],
+          "shift_daily": [
+            {
+              "date": "2026-12-18",
+              "shift": "오전",
+              "value": 0.9
+            },
+            {
+              "date": "2026-12-20",
+              "shift": "오후",
+              "value": 0.83
+            },
+            {
+              "date": "2026-12-22",
+              "shift": "오전",
+              "value": 0.53
+            }
+          ],
+          "last10": [
+            0.52,
+            0.76,
+            0.69,
+            0.47,
+            0.89,
+            0.53,
+            0.84,
+            0.9,
+            0.83,
+            0.53
+          ],
+          "last10_dates": [
+            "2026-10-29",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-12-12",
+            "2026-12-12",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-20",
+            "2026-12-22"
+          ],
+          "last_date": "2026-12-22",
+          "first_date": "2026-10-19",
+          "changepoint_date": "2026-10-29"
+        }
+      ],
+      "same_form_in_pair": true
+    },
+    {
+      "key": [
+        "",
+        "215/50 R17 RFLKU213W",
+        "RFV"
+      ],
+      "machine": "",
+      "spec": "215/50 R17 RFLKU213W",
+      "metric": "RFV",
+      "n": 41,
+      "recent": 7.34,
+      "baseline": 7.56,
+      "pct": -2.9,
+      "spike_pct": 12.1,
+      "exceed_recent": 7.1,
+      "exceed_base": 0.0,
+      "exceed_rise_pp": 7.1,
+      "show": true,
+      "form": "악화",
+      "form_detail": "",
+      "slope_per10_pct": -4.3,
+      "mk_significant": false,
+      "ewma_ucl": 9.08,
+      "improving": false,
+      "dispersion": null,
+      "series": [
+        {
+          "date": "2026-11-03",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 11.27
+        },
+        {
+          "date": "2026-11-05",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 8.27
+        },
+        {
+          "date": "2026-11-06",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 7.71
+        },
+        {
+          "date": "2026-11-07",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 5.55
+        },
+        {
+          "date": "2026-11-08",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 8.74
+        },
+        {
+          "date": "2026-11-10",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 9.13
+        },
+        {
+          "date": "2026-11-25",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 10.67
+        },
+        {
+          "date": "2026-11-26",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 7.42
+        },
+        {
+          "date": "2026-11-27",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 7.09
+        },
+        {
+          "date": "2026-11-28",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 6.28
+        },
+        {
+          "date": "2026-11-29",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 6.13
+        },
+        {
+          "date": "2026-11-30",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 9.75
+        },
+        {
+          "date": "2026-11-30",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 7.81
+        },
+        {
+          "date": "2026-12-11",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 6.35
+        },
+        {
+          "date": "2026-12-12",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 11.0
+        },
+        {
+          "date": "2026-12-12",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 7.17
+        },
+        {
+          "date": "2026-12-17",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 8.36
+        },
+        {
+          "date": "2026-12-18",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 5.98
+        },
+        {
+          "date": "2026-12-19",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 8.01
+        },
+        {
+          "date": "2026-12-19",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 10.3
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 6.93
+        },
+        {
+          "date": "2026-12-20",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 5.46
+        },
+        {
+          "date": "2026-12-21",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 7.16
+        },
+        {
+          "date": "2026-12-22",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 8.21
+        },
+        {
+          "date": "2026-12-22",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 9.03
+        },
+        {
+          "date": "2026-12-26",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 5.96
+        },
+        {
+          "date": "2026-12-26",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 6.74
+        },
+        {
+          "date": "2026-12-26",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 6.68
+        },
+        {
+          "date": "2026-12-27",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 6.87
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 8.47
+        }
+      ],
+      "daily": [
+        {
+          "date": "2026-12-12",
+          "value": 9.09
+        },
+        {
+          "date": "2026-12-17",
+          "value": 8.36
+        },
+        {
+          "date": "2026-12-18",
+          "value": 5.98
+        },
+        {
+          "date": "2026-12-19",
+          "value": 9.16
+        },
+        {
+          "date": "2026-12-20",
+          "value": 6.2
+        },
+        {
+          "date": "2026-12-21",
+          "value": 7.16
+        },
+        {
+          "date": "2026-12-22",
+          "value": 8.62
+        },
+        {
+          "date": "2026-12-26",
+          "value": 6.46
+        },
+        {
+          "date": "2026-12-27",
+          "value": 6.87
+        },
+        {
+          "date": "2026-12-29",
+          "value": 8.47
+        }
+      ],
+      "shift_daily": [
+        {
+          "date": "2026-12-26",
+          "shift": "오전",
+          "value": 5.96
+        },
+        {
+          "date": "2026-12-26",
+          "shift": "오후",
+          "value": 6.74
+        },
+        {
+          "date": "2026-12-26",
+          "shift": "야간",
+          "value": 6.68
+        },
+        {
+          "date": "2026-12-27",
+          "shift": "야간",
+          "value": 6.87
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 8.47
+        }
+      ],
+      "last10": [
+        6.93,
+        5.46,
+        7.16,
+        8.21,
+        9.03,
+        5.96,
+        6.74,
+        6.68,
+        6.87,
+        8.47
+      ],
+      "last10_dates": [
+        "2026-12-20",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-22",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29"
+      ],
+      "last_date": "2026-12-29",
+      "first_date": "2026-10-19",
+      "changepoint_date": "2026-12-20",
+      "per_machine": [
+        {
+          "key": [
+            "E09",
+            "215/50 R17 RFLKU213W",
+            "RFV"
+          ],
+          "machine": "E09",
+          "spec": "215/50 R17 RFLKU213W",
+          "metric": "RFV",
+          "n": 6,
+          "recent": 6.4,
+          "baseline": 5.9,
+          "pct": 8.5,
+          "spike_pct": 43.6,
+          "exceed_recent": 8.3,
+          "exceed_base": 0.0,
+          "exceed_rise_pp": 8.3,
+          "show": true,
+          "form": "급격 악화",
+          "form_detail": "최근 1개 +43.6% 급등",
+          "slope_per10_pct": -4.7,
+          "mk_significant": false,
+          "ewma_ucl": 6.68,
+          "improving": false,
+          "dispersion": null,
+          "series": [
+            {
+              "date": "2026-10-20",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 6.57
+            },
+            {
+              "date": "2026-10-21",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 5.04
+            },
+            {
+              "date": "2026-10-23",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 6.08
+            },
+            {
+              "date": "2026-10-26",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 5.77
+            },
+            {
+              "date": "2026-11-01",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 4.96
+            },
+            {
+              "date": "2026-12-29",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 8.47
+            }
+          ],
+          "daily": [
+            {
+              "date": "2026-10-20",
+              "value": 6.57
+            },
+            {
+              "date": "2026-10-21",
+              "value": 5.04
+            },
+            {
+              "date": "2026-10-23",
+              "value": 6.08
+            },
+            {
+              "date": "2026-10-26",
+              "value": 5.77
+            },
+            {
+              "date": "2026-11-01",
+              "value": 4.96
+            },
+            {
+              "date": "2026-12-29",
+              "value": 8.47
+            }
+          ],
+          "shift_daily": [
+            {
+              "date": "2026-10-26",
+              "shift": "오후",
+              "value": 5.77
+            },
+            {
+              "date": "2026-11-01",
+              "shift": "오전",
+              "value": 4.96
+            },
+            {
+              "date": "2026-12-29",
+              "shift": "오전",
+              "value": 8.47
+            }
+          ],
+          "last10": [
+            6.57,
+            5.04,
+            6.08,
+            5.77,
+            4.96,
+            8.47
+          ],
+          "last10_dates": [
+            "2026-10-20",
+            "2026-10-21",
+            "2026-10-23",
+            "2026-10-26",
+            "2026-11-01",
+            "2026-12-29"
+          ],
+          "last_date": "2026-12-29",
+          "first_date": "2026-10-20",
+          "changepoint_date": "2026-11-01"
+        },
+        {
+          "key": [
+            "E10",
+            "215/50 R17 RFLKU213W",
+            "RFV"
+          ],
+          "machine": "E10",
+          "spec": "215/50 R17 RFLKU213W",
+          "metric": "RFV",
+          "n": 14,
+          "recent": 7.22,
+          "baseline": 8.12,
+          "pct": -11.2,
+          "spike_pct": -17.8,
+          "exceed_recent": 0.0,
+          "exceed_base": 0.0,
+          "exceed_rise_pp": 0.0,
+          "show": false,
+          "form": null,
+          "form_detail": "",
+          "slope_per10_pct": -15.2,
+          "mk_significant": false,
+          "ewma_ucl": 9.81,
+          "improving": false,
+          "dispersion": null,
+          "series": [
+            {
+              "date": "2026-10-27",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 8.59
+            },
+            {
+              "date": "2026-10-27",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 7.94
+            },
+            {
+              "date": "2026-11-03",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 11.27
+            },
+            {
+              "date": "2026-11-05",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 8.27
+            },
+            {
+              "date": "2026-11-06",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 7.71
+            },
+            {
+              "date": "2026-11-07",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 5.55
+            },
+            {
+              "date": "2026-11-08",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 8.74
+            },
+            {
+              "date": "2026-11-10",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 9.13
+            },
+            {
+              "date": "2026-11-28",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 6.28
+            },
+            {
+              "date": "2026-11-29",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 6.13
+            },
+            {
+              "date": "2026-11-30",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 9.75
+            },
+            {
+              "date": "2026-11-30",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 7.81
+            },
+            {
+              "date": "2026-12-21",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 7.16
+            },
+            {
+              "date": "2026-12-26",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 6.68
+            }
+          ],
+          "daily": [
+            {
+              "date": "2026-11-05",
+              "value": 8.27
+            },
+            {
+              "date": "2026-11-06",
+              "value": 7.71
+            },
+            {
+              "date": "2026-11-07",
+              "value": 5.55
+            },
+            {
+              "date": "2026-11-08",
+              "value": 8.74
+            },
+            {
+              "date": "2026-11-10",
+              "value": 9.13
+            },
+            {
+              "date": "2026-11-28",
+              "value": 6.28
+            },
+            {
+              "date": "2026-11-29",
+              "value": 6.13
+            },
+            {
+              "date": "2026-11-30",
+              "value": 8.78
+            },
+            {
+              "date": "2026-12-21",
+              "value": 7.16
+            },
+            {
+              "date": "2026-12-26",
+              "value": 6.68
+            }
+          ],
+          "shift_daily": [
+            {
+              "date": "2026-11-30",
+              "shift": "오전",
+              "value": 9.75
+            },
+            {
+              "date": "2026-11-30",
+              "shift": "야간",
+              "value": 7.81
+            },
+            {
+              "date": "2026-12-21",
+              "shift": "야간",
+              "value": 7.16
+            },
+            {
+              "date": "2026-12-26",
+              "shift": "야간",
+              "value": 6.68
+            }
+          ],
+          "last10": [
+            7.71,
+            5.55,
+            8.74,
+            9.13,
+            6.28,
+            6.13,
+            9.75,
+            7.81,
+            7.16,
+            6.68
+          ],
+          "last10_dates": [
+            "2026-11-06",
+            "2026-11-07",
+            "2026-11-08",
+            "2026-11-10",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-11-30",
+            "2026-12-21",
+            "2026-12-26"
+          ],
+          "last_date": "2026-12-26",
+          "first_date": "2026-10-27",
+          "changepoint_date": "2026-11-05"
+        },
+        {
+          "key": [
+            "D03",
+            "215/50 R17 RFLKU213W",
+            "RFV"
+          ],
+          "machine": "D03",
+          "spec": "215/50 R17 RFLKU213W",
+          "metric": "RFV",
+          "n": 12,
+          "recent": 7.04,
+          "baseline": 8.71,
+          "pct": -19.2,
+          "spike_pct": -5.8,
+          "exceed_recent": 0.0,
+          "exceed_base": 3.2,
+          "exceed_rise_pp": -3.2,
+          "show": false,
+          "form": null,
+          "form_detail": "",
+          "slope_per10_pct": -23.5,
+          "mk_significant": false,
+          "ewma_ucl": 10.19,
+          "improving": false,
+          "dispersion": null,
+          "series": [
+            {
+              "date": "2026-10-19",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 9.88
+            },
+            {
+              "date": "2026-10-21",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 8.11
+            },
+            {
+              "date": "2026-10-29",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 8.69
+            },
+            {
+              "date": "2026-11-25",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 10.67
+            },
+            {
+              "date": "2026-11-26",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 7.42
+            },
+            {
+              "date": "2026-11-27",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 7.09
+            },
+            {
+              "date": "2026-12-12",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 11.0
+            },
+            {
+              "date": "2026-12-12",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 7.17
+            },
+            {
+              "date": "2026-12-17",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 8.36
+            },
+            {
+              "date": "2026-12-18",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 5.98
+            },
+            {
+              "date": "2026-12-20",
+              "time": "15:00",
+              "shift": "오후",
+              "value": 6.93
+            },
+            {
+              "date": "2026-12-22",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 8.21
+            }
+          ],
+          "daily": [
+            {
+              "date": "2026-10-21",
+              "value": 8.11
+            },
+            {
+              "date": "2026-10-29",
+              "value": 8.69
+            },
+            {
+              "date": "2026-11-25",
+              "value": 10.67
+            },
+            {
+              "date": "2026-11-26",
+              "value": 7.42
+            },
+            {
+              "date": "2026-11-27",
+              "value": 7.09
+            },
+            {
+              "date": "2026-12-12",
+              "value": 9.09
+            },
+            {
+              "date": "2026-12-17",
+              "value": 8.36
+            },
+            {
+              "date": "2026-12-18",
+              "value": 5.98
+            },
+            {
+              "date": "2026-12-20",
+              "value": 6.93
+            },
+            {
+              "date": "2026-12-22",
+              "value": 8.21
+            }
+          ],
+          "shift_daily": [
+            {
+              "date": "2026-12-18",
+              "shift": "오전",
+              "value": 5.98
+            },
+            {
+              "date": "2026-12-20",
+              "shift": "오후",
+              "value": 6.93
+            },
+            {
+              "date": "2026-12-22",
+              "shift": "오전",
+              "value": 8.21
+            }
+          ],
+          "last10": [
+            8.69,
+            10.67,
+            7.42,
+            7.09,
+            11.0,
+            7.17,
+            8.36,
+            5.98,
+            6.93,
+            8.21
+          ],
+          "last10_dates": [
+            "2026-10-29",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-12-12",
+            "2026-12-12",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-20",
+            "2026-12-22"
+          ],
+          "last_date": "2026-12-22",
+          "first_date": "2026-10-19",
+          "changepoint_date": "2026-12-18"
+        }
+      ],
+      "same_form_in_pair": false
     },
     {
       "key": [
@@ -49888,17 +53287,17 @@
       "spec": "225/40 R18 XLLKU273W",
       "metric": "LFV",
       "n": 31,
-      "recent": 6.31,
+      "recent": 6.63,
       "baseline": 4.98,
-      "pct": 26.9,
-      "spike_pct": 21.6,
+      "pct": 33.2,
+      "spike_pct": 27.7,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
-      "form": "악화",
-      "form_detail": "",
-      "slope_per10_pct": 10.9,
+      "form": "급격 악화",
+      "form_detail": "2026-12-28부터",
+      "slope_per10_pct": 14.1,
       "mk_significant": false,
       "ewma_ucl": 6.32,
       "improving": false,
@@ -50076,13 +53475,13 @@
           "date": "2026-12-28",
           "time": "23:00",
           "shift": "야간",
-          "value": 5.5
+          "value": 6.14
         },
         {
           "date": "2026-12-29",
           "time": "07:00",
           "shift": "오전",
-          "value": 6.05
+          "value": 6.35
         }
       ],
       "daily": [
@@ -50120,11 +53519,11 @@
         },
         {
           "date": "2026-12-28",
-          "value": 6.1
+          "value": 6.31
         },
         {
           "date": "2026-12-29",
-          "value": 6.05
+          "value": 6.35
         }
       ],
       "shift_daily": [
@@ -50146,12 +53545,12 @@
         {
           "date": "2026-12-28",
           "shift": "야간",
-          "value": 6.45
+          "value": 6.77
         },
         {
           "date": "2026-12-29",
           "shift": "오전",
-          "value": 6.05
+          "value": 6.35
         }
       ],
       "last10": [
@@ -50163,8 +53562,8 @@
         4.0,
         5.39,
         7.39,
-        5.5,
-        6.05
+        6.14,
+        6.35
       ],
       "last10_dates": [
         "2026-12-12",
@@ -50192,17 +53591,17 @@
           "spec": "225/40 R18 XLLKU273W",
           "metric": "LFV",
           "n": 6,
-          "recent": 4.98,
+          "recent": 5.19,
           "baseline": 4.35,
-          "pct": 14.5,
-          "spike_pct": 26.6,
+          "pct": 19.4,
+          "spike_pct": 41.3,
           "exceed_recent": 0.0,
           "exceed_base": 0.0,
           "exceed_rise_pp": 0.0,
           "show": true,
-          "form": "악화",
-          "form_detail": "",
-          "slope_per10_pct": 59.2,
+          "form": "급격 악화",
+          "form_detail": "최근 1개 +41.3% 급등",
+          "slope_per10_pct": 81.5,
           "mk_significant": false,
           "ewma_ucl": 4.87,
           "improving": false,
@@ -50242,7 +53641,7 @@
               "date": "2026-12-28",
               "time": "23:00",
               "shift": "야간",
-              "value": 5.5
+              "value": 6.14
             }
           ],
           "daily": [
@@ -50268,7 +53667,7 @@
             },
             {
               "date": "2026-12-28",
-              "value": 5.5
+              "value": 6.14
             }
           ],
           "shift_daily": [
@@ -50285,7 +53684,7 @@
             {
               "date": "2026-12-28",
               "shift": "야간",
-              "value": 5.5
+              "value": 6.14
             }
           ],
           "last10": [
@@ -50294,7 +53693,7 @@
             4.8,
             4.83,
             4.6,
-            5.5
+            6.14
           ],
           "last10_dates": [
             "2026-12-05",
@@ -50318,10 +53717,10 @@
           "spec": "225/40 R18 XLLKU273W",
           "metric": "LFV",
           "n": 14,
-          "recent": 6.28,
+          "recent": 6.38,
           "baseline": 5.6,
-          "pct": 12.1,
-          "spike_pct": 8.1,
+          "pct": 14.0,
+          "spike_pct": 13.5,
           "exceed_recent": 0.0,
           "exceed_base": 0.0,
           "exceed_rise_pp": 0.0,
@@ -50416,7 +53815,7 @@
               "date": "2026-12-29",
               "time": "07:00",
               "shift": "오전",
-              "value": 6.05
+              "value": 6.35
             }
           ],
           "daily": [
@@ -50458,7 +53857,7 @@
             },
             {
               "date": "2026-12-29",
-              "value": 6.05
+              "value": 6.35
             }
           ],
           "shift_daily": [
@@ -50480,7 +53879,7 @@
             {
               "date": "2026-12-29",
               "shift": "오전",
-              "value": 6.05
+              "value": 6.35
             }
           ],
           "last10": [
@@ -50493,7 +53892,7 @@
             4.96,
             5.39,
             7.39,
-            6.05
+            6.35
           ],
           "last10_dates": [
             "2026-11-09",
@@ -50682,17 +54081,17 @@
       "spec": "225/40 R18 XLLKU273W",
       "metric": "RFV",
       "n": 31,
-      "recent": 8.09,
+      "recent": 7.99,
       "baseline": 7.79,
-      "pct": 3.9,
-      "spike_pct": 0.4,
-      "exceed_recent": 11.1,
+      "pct": 2.7,
+      "spike_pct": -1.4,
+      "exceed_recent": 9.1,
       "exceed_base": 2.6,
-      "exceed_rise_pp": 8.5,
+      "exceed_rise_pp": 6.5,
       "show": true,
       "form": "악화",
       "form_detail": "",
-      "slope_per10_pct": 6.3,
+      "slope_per10_pct": 4.9,
       "mk_significant": false,
       "ewma_ucl": 10.43,
       "improving": false,
@@ -50870,13 +54269,13 @@
           "date": "2026-12-28",
           "time": "23:00",
           "shift": "야간",
-          "value": 6.26
+          "value": 6.11
         },
         {
           "date": "2026-12-29",
           "time": "07:00",
           "shift": "오전",
-          "value": 7.82
+          "value": 7.68
         }
       ],
       "daily": [
@@ -50914,11 +54313,11 @@
         },
         {
           "date": "2026-12-28",
-          "value": 8.15
+          "value": 8.1
         },
         {
           "date": "2026-12-29",
-          "value": 7.82
+          "value": 7.68
         }
       ],
       "shift_daily": [
@@ -50940,12 +54339,12 @@
         {
           "date": "2026-12-28",
           "shift": "야간",
-          "value": 8.22
+          "value": 8.15
         },
         {
           "date": "2026-12-29",
           "shift": "오전",
-          "value": 7.82
+          "value": 7.68
         }
       ],
       "last10": [
@@ -50957,8 +54356,8 @@
         7.83,
         8.01,
         10.19,
-        6.26,
-        7.82
+        6.11,
+        7.68
       ],
       "last10_dates": [
         "2026-12-12",
@@ -50986,13 +54385,13 @@
           "spec": "225/40 R18 XLLKU273W",
           "metric": "RFV",
           "n": 14,
-          "recent": 8.67,
+          "recent": 8.62,
           "baseline": 7.06,
-          "pct": 22.9,
-          "spike_pct": 10.8,
-          "exceed_recent": 10.0,
+          "pct": 22.2,
+          "spike_pct": 8.8,
+          "exceed_recent": 9.1,
           "exceed_base": 0.0,
-          "exceed_rise_pp": 10.0,
+          "exceed_rise_pp": 9.1,
           "show": true,
           "form": "서서히 악화",
           "form_detail": "최근 20개 기울기 10개당 +32.1%",
@@ -51084,7 +54483,7 @@
               "date": "2026-12-29",
               "time": "07:00",
               "shift": "오전",
-              "value": 7.82
+              "value": 7.68
             }
           ],
           "daily": [
@@ -51126,7 +54525,7 @@
             },
             {
               "date": "2026-12-29",
-              "value": 7.82
+              "value": 7.68
             }
           ],
           "shift_daily": [
@@ -51148,7 +54547,7 @@
             {
               "date": "2026-12-29",
               "shift": "오전",
-              "value": 7.82
+              "value": 7.68
             }
           ],
           "last10": [
@@ -51161,7 +54560,7 @@
             5.88,
             8.01,
             10.19,
-            7.82
+            7.68
           ],
           "last10_dates": [
             "2026-11-09",
@@ -51347,17 +54746,17 @@
           "spec": "225/40 R18 XLLKU273W",
           "metric": "RFV",
           "n": 6,
-          "recent": 6.5,
+          "recent": 6.45,
           "baseline": 9.6,
-          "pct": -32.3,
-          "spike_pct": -34.7,
+          "pct": -32.8,
+          "spike_pct": -36.3,
           "exceed_recent": 0.0,
           "exceed_base": 18.2,
           "exceed_rise_pp": -18.2,
           "show": false,
           "form": null,
           "form_detail": "",
-          "slope_per10_pct": 0.5,
+          "slope_per10_pct": -9.6,
           "mk_significant": false,
           "ewma_ucl": 15.86,
           "improving": false,
@@ -51397,7 +54796,7 @@
               "date": "2026-12-28",
               "time": "23:00",
               "shift": "야간",
-              "value": 6.26
+              "value": 6.11
             }
           ],
           "daily": [
@@ -51423,7 +54822,7 @@
             },
             {
               "date": "2026-12-28",
-              "value": 6.26
+              "value": 6.11
             }
           ],
           "shift_daily": [
@@ -51440,7 +54839,7 @@
             {
               "date": "2026-12-28",
               "shift": "야간",
-              "value": 6.26
+              "value": 6.11
             }
           ],
           "last10": [
@@ -51449,7 +54848,7 @@
             6.2,
             7.02,
             6.21,
-            6.26
+            6.11
           ],
           "last10_dates": [
             "2026-12-05",
@@ -57745,18 +61144,18 @@
       "machine": "",
       "spec": "235/35 R19 XLLHA323Y",
       "metric": "BAL",
-      "n": 20,
-      "recent": 0.39,
-      "baseline": 0.37,
-      "pct": 6.2,
-      "spike_pct": 85.1,
+      "n": 21,
+      "recent": 0.51,
+      "baseline": 0.36,
+      "pct": 39.6,
+      "spike_pct": 67.4,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "급격 악화",
-      "form_detail": "최근 1개 +85.1% 급등",
-      "slope_per10_pct": -21.2,
+      "form_detail": "2026-12-26부터",
+      "slope_per10_pct": -11.5,
       "mk_significant": false,
       "ewma_ucl": 0.45,
       "improving": false,
@@ -57881,13 +61280,15 @@
           "time": "23:00",
           "shift": "야간",
           "value": 0.68
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.61
         }
       ],
       "daily": [
-        {
-          "date": "2026-11-27",
-          "value": 0.4
-        },
         {
           "date": "2026-12-03",
           "value": 0.39
@@ -57923,14 +61324,13 @@
         {
           "date": "2026-12-26",
           "value": 0.68
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.61
         }
       ],
       "shift_daily": [
-        {
-          "date": "2026-12-11",
-          "shift": "오후",
-          "value": 0.26
-        },
         {
           "date": "2026-12-15",
           "shift": "야간",
@@ -57940,10 +61340,14 @@
           "date": "2026-12-26",
           "shift": "야간",
           "value": 0.68
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 0.61
         }
       ],
       "last10": [
-        0.4,
         0.39,
         0.37,
         0.41,
@@ -57952,10 +61356,10 @@
         0.33,
         0.26,
         0.23,
-        0.68
+        0.68,
+        0.61
       ],
       "last10_dates": [
-        "2026-11-27",
         "2026-12-03",
         "2026-12-04",
         "2026-12-06",
@@ -57964,11 +61368,12 @@
         "2026-12-09",
         "2026-12-11",
         "2026-12-15",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-29"
       ],
-      "last_date": "2026-12-26",
+      "last_date": "2026-12-29",
       "first_date": "2026-10-31",
-      "changepoint_date": "2026-11-17",
+      "changepoint_date": "2026-12-26",
       "per_machine": [
         {
           "key": [
@@ -57979,26 +61384,26 @@
           "machine": "C04",
           "spec": "235/35 R19 XLLHA323Y",
           "metric": "BAL",
-          "n": 6,
-          "recent": 0.49,
-          "baseline": 0.35,
-          "pct": 39.0,
-          "spike_pct": 94.5,
+          "n": 7,
+          "recent": 0.57,
+          "baseline": 0.36,
+          "pct": 59.3,
+          "spike_pct": 70.8,
           "exceed_recent": 0.0,
           "exceed_base": 0.0,
           "exceed_rise_pp": 0.0,
           "show": true,
           "form": "급격 악화",
-          "form_detail": "2026-12-06부터",
-          "slope_per10_pct": 81.9,
+          "form_detail": "2026-12-26부터",
+          "slope_per10_pct": 126.5,
           "mk_significant": true,
           "ewma_ucl": 0.38,
           "improving": false,
           "dispersion": {
             "kind": "테스트 간 편차",
             "base": 0.03,
-            "recent": 0.17,
-            "ratio": 5.6
+            "recent": 0.14,
+            "ratio": 5.3
           },
           "series": [
             {
@@ -58036,6 +61441,12 @@
               "time": "23:00",
               "shift": "야간",
               "value": 0.68
+            },
+            {
+              "date": "2026-12-29",
+              "time": "07:00",
+              "shift": "오전",
+              "value": 0.61
             }
           ],
           "daily": [
@@ -58062,14 +61473,13 @@
             {
               "date": "2026-12-26",
               "value": 0.68
+            },
+            {
+              "date": "2026-12-29",
+              "value": 0.61
             }
           ],
           "shift_daily": [
-            {
-              "date": "2026-12-04",
-              "shift": "오후",
-              "value": 0.37
-            },
             {
               "date": "2026-12-06",
               "shift": "오전",
@@ -58079,6 +61489,11 @@
               "date": "2026-12-26",
               "shift": "야간",
               "value": 0.68
+            },
+            {
+              "date": "2026-12-29",
+              "shift": "오전",
+              "value": 0.61
             }
           ],
           "last10": [
@@ -58087,7 +61502,8 @@
             0.39,
             0.37,
             0.41,
-            0.68
+            0.68,
+            0.61
           ],
           "last10_dates": [
             "2026-11-02",
@@ -58095,11 +61511,12 @@
             "2026-12-03",
             "2026-12-04",
             "2026-12-06",
-            "2026-12-26"
+            "2026-12-26",
+            "2026-12-29"
           ],
-          "last_date": "2026-12-26",
+          "last_date": "2026-12-29",
           "first_date": "2026-11-02",
-          "changepoint_date": "2026-12-06"
+          "changepoint_date": "2026-12-26"
         },
         {
           "key": [
@@ -64133,27 +67550,22 @@
       "machine": "",
       "spec": "235/60 R16 04DKU333V",
       "metric": "BAL",
-      "n": 6,
-      "recent": 0.3,
-      "baseline": 0.14,
-      "pct": 116.8,
-      "spike_pct": 46.6,
+      "n": 7,
+      "recent": 0.32,
+      "baseline": 0.16,
+      "pct": 98.7,
+      "spike_pct": 89.7,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "급격 악화",
-      "form_detail": "2026-11-12부터",
-      "slope_per10_pct": 189.3,
+      "form_detail": "2026-11-10부터",
+      "slope_per10_pct": 160.6,
       "mk_significant": false,
-      "ewma_ucl": 0.18,
+      "ewma_ucl": 0.22,
       "improving": false,
-      "dispersion": {
-        "kind": "테스트 간 편차",
-        "base": 0.04,
-        "recent": 0.14,
-        "ratio": 3.3
-      },
+      "dispersion": null,
       "series": [
         {
           "date": "2026-10-20",
@@ -64190,6 +67602,12 @@
           "time": "15:00",
           "shift": "오후",
           "value": 0.2
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.3
         }
       ],
       "daily": [
@@ -64212,19 +67630,13 @@
         {
           "date": "2026-12-27",
           "value": 0.2
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.3
         }
       ],
       "shift_daily": [
-        {
-          "date": "2026-11-10",
-          "shift": "오전",
-          "value": 0.13
-        },
-        {
-          "date": "2026-11-10",
-          "shift": "야간",
-          "value": 0.23
-        },
         {
           "date": "2026-11-12",
           "shift": "오전",
@@ -64234,6 +67646,11 @@
           "date": "2026-12-27",
           "shift": "오후",
           "value": 0.2
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 0.3
         }
       ],
       "last10": [
@@ -64242,7 +67659,8 @@
         0.13,
         0.23,
         0.45,
-        0.2
+        0.2,
+        0.3
       ],
       "last10_dates": [
         "2026-10-20",
@@ -64250,11 +67668,284 @@
         "2026-11-10",
         "2026-11-10",
         "2026-11-12",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-29"
       ],
-      "last_date": "2026-12-27",
+      "last_date": "2026-12-29",
       "first_date": "2026-10-20",
-      "changepoint_date": "2026-11-12",
+      "changepoint_date": "2026-11-10",
+      "per_machine": [],
+      "same_form_in_pair": false
+    },
+    {
+      "key": [
+        "",
+        "235/60 R16 04DKU333V",
+        "LFV"
+      ],
+      "machine": "",
+      "spec": "235/60 R16 04DKU333V",
+      "metric": "LFV",
+      "n": 7,
+      "recent": 3.91,
+      "baseline": 3.64,
+      "pct": 7.5,
+      "spike_pct": 34.0,
+      "exceed_recent": 0.0,
+      "exceed_base": 0.0,
+      "exceed_rise_pp": 0.0,
+      "show": true,
+      "form": "급격 악화",
+      "form_detail": "최근 1개 +34.0% 급등",
+      "slope_per10_pct": 40.1,
+      "mk_significant": false,
+      "ewma_ucl": 4.35,
+      "improving": false,
+      "dispersion": null,
+      "series": [
+        {
+          "date": "2026-10-20",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 4.5
+        },
+        {
+          "date": "2026-10-21",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 3.49
+        },
+        {
+          "date": "2026-11-10",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 2.79
+        },
+        {
+          "date": "2026-11-10",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 3.78
+        },
+        {
+          "date": "2026-11-12",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 2.37
+        },
+        {
+          "date": "2026-12-27",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 4.5
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 4.88
+        }
+      ],
+      "daily": [
+        {
+          "date": "2026-10-20",
+          "value": 4.5
+        },
+        {
+          "date": "2026-10-21",
+          "value": 3.49
+        },
+        {
+          "date": "2026-11-10",
+          "value": 3.29
+        },
+        {
+          "date": "2026-11-12",
+          "value": 2.37
+        },
+        {
+          "date": "2026-12-27",
+          "value": 4.5
+        },
+        {
+          "date": "2026-12-29",
+          "value": 4.88
+        }
+      ],
+      "shift_daily": [
+        {
+          "date": "2026-11-12",
+          "shift": "오전",
+          "value": 2.37
+        },
+        {
+          "date": "2026-12-27",
+          "shift": "오후",
+          "value": 4.5
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 4.88
+        }
+      ],
+      "last10": [
+        4.5,
+        3.49,
+        2.79,
+        3.78,
+        2.37,
+        4.5,
+        4.88
+      ],
+      "last10_dates": [
+        "2026-10-20",
+        "2026-10-21",
+        "2026-11-10",
+        "2026-11-10",
+        "2026-11-12",
+        "2026-12-27",
+        "2026-12-29"
+      ],
+      "last_date": "2026-12-29",
+      "first_date": "2026-10-20",
+      "changepoint_date": "2026-12-27",
+      "per_machine": [],
+      "same_form_in_pair": false
+    },
+    {
+      "key": [
+        "",
+        "235/60 R16 04DKU333V",
+        "LRO"
+      ],
+      "machine": "",
+      "spec": "235/60 R16 04DKU333V",
+      "metric": "LRO",
+      "n": 7,
+      "recent": 0.49,
+      "baseline": 0.4,
+      "pct": 20.4,
+      "spike_pct": 38.9,
+      "exceed_recent": 0.0,
+      "exceed_base": 0.0,
+      "exceed_rise_pp": 0.0,
+      "show": true,
+      "form": "악화",
+      "form_detail": "",
+      "slope_per10_pct": -49.1,
+      "mk_significant": false,
+      "ewma_ucl": 0.65,
+      "improving": false,
+      "dispersion": null,
+      "series": [
+        {
+          "date": "2026-10-20",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.74
+        },
+        {
+          "date": "2026-10-21",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.38
+        },
+        {
+          "date": "2026-11-10",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.14
+        },
+        {
+          "date": "2026-11-10",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 0.35
+        },
+        {
+          "date": "2026-11-12",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.66
+        },
+        {
+          "date": "2026-12-27",
+          "time": "15:00",
+          "shift": "오후",
+          "value": 0.23
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.56
+        }
+      ],
+      "daily": [
+        {
+          "date": "2026-10-20",
+          "value": 0.74
+        },
+        {
+          "date": "2026-10-21",
+          "value": 0.38
+        },
+        {
+          "date": "2026-11-10",
+          "value": 0.25
+        },
+        {
+          "date": "2026-11-12",
+          "value": 0.66
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0.23
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.56
+        }
+      ],
+      "shift_daily": [
+        {
+          "date": "2026-11-12",
+          "shift": "오전",
+          "value": 0.66
+        },
+        {
+          "date": "2026-12-27",
+          "shift": "오후",
+          "value": 0.23
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 0.56
+        }
+      ],
+      "last10": [
+        0.74,
+        0.38,
+        0.14,
+        0.35,
+        0.66,
+        0.23,
+        0.56
+      ],
+      "last10_dates": [
+        "2026-10-20",
+        "2026-10-21",
+        "2026-11-10",
+        "2026-11-10",
+        "2026-11-12",
+        "2026-12-27",
+        "2026-12-29"
+      ],
+      "last_date": "2026-12-29",
+      "first_date": "2026-10-20",
+      "changepoint_date": "2026-11-10",
       "per_machine": [],
       "same_form_in_pair": false
     },
@@ -64863,25 +68554,25 @@
       "key": [
         "",
         "245/40 R18 RFLKU213W",
-        "LRO"
+        "RFV"
       ],
       "machine": "",
       "spec": "245/40 R18 RFLKU213W",
-      "metric": "LRO",
-      "n": 23,
-      "recent": 0.49,
-      "baseline": 0.46,
-      "pct": 6.4,
-      "spike_pct": 66.8,
+      "metric": "RFV",
+      "n": 24,
+      "recent": 8.38,
+      "baseline": 7.18,
+      "pct": 16.8,
+      "spike_pct": 18.5,
       "exceed_recent": 0.0,
-      "exceed_base": 0.0,
-      "exceed_rise_pp": 0.0,
+      "exceed_base": 1.3,
+      "exceed_rise_pp": -1.3,
       "show": true,
-      "form": "급격 악화",
-      "form_detail": "최근 1개 +66.8% 급등",
-      "slope_per10_pct": -11.1,
+      "form": "악화",
+      "form_detail": "",
+      "slope_per10_pct": 6.2,
       "mk_significant": false,
-      "ewma_ucl": 0.71,
+      "ewma_ucl": 9.03,
       "improving": false,
       "dispersion": null,
       "series": [
@@ -64889,214 +68580,219 @@
           "date": "2026-10-21",
           "time": "23:00",
           "shift": "야간",
-          "value": 0.48
+          "value": 7.7
         },
         {
           "date": "2026-11-06",
           "time": "07:00",
           "shift": "오전",
-          "value": 0.68
+          "value": 13.74
         },
         {
           "date": "2026-11-07",
           "time": "07:00",
           "shift": "오전",
-          "value": 0.61
+          "value": 6.92
         },
         {
           "date": "2026-11-07",
           "time": "23:00",
           "shift": "야간",
-          "value": 0.88
+          "value": 8.46
         },
         {
           "date": "2026-11-08",
           "time": "15:00",
           "shift": "오후",
-          "value": 0.28
+          "value": 6.58
         },
         {
           "date": "2026-11-09",
           "time": "07:00",
           "shift": "오전",
-          "value": 0.61
+          "value": 6.04
         },
         {
           "date": "2026-11-10",
           "time": "15:00",
           "shift": "오후",
-          "value": 0.32
+          "value": 6.18
         },
         {
           "date": "2026-11-11",
           "time": "23:00",
           "shift": "야간",
-          "value": 0.56
+          "value": 7.79
         },
         {
           "date": "2026-11-13",
           "time": "07:00",
           "shift": "오전",
-          "value": 0.59
+          "value": 6.24
         },
         {
           "date": "2026-11-14",
           "time": "23:00",
           "shift": "야간",
-          "value": 0.75
+          "value": 8.15
         },
         {
           "date": "2026-11-21",
           "time": "23:00",
           "shift": "야간",
-          "value": 0.51
+          "value": 5.59
         },
         {
           "date": "2026-11-24",
           "time": "07:00",
           "shift": "오전",
-          "value": 0.0
+          "value": 7.42
         },
         {
           "date": "2026-11-27",
           "time": "15:00",
           "shift": "오후",
-          "value": 0.81
+          "value": 8.15
         },
         {
           "date": "2026-12-04",
           "time": "07:00",
           "shift": "오전",
-          "value": 0.33
+          "value": 6.03
         },
         {
           "date": "2026-12-05",
           "time": "15:00",
           "shift": "오후",
-          "value": 0.0
+          "value": 7.96
         },
         {
           "date": "2026-12-06",
           "time": "15:00",
           "shift": "오후",
-          "value": 0.18
+          "value": 6.03
         },
         {
           "date": "2026-12-07",
           "time": "23:00",
           "shift": "야간",
-          "value": 0.2
+          "value": 8.22
         },
         {
           "date": "2026-12-12",
           "time": "07:00",
           "shift": "오전",
-          "value": 0.58
+          "value": 6.35
         },
         {
           "date": "2026-12-13",
           "time": "15:00",
           "shift": "오후",
-          "value": 0.39
+          "value": 6.47
         },
         {
           "date": "2026-12-15",
           "time": "15:00",
           "shift": "오후",
-          "value": 0.55
+          "value": 6.59
         },
         {
           "date": "2026-12-17",
           "time": "15:00",
           "shift": "오후",
-          "value": 0.57
+          "value": 4.66
         },
         {
           "date": "2026-12-26",
           "time": "15:00",
           "shift": "오후",
-          "value": 0.13
+          "value": 8.2
         },
         {
           "date": "2026-12-27",
           "time": "15:00",
           "shift": "오후",
-          "value": 0.78
+          "value": 8.45
+        },
+        {
+          "date": "2026-12-28",
+          "time": "23:00",
+          "shift": "야간",
+          "value": 8.51
         }
       ],
       "daily": [
         {
-          "date": "2026-12-04",
-          "value": 0.33
-        },
-        {
           "date": "2026-12-05",
-          "value": 0.0
+          "value": 7.96
         },
         {
           "date": "2026-12-06",
-          "value": 0.18
+          "value": 6.03
         },
         {
           "date": "2026-12-07",
-          "value": 0.2
+          "value": 8.22
         },
         {
           "date": "2026-12-12",
-          "value": 0.58
+          "value": 6.35
         },
         {
           "date": "2026-12-13",
-          "value": 0.39
+          "value": 6.47
         },
         {
           "date": "2026-12-15",
-          "value": 0.55
+          "value": 6.59
         },
         {
           "date": "2026-12-17",
-          "value": 0.57
+          "value": 4.66
         },
         {
           "date": "2026-12-26",
-          "value": 0.13
+          "value": 8.2
         },
         {
           "date": "2026-12-27",
-          "value": 0.78
+          "value": 8.45
+        },
+        {
+          "date": "2026-12-28",
+          "value": 8.51
         }
       ],
       "shift_daily": [
         {
-          "date": "2026-12-17",
-          "shift": "오후",
-          "value": 0.57
-        },
-        {
           "date": "2026-12-26",
           "shift": "오후",
-          "value": 0.13
+          "value": 8.2
         },
         {
           "date": "2026-12-27",
           "shift": "오후",
-          "value": 0.78
+          "value": 8.45
+        },
+        {
+          "date": "2026-12-28",
+          "shift": "야간",
+          "value": 8.51
         }
       ],
       "last10": [
-        0.33,
-        0.0,
-        0.18,
-        0.2,
-        0.58,
-        0.39,
-        0.55,
-        0.57,
-        0.13,
-        0.78
+        7.96,
+        6.03,
+        8.22,
+        6.35,
+        6.47,
+        6.59,
+        4.66,
+        8.2,
+        8.45,
+        8.51
       ],
       "last10_dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
@@ -65105,35 +68801,36 @@
         "2026-12-15",
         "2026-12-17",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
-      "last_date": "2026-12-27",
+      "last_date": "2026-12-28",
       "first_date": "2026-10-21",
-      "changepoint_date": "2026-11-24",
+      "changepoint_date": "2026-12-27",
       "per_machine": [
         {
           "key": [
             "D11",
             "245/40 R18 RFLKU213W",
-            "LRO"
+            "RFV"
           ],
           "machine": "D11",
           "spec": "245/40 R18 RFLKU213W",
-          "metric": "LRO",
-          "n": 11,
-          "recent": 0.5,
-          "baseline": 0.5,
-          "pct": 0.2,
-          "spike_pct": 14.5,
+          "metric": "RFV",
+          "n": 12,
+          "recent": 6.59,
+          "baseline": 6.7,
+          "pct": -1.6,
+          "spike_pct": 27.1,
           "exceed_recent": 0.0,
           "exceed_base": 0.0,
           "exceed_rise_pp": 0.0,
           "show": false,
           "form": null,
           "form_detail": "",
-          "slope_per10_pct": 3.3,
+          "slope_per10_pct": -4.4,
           "mk_significant": false,
-          "ewma_ucl": 0.64,
+          "ewma_ucl": 7.34,
           "improving": false,
           "dispersion": null,
           "series": [
@@ -65141,142 +68838,147 @@
               "date": "2026-10-21",
               "time": "23:00",
               "shift": "야간",
-              "value": 0.48
+              "value": 7.7
             },
             {
               "date": "2026-11-07",
               "time": "07:00",
               "shift": "오전",
-              "value": 0.61
+              "value": 6.92
             },
             {
               "date": "2026-11-08",
               "time": "15:00",
               "shift": "오후",
-              "value": 0.28
+              "value": 6.58
             },
             {
               "date": "2026-11-09",
               "time": "07:00",
               "shift": "오전",
-              "value": 0.61
+              "value": 6.04
             },
             {
               "date": "2026-11-10",
               "time": "15:00",
               "shift": "오후",
-              "value": 0.32
+              "value": 6.18
             },
             {
               "date": "2026-11-11",
               "time": "23:00",
               "shift": "야간",
-              "value": 0.56
+              "value": 7.79
             },
             {
               "date": "2026-11-13",
               "time": "07:00",
               "shift": "오전",
-              "value": 0.59
+              "value": 6.24
             },
             {
               "date": "2026-12-12",
               "time": "07:00",
               "shift": "오전",
-              "value": 0.58
+              "value": 6.35
             },
             {
               "date": "2026-12-13",
               "time": "15:00",
               "shift": "오후",
-              "value": 0.39
+              "value": 6.47
             },
             {
               "date": "2026-12-15",
               "time": "15:00",
               "shift": "오후",
-              "value": 0.55
+              "value": 6.59
             },
             {
               "date": "2026-12-17",
               "time": "15:00",
               "shift": "오후",
-              "value": 0.57
+              "value": 4.66
+            },
+            {
+              "date": "2026-12-28",
+              "time": "23:00",
+              "shift": "야간",
+              "value": 8.51
             }
           ],
           "daily": [
             {
-              "date": "2026-11-07",
-              "value": 0.61
-            },
-            {
               "date": "2026-11-08",
-              "value": 0.28
+              "value": 6.58
             },
             {
               "date": "2026-11-09",
-              "value": 0.61
+              "value": 6.04
             },
             {
               "date": "2026-11-10",
-              "value": 0.32
+              "value": 6.18
             },
             {
               "date": "2026-11-11",
-              "value": 0.56
+              "value": 7.79
             },
             {
               "date": "2026-11-13",
-              "value": 0.59
+              "value": 6.24
             },
             {
               "date": "2026-12-12",
-              "value": 0.58
+              "value": 6.35
             },
             {
               "date": "2026-12-13",
-              "value": 0.39
+              "value": 6.47
             },
             {
               "date": "2026-12-15",
-              "value": 0.55
+              "value": 6.59
             },
             {
               "date": "2026-12-17",
-              "value": 0.57
+              "value": 4.66
+            },
+            {
+              "date": "2026-12-28",
+              "value": 8.51
             }
           ],
           "shift_daily": [
             {
-              "date": "2026-12-13",
-              "shift": "오후",
-              "value": 0.39
-            },
-            {
               "date": "2026-12-15",
               "shift": "오후",
-              "value": 0.55
+              "value": 6.59
             },
             {
               "date": "2026-12-17",
               "shift": "오후",
-              "value": 0.57
+              "value": 4.66
+            },
+            {
+              "date": "2026-12-28",
+              "shift": "야간",
+              "value": 8.51
             }
           ],
           "last10": [
-            0.61,
-            0.28,
-            0.61,
-            0.32,
-            0.56,
-            0.59,
-            0.58,
-            0.39,
-            0.55,
-            0.57
+            6.58,
+            6.04,
+            6.18,
+            7.79,
+            6.24,
+            6.35,
+            6.47,
+            6.59,
+            4.66,
+            8.51
           ],
           "last10_dates": [
-            "2026-11-07",
             "2026-11-08",
             "2026-11-09",
             "2026-11-10",
@@ -65285,35 +68987,36 @@
             "2026-12-12",
             "2026-12-13",
             "2026-12-15",
-            "2026-12-17"
+            "2026-12-17",
+            "2026-12-28"
           ],
-          "last_date": "2026-12-17",
+          "last_date": "2026-12-28",
           "first_date": "2026-10-21",
-          "changepoint_date": "2026-11-11"
+          "changepoint_date": "2026-11-08"
         },
         {
           "key": [
             "E01",
             "245/40 R18 RFLKU213W",
-            "LRO"
+            "RFV"
           ],
           "machine": "E01",
           "spec": "245/40 R18 RFLKU213W",
-          "metric": "LRO",
+          "metric": "RFV",
           "n": 9,
-          "recent": 0.13,
-          "baseline": 0.54,
-          "pct": -76.3,
-          "spike_pct": -62.6,
+          "recent": 7.41,
+          "baseline": 8.23,
+          "pct": -10.0,
+          "spike_pct": -0.1,
           "exceed_recent": 0.0,
-          "exceed_base": 0.0,
-          "exceed_rise_pp": 0.0,
+          "exceed_base": 4.3,
+          "exceed_rise_pp": -4.3,
           "show": false,
           "form": null,
           "form_detail": "",
-          "slope_per10_pct": -133.1,
+          "slope_per10_pct": -12.2,
           "mk_significant": false,
-          "ewma_ucl": 0.87,
+          "ewma_ucl": 11.16,
           "improving": false,
           "dispersion": null,
           "series": [
@@ -65321,122 +69024,122 @@
               "date": "2026-11-06",
               "time": "07:00",
               "shift": "오전",
-              "value": 0.68
+              "value": 13.74
             },
             {
               "date": "2026-11-07",
               "time": "23:00",
               "shift": "야간",
-              "value": 0.88
+              "value": 8.46
             },
             {
               "date": "2026-11-21",
               "time": "23:00",
               "shift": "야간",
-              "value": 0.51
+              "value": 5.59
             },
             {
               "date": "2026-11-24",
               "time": "07:00",
               "shift": "오전",
-              "value": 0.0
+              "value": 7.42
             },
             {
               "date": "2026-11-27",
               "time": "15:00",
               "shift": "오후",
-              "value": 0.81
+              "value": 8.15
             },
             {
               "date": "2026-12-04",
               "time": "07:00",
               "shift": "오전",
-              "value": 0.33
+              "value": 6.03
             },
             {
               "date": "2026-12-05",
               "time": "15:00",
               "shift": "오후",
-              "value": 0.0
+              "value": 7.96
             },
             {
               "date": "2026-12-06",
               "time": "15:00",
               "shift": "오후",
-              "value": 0.18
+              "value": 6.03
             },
             {
               "date": "2026-12-07",
               "time": "23:00",
               "shift": "야간",
-              "value": 0.2
+              "value": 8.22
             }
           ],
           "daily": [
             {
               "date": "2026-11-06",
-              "value": 0.68
+              "value": 13.74
             },
             {
               "date": "2026-11-07",
-              "value": 0.88
+              "value": 8.46
             },
             {
               "date": "2026-11-21",
-              "value": 0.51
+              "value": 5.59
             },
             {
               "date": "2026-11-24",
-              "value": 0.0
+              "value": 7.42
             },
             {
               "date": "2026-11-27",
-              "value": 0.81
+              "value": 8.15
             },
             {
               "date": "2026-12-04",
-              "value": 0.33
+              "value": 6.03
             },
             {
               "date": "2026-12-05",
-              "value": 0.0
+              "value": 7.96
             },
             {
               "date": "2026-12-06",
-              "value": 0.18
+              "value": 6.03
             },
             {
               "date": "2026-12-07",
-              "value": 0.2
+              "value": 8.22
             }
           ],
           "shift_daily": [
             {
               "date": "2026-12-05",
               "shift": "오후",
-              "value": 0.0
+              "value": 7.96
             },
             {
               "date": "2026-12-06",
               "shift": "오후",
-              "value": 0.18
+              "value": 6.03
             },
             {
               "date": "2026-12-07",
               "shift": "야간",
-              "value": 0.2
+              "value": 8.22
             }
           ],
           "last10": [
-            0.68,
-            0.88,
-            0.51,
-            0.0,
-            0.81,
-            0.33,
-            0.0,
-            0.18,
-            0.2
+            13.74,
+            8.46,
+            5.59,
+            7.42,
+            8.15,
+            6.03,
+            7.96,
+            6.03,
+            8.22
           ],
           "last10_dates": [
             "2026-11-06",
@@ -71877,26 +75580,26 @@
       "machine": "C04",
       "spec": "235/35 R19 XLLHA323Y",
       "metric": "BAL",
-      "n": 6,
-      "recent": 0.49,
-      "baseline": 0.35,
-      "pct": 39.0,
-      "spike_pct": 94.5,
+      "n": 7,
+      "recent": 0.57,
+      "baseline": 0.36,
+      "pct": 59.3,
+      "spike_pct": 70.8,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "exceed_rise_pp": 0.0,
       "show": true,
       "form": "급격 악화",
-      "form_detail": "2026-12-06부터",
-      "slope_per10_pct": 81.9,
+      "form_detail": "2026-12-26부터",
+      "slope_per10_pct": 126.5,
       "mk_significant": true,
       "ewma_ucl": 0.38,
       "improving": false,
       "dispersion": {
         "kind": "테스트 간 편차",
         "base": 0.03,
-        "recent": 0.17,
-        "ratio": 5.6
+        "recent": 0.14,
+        "ratio": 5.3
       },
       "series": [
         {
@@ -71934,6 +75637,12 @@
           "time": "23:00",
           "shift": "야간",
           "value": 0.68
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "shift": "오전",
+          "value": 0.61
         }
       ],
       "daily": [
@@ -71960,14 +75669,13 @@
         {
           "date": "2026-12-26",
           "value": 0.68
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.61
         }
       ],
       "shift_daily": [
-        {
-          "date": "2026-12-04",
-          "shift": "오후",
-          "value": 0.37
-        },
         {
           "date": "2026-12-06",
           "shift": "오전",
@@ -71977,6 +75685,11 @@
           "date": "2026-12-26",
           "shift": "야간",
           "value": 0.68
+        },
+        {
+          "date": "2026-12-29",
+          "shift": "오전",
+          "value": 0.61
         }
       ],
       "last10": [
@@ -71985,7 +75698,8 @@
         0.39,
         0.37,
         0.41,
-        0.68
+        0.68,
+        0.61
       ],
       "last10_dates": [
         "2026-11-02",
@@ -71993,11 +75707,12 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-06",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-29"
       ],
-      "last_date": "2026-12-26",
+      "last_date": "2026-12-29",
       "first_date": "2026-11-02",
-      "changepoint_date": "2026-12-06"
+      "changepoint_date": "2026-12-26"
     },
     {
       "key": [
@@ -77092,13 +80807,13 @@
       "exceed_base": 0.0
     },
     {
-      "metric": "BAL",
-      "spec": "245/40 R18 RFLKU213W",
-      "machine": "D11",
-      "recent": 0.36,
-      "baseline": 0.24,
-      "pct": 49.8,
-      "last_date": "2026-12-17",
+      "metric": "LRO",
+      "spec": "215/50 R17 RFLKU213W",
+      "machine": "E09",
+      "recent": 0.73,
+      "baseline": 0.59,
+      "pct": 23.5,
+      "last_date": "2026-12-29",
       "exceed_recent": 0.0,
       "exceed_base": 0.0
     },
@@ -77205,11 +80920,11 @@
       "metric": "RFV",
       "spec": "225/40 R18 XLLKU273W",
       "machine": "D02",
-      "recent": 8.67,
+      "recent": 8.62,
       "baseline": 7.06,
-      "pct": 22.9,
+      "pct": 22.2,
       "last_date": "2026-12-29",
-      "exceed_recent": 10.0,
+      "exceed_recent": 9.1,
       "exceed_base": 0.0
     },
     {
@@ -77227,10 +80942,10 @@
       "metric": "BAL",
       "spec": "235/35 R19 XLLHA323Y",
       "machine": "C04",
-      "recent": 0.49,
-      "baseline": 0.35,
-      "pct": 39.0,
-      "last_date": "2026-12-26",
+      "recent": 0.57,
+      "baseline": 0.36,
+      "pct": 59.3,
+      "last_date": "2026-12-29",
       "exceed_recent": 0.0,
       "exceed_base": 0.0
     },
@@ -77625,11 +81340,11 @@
       "machine": "C04",
       "spec": "235/35 R19 XLLHA323Y",
       "metric": "BAL",
-      "n": 6,
-      "last_date": "2026-12-26",
-      "recent": 0.49,
-      "baseline": 0.35,
-      "pct": 39.0,
+      "n": 7,
+      "last_date": "2026-12-29",
+      "recent": 0.57,
+      "baseline": 0.36,
+      "pct": 59.3,
       "exceed_recent": 0.0,
       "exceed_base": 0.0,
       "form": "급격 악화",
@@ -77639,11 +81354,12 @@
         0.39,
         0.37,
         0.41,
-        0.68
+        0.68,
+        0.61
       ],
       "dates": [
         "2026-11-02",
-        "2026-12-26"
+        "2026-12-29"
       ]
     },
     {
