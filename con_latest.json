@@ -1,10 +1,10 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30 14:26:29",
+  "generated_at": "2026-12-30 14:36:13",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 8532,
-    "tests": 2193,
+    "tires": 8534,
+    "tests": 2194,
     "flagged": 11,
     "candidates": 22,
     "alarms_today": 0,
@@ -6239,9 +6239,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 310,
-      "bbon": 339.0,
-      "drat": 87.0,
-      "detim": "14:09",
+      "bbon": 341.0,
+      "drat": 82.5,
+      "detim": "14:31",
       "dstim": "07:01"
     },
     {
@@ -6253,9 +6253,9 @@
       "basis": "샘플 본 최신 성형",
       "operating": true,
       "pqty": 263,
-      "bbon": 365.7,
+      "bbon": 369.7,
       "drat": 63.2,
-      "detim": "14:25",
+      "detim": "14:29",
       "dstim": "07:00"
     },
     {
@@ -6267,9 +6267,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 320,
-      "bbon": 401.0,
+      "bbon": 408.0,
       "drat": 88.1,
-      "detim": "14:25",
+      "detim": "14:33",
       "dstim": "07:01"
     },
     {
@@ -6281,9 +6281,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 280,
-      "bbon": 327.9,
-      "drat": 81.1,
-      "detim": "14:18",
+      "bbon": 328.9,
+      "drat": 78.2,
+      "detim": "14:32",
       "dstim": "07:01"
     },
     {
@@ -6449,9 +6449,9 @@
       "basis": "샘플 본 최신 성형",
       "operating": true,
       "pqty": 410,
-      "bbon": 414.1,
+      "bbon": 424.1,
       "drat": 79.5,
-      "detim": "14:21",
+      "detim": "14:35",
       "dstim": "07:01"
     },
     {
@@ -6463,9 +6463,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 340,
-      "bbon": 271.6,
+      "bbon": 276.6,
       "drat": 82.4,
-      "detim": "14:24",
+      "detim": "14:31",
       "dstim": "07:01"
     },
     {
@@ -6561,9 +6561,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 245,
-      "bbon": 183.9,
+      "bbon": 184.9,
       "drat": 72.5,
-      "detim": "14:26",
+      "detim": "14:28",
       "dstim": "07:03"
     },
     {
@@ -6650,8 +6650,56 @@
         "current_spec": "245/50 R20 04LHP723W",
         "operating": true,
         "pqty": 310,
-        "drat": 87.0,
-        "detim": "14:09"
+        "drat": 82.5,
+        "detim": "14:31"
+      },
+      {
+        "machine": "C04",
+        "spec": "235/35 R19 XLLHA323Y",
+        "testnos": [
+          "508"
+        ],
+        "n": 2,
+        "mean": -0.89,
+        "abs_mean": 0.89,
+        "count_ge6": 0,
+        "count_ge10": 0,
+        "count_pos": 0,
+        "count_neg": 2,
+        "count_flipped": 0,
+        "alarm": false,
+        "recent10": [
+          {
+            "value": -1.72,
+            "flipped": false
+          },
+          {
+            "value": -0.05,
+            "flipped": false
+          }
+        ],
+        "samples": [
+          {
+            "value": -1.72,
+            "time": "14:29",
+            "bulot": "C0430B289",
+            "insp": "20261230142940",
+            "flipped": false
+          },
+          {
+            "value": -0.05,
+            "time": "14:31",
+            "bulot": "C0430B291",
+            "insp": "20261230143106",
+            "flipped": false
+          }
+        ],
+        "current_status": "현재 가동 규격",
+        "current_spec": "235/35 R19 XLLHA323Y",
+        "operating": true,
+        "pqty": 320,
+        "drat": 88.1,
+        "detim": "14:33"
       },
       {
         "machine": "C05",
@@ -6720,8 +6768,8 @@
         "current_spec": "255/35 R19 XLLPS723X",
         "operating": true,
         "pqty": 280,
-        "drat": 81.1,
-        "detim": "14:18"
+        "drat": 78.2,
+        "detim": "14:32"
       },
       {
         "machine": "C05",
@@ -6757,8 +6805,8 @@
         "current_spec": "255/35 R19 XLLPS723X",
         "operating": true,
         "pqty": 280,
-        "drat": 81.1,
-        "detim": "14:18"
+        "drat": 78.2,
+        "detim": "14:32"
       },
       {
         "machine": "D02",
@@ -6924,7 +6972,7 @@
         "operating": true,
         "pqty": 340,
         "drat": 82.4,
-        "detim": "14:24"
+        "detim": "14:31"
       },
       {
         "machine": "E05",
