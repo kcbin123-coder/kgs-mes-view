@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261230",
-  "generated_at": "2026-12-30 12:05:24",
+  "generated_at": "2026-12-30 13:05:10",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 18,
-    "qaas260_bon": 18.0,
-    "dept993_pcrtot": 18.0,
-    "pcr_total_all_parts": 18.0,
+    "qaas260_rows": 24,
+    "qaas260_bon": 24.0,
+    "dept993_pcrtot": 24.0,
+    "pcr_total_all_parts": 24.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "18.0",
+      "pcraa": "24.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "18.0"
+      "pcrtot": "24.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "746",
+      "tbraa": "878",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "7319",
+      "pcraa": "8786",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "746",
-      "pcrtotal": "7319"
+      "tbrtotal": "878",
+      "pcrtotal": "8786"
     }
   ],
   "qaas250_rows": [],
@@ -98,6 +98,30 @@
       "b02sno": "30C05034B",
       "b02sho": "C05",
       "b02rem": "이탈, S/D",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "1212",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "C06",
+      "a06bna": "PLY JOINT OPEN(성형）",
+      "b02bon": "1",
+      "b02sno": "30D12092B",
+      "b02sho": "D12",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "1222",
+      "b02itdsc": "TD 225/45 R18 XLLDA323W",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "29E11025C",
+      "b02sho": "E11",
+      "b02rem": "I/J, 압",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -254,6 +278,54 @@
       "b02sno": "29D11051A",
       "b02sho": "D11",
       "b02rem": "N: 11.6",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "1252",
+      "b02itdsc": "KH 235/55 R17 XLLPS723Y",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "03E10067D",
+      "b02sho": "E10",
+      "b02rem": "G 13.9",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "1253",
+      "b02itdsc": "KH 235/60 R18 04LPS71EE",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "20E01177A",
+      "b02sho": "E01",
+      "b02rem": "G 14.4",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "1255",
+      "b02itdsc": "KH 225/40 R18 XLLPS723Y",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "24D02054A",
+      "b02sho": "D02",
+      "b02rem": "G -11.1",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "1257",
+      "b02itdsc": "TD 205/55 R16 04LDA323H",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "29E08131A",
+      "b02sho": "E08",
+      "b02rem": "-26.4",
       "deptn": "제조3-2파트(G)"
     }
   ]
