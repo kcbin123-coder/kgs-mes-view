@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261230",
-  "generated_at": "2026-12-30 20:05:09",
+  "generated_at": "2026-12-30 21:05:15",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 18,
-    "qaas260_rows": 30,
-    "qaas260_bon": 30.0,
-    "dept993_pcrtot": 31.0,
-    "pcr_total_all_parts": 31.0,
+    "qaas260_rows": 34,
+    "qaas260_bon": 34.0,
+    "dept993_pcrtot": 35.0,
+    "pcr_total_all_parts": 35.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "8.0",
-      "pcrbb": "23.0",
+      "pcrbb": "27.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "31.0"
+      "pcrtot": "35.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1180",
-      "tbrbb": "700",
+      "tbrbb": "842",
       "tbrcc": "0",
       "pcraa": "11601",
-      "pcrbb": "7249",
+      "pcrbb": "8696",
       "pcrcc": "0",
-      "tbrtotal": "1880",
-      "pcrtotal": "18850"
+      "tbrtotal": "2022",
+      "pcrtotal": "20297"
     }
   ],
   "qaas250_rows": [
@@ -561,6 +561,54 @@
       "b02sno": "29E10070C",
       "b02sho": "E10",
       "b02rem": "G10.9",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "2020",
+      "b02itdsc": "KH 235/60 R18 XLLHP723N",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "28E01285B",
+      "b02sho": "E01",
+      "b02rem": "(E) S/T:2725",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "2023",
+      "b02itdsc": "ZT 225/60 R17 04LKL213E",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "30D03123B",
+      "b02sho": "D03",
+      "b02rem": "(E) S/T:2049",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "2024",
+      "b02itdsc": "KH 185/65 R15 04LHS52H7",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "30D10140B",
+      "b02sho": "D10",
+      "b02rem": "(E) S/T:1617",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "2048",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
+      "b02cod": "P09",
+      "a06bna": "BULGE",
+      "b02bon": "1",
+      "b02sno": "30D06137B",
+      "b02sho": "D06",
+      "b02rem": "1.12",
       "deptn": "제조3-2파트(G)"
     }
   ]
