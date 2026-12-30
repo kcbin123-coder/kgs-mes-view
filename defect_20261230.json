@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261230",
-  "generated_at": "2026-12-31 01:05:10",
+  "generated_at": "2026-12-31 02:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 18,
-    "qaas260_rows": 48,
-    "qaas260_bon": 48.0,
-    "dept993_pcrtot": 49.0,
-    "pcr_total_all_parts": 49.0,
+    "qaas260_rows": 50,
+    "qaas260_bon": 50.0,
+    "dept993_pcrtot": 51.0,
+    "pcr_total_all_parts": 51.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "8.0",
       "pcrbb": "32.0",
-      "pcrcc": "9.0",
+      "pcrcc": "11.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "49.0"
+      "pcrtot": "51.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1180",
       "tbrbb": "1136",
-      "tbrcc": "272",
+      "tbrcc": "416",
       "pcraa": "11601",
       "pcrbb": "11524",
-      "pcrcc": "2908",
-      "tbrtotal": "2588",
-      "pcrtotal": "26033"
+      "pcrcc": "4347",
+      "tbrtotal": "2732",
+      "pcrtotal": "27472"
     }
   ],
   "qaas250_rows": [
@@ -433,6 +433,18 @@
     },
     {
       "b02day": "20261230",
+      "b02tim": "0153",
+      "b02itdsc": "KH 205/40 R18 XLLPS723Y",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "29D02008C",
+      "b02sho": "D02",
+      "b02rem": "I/J",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
       "b02tim": "1257",
       "b02itdsc": "TD 205/55 R16 04LDA323H",
       "b02cod": "P05",
@@ -777,6 +789,18 @@
       "b02sno": "30C05003D",
       "b02sho": "C05",
       "b02rem": "N20.8",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "0124",
+      "b02itdsc": "ZT P235/55R18 SLLKH163E",
+      "b02cod": "P01",
+      "a06bna": "RFV",
+      "b02bon": "1",
+      "b02sno": "29E01175C",
+      "b02sho": "E01",
+      "b02rem": "N17.5",
       "deptn": "제조3-2파트(G)"
     }
   ]
