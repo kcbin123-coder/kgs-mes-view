@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30 22:26:28",
+  "generated_at": "2026-12-30 22:36:20",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 8598,
+    "tires": 8600,
     "tests": 2207,
     "flagged": 12,
     "candidates": 23,
@@ -22,8 +22,8 @@
       "machine": "D03",
       "spec": "225/50 R17 XLLTA913W",
       "last_date": "2026-12-30",
-      "median_abs_last2": 4.51,
-      "latest_abs_mean": 2.32,
+      "median_abs_last2": 4.73,
+      "latest_abs_mean": 2.75,
       "alarm": false,
       "tests": [
         {
@@ -128,15 +128,15 @@
           "testnos": [
             "678"
           ],
-          "n": 2,
-          "mean": 0.27,
-          "abs_mean": 2.32,
+          "n": 4,
+          "mean": -1.46,
+          "abs_mean": 2.75,
           "median_abs": 2.32,
-          "max_abs": 2.59,
+          "max_abs": 5.9,
           "count_ge6": 0,
           "count_ge10": 0,
           "count_pos": 1,
-          "count_neg": 1,
+          "count_neg": 3,
           "count_flipped": 0,
           "alarm": false,
           "samples": [
@@ -152,6 +152,20 @@
               "time": "22:15",
               "bulot": "D0330D096",
               "insp": "20261230221544",
+              "flipped": false
+            },
+            {
+              "value": -5.9,
+              "time": "22:30",
+              "bulot": "D0330D099",
+              "insp": "20261230223050",
+              "flipped": false
+            },
+            {
+              "value": -0.48,
+              "time": "22:33",
+              "bulot": "D0330D097",
+              "insp": "20261230223329",
               "flipped": false
             }
           ]
@@ -207,6 +221,16 @@
           "dt": "20261230221544",
           "value": -2.05,
           "flipped": false
+        },
+        {
+          "dt": "20261230223050",
+          "value": -5.9,
+          "flipped": false
+        },
+        {
+          "dt": "20261230223329",
+          "value": -0.48,
+          "flipped": false
         }
       ],
       "test_points": [
@@ -223,7 +247,7 @@
         {
           "date": "2026-12-30",
           "shift": "오후",
-          "abs_mean": 2.32
+          "abs_mean": 2.75
         }
       ],
       "full_series": [],
@@ -233,9 +257,9 @@
       "basis": "구간 기준",
       "solo": false,
       "low_streak": 1,
-      "median_seg_last2": 4.51,
+      "median_seg_last2": 4.73,
       "median_full_last2": null,
-      "latest_seg": 2.32,
+      "latest_seg": 2.75,
       "latest_full": null,
       "form": "",
       "form_basis": "샘플",
@@ -6465,9 +6489,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 320,
-      "bbon": 374.3,
+      "bbon": 379.3,
       "drat": 84.3,
-      "detim": "22:26",
+      "detim": "22:30",
       "dstim": "15:01"
     },
     {
@@ -6619,9 +6643,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 265,
-      "bbon": 194.4,
+      "bbon": 195.4,
       "drat": 89.0,
-      "detim": "22:22",
+      "detim": "22:26",
       "dstim": "15:04"
     },
     {
@@ -6647,9 +6671,9 @@
       "basis": "샘플 본 최신 성형",
       "operating": true,
       "pqty": 410,
-      "bbon": 435.5,
-      "drat": 88.8,
-      "detim": "22:15",
+      "bbon": 437.5,
+      "drat": 85.1,
+      "detim": "22:34",
       "dstim": "15:00"
     },
     {
@@ -6661,9 +6685,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 340,
-      "bbon": 291.4,
+      "bbon": 296.4,
       "drat": 84.0,
-      "detim": "22:26",
+      "detim": "22:35",
       "dstim": "15:01"
     },
     {
@@ -6717,8 +6741,8 @@
       "basis": "샘플 본 최신 성형",
       "operating": true,
       "pqty": 230,
-      "bbon": 255.6,
-      "drat": 81.2,
+      "bbon": 261.0,
+      "drat": 79.1,
       "detim": "21:40",
       "dstim": "15:02"
     },
@@ -6919,7 +6943,7 @@
         "operating": true,
         "pqty": 320,
         "drat": 84.3,
-        "detim": "22:26"
+        "detim": "22:30"
       },
       {
         "machine": "C05",
@@ -7255,7 +7279,7 @@
         "operating": true,
         "pqty": 265,
         "drat": 89.0,
-        "detim": "22:22"
+        "detim": "22:26"
       },
       {
         "machine": "E01",
@@ -7325,7 +7349,7 @@
         "operating": true,
         "pqty": 340,
         "drat": 84.0,
-        "detim": "22:26"
+        "detim": "22:35"
       },
       {
         "machine": "E05",
@@ -7747,7 +7771,7 @@
         "operating": true,
         "pqty": 320,
         "drat": 84.3,
-        "detim": "22:26"
+        "detim": "22:30"
       },
       {
         "machine": "D01",
@@ -7803,13 +7827,13 @@
         "testnos": [
           "678"
         ],
-        "n": 2,
-        "mean": 0.27,
-        "abs_mean": 2.32,
+        "n": 4,
+        "mean": -1.46,
+        "abs_mean": 2.75,
         "count_ge6": 0,
         "count_ge10": 0,
         "count_pos": 1,
-        "count_neg": 1,
+        "count_neg": 3,
         "count_flipped": 0,
         "alarm": false,
         "recent10": [
@@ -7819,6 +7843,14 @@
           },
           {
             "value": -2.05,
+            "flipped": false
+          },
+          {
+            "value": -5.9,
+            "flipped": false
+          },
+          {
+            "value": -0.48,
             "flipped": false
           }
         ],
@@ -7835,6 +7867,20 @@
             "time": "22:15",
             "bulot": "D0330D096",
             "insp": "20261230221544",
+            "flipped": false
+          },
+          {
+            "value": -5.9,
+            "time": "22:30",
+            "bulot": "D0330D099",
+            "insp": "20261230223050",
+            "flipped": false
+          },
+          {
+            "value": -0.48,
+            "time": "22:33",
+            "bulot": "D0330D097",
+            "insp": "20261230223329",
             "flipped": false
           }
         ],
@@ -8042,7 +8088,7 @@
         "operating": true,
         "pqty": 340,
         "drat": 84.0,
-        "detim": "22:26"
+        "detim": "22:35"
       },
       {
         "machine": "E06",
