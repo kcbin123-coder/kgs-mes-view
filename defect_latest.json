@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261230",
-  "generated_at": "2026-12-30 09:05:11",
+  "generated_at": "2026-12-30 10:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 10,
-    "qaas260_bon": 10.0,
-    "dept993_pcrtot": 10.0,
-    "pcr_total_all_parts": 10.0,
+    "qaas260_rows": 11,
+    "qaas260_bon": 11.0,
+    "dept993_pcrtot": 11.0,
+    "pcr_total_all_parts": 11.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "10.0",
+      "pcraa": "11.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "10.0"
+      "pcrtot": "11.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "320",
+      "tbraa": "472",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "2950",
+      "pcraa": "4412",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "320",
-      "pcrtotal": "2950"
+      "tbrtotal": "472",
+      "pcrtotal": "4412"
     }
   ],
   "qaas250_rows": [],
@@ -62,6 +62,18 @@
       "b02sno": "29E05112B",
       "b02sho": "E05",
       "b02rem": "RFID 이물",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "0905",
+      "b02itdsc": "ZT 225/55 R18 04LKL213E",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "29E11125A",
+      "b02sho": "E11",
+      "b02rem": "압,i/j.",
       "deptn": "제조3-2파트(G)"
     },
     {
