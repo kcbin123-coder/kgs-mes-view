@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261230",
-  "generated_at": "2026-12-31 00:05:19",
+  "generated_at": "2026-12-31 01:05:10",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 18,
-    "qaas260_rows": 44,
-    "qaas260_bon": 44.0,
-    "dept993_pcrtot": 45.0,
-    "pcr_total_all_parts": 45.0,
+    "qaas260_rows": 48,
+    "qaas260_bon": 48.0,
+    "dept993_pcrtot": 49.0,
+    "pcr_total_all_parts": 49.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,24 +18,24 @@
       "tbrcc": "0.0",
       "pcraa": "8.0",
       "pcrbb": "32.0",
-      "pcrcc": "5.0",
+      "pcrcc": "9.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "45.0"
+      "pcrtot": "49.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1180",
       "tbrbb": "1136",
-      "tbrcc": "136",
+      "tbrcc": "272",
       "pcraa": "11601",
       "pcrbb": "11524",
-      "pcrcc": "1539",
-      "tbrtotal": "2452",
-      "pcrtotal": "24664"
+      "pcrcc": "2908",
+      "tbrtotal": "2588",
+      "pcrtotal": "26033"
     }
   ],
   "qaas250_rows": [
@@ -409,6 +409,30 @@
     },
     {
       "b02day": "20261230",
+      "b02tim": "0046",
+      "b02itdsc": "KH 235/45 R20 XLLHA323W",
+      "b02cod": "I11",
+      "a06bna": "INNER OVER LAP과다",
+      "b02bon": "1",
+      "b02sno": "30C02018B",
+      "b02sho": "C02",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "0055",
+      "b02itdsc": "KH 185/65 R15 04LHS52H7",
+      "b02cod": "T19",
+      "a06bna": "TREAD OVER LAP과다",
+      "b02bon": "1",
+      "b02sno": "30D10109D",
+      "b02sho": "D10",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
       "b02tim": "1257",
       "b02itdsc": "TD 205/55 R16 04LDA323H",
       "b02cod": "P05",
@@ -729,6 +753,30 @@
       "b02sno": "31C05057A",
       "b02sho": "C05",
       "b02rem": "G12.5",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "0051",
+      "b02itdsc": "AR 225/50 R17 04LKH173E",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "29E10049C",
+      "b02sho": "E10",
+      "b02rem": "G 11.6",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "0045",
+      "b02itdsc": "KH 255/35 R19 XLLPS723X",
+      "b02cod": "P01",
+      "a06bna": "RFV",
+      "b02bon": "1",
+      "b02sno": "30C05003D",
+      "b02sho": "C05",
+      "b02rem": "N20.8",
       "deptn": "제조3-2파트(G)"
     }
   ]
