@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261230",
-  "generated_at": "2026-12-30 10:05:08",
+  "generated_at": "2026-12-30 11:05:12",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 11,
-    "qaas260_bon": 11.0,
-    "dept993_pcrtot": 11.0,
-    "pcr_total_all_parts": 11.0,
+    "qaas260_rows": 16,
+    "qaas260_bon": 16.0,
+    "dept993_pcrtot": 16.0,
+    "pcr_total_all_parts": 16.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "11.0",
+      "pcraa": "16.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "11.0"
+      "pcrtot": "16.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "472",
+      "tbraa": "614",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "4412",
+      "pcraa": "5856",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "472",
-      "pcrtotal": "4412"
+      "tbrtotal": "614",
+      "pcrtotal": "5856"
     }
   ],
   "qaas250_rows": [],
@@ -74,6 +74,30 @@
       "b02sno": "29E11125A",
       "b02sho": "E11",
       "b02rem": "압,i/j.",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "1009",
+      "b02itdsc": "KH 225/60 R15 04LHS513W",
+      "b02cod": "S25",
+      "a06bna": "Wing Strip끝부분갈라짐성형",
+      "b02bon": "1",
+      "b02sno": "29D10146A",
+      "b02sho": "D10",
+      "b02rem": "압．",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "1001",
+      "b02itdsc": "KH 215/50 R19 XLLHA323V",
+      "b02cod": "C16",
+      "a06bna": "CAPPLY(PLY JOINT)겹침",
+      "b02bon": "1",
+      "b02sno": "30C05034B",
+      "b02sho": "C05",
+      "b02rem": "이탈, S/D",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -170,6 +194,42 @@
       "b02sno": "05D07190A",
       "b02sho": "D07",
       "b02rem": "G/R 12.2",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "1023",
+      "b02itdsc": "KH 235/55 R17 XLLPS723Y",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "22D03078C",
+      "b02sho": "D03",
+      "b02rem": "G 12.5",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "1018",
+      "b02itdsc": "KH 255/45 R20 XLLHP71HV",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "19C02043A",
+      "b02sho": "C02",
+      "b02rem": "G-14.6",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "1024",
+      "b02itdsc": "KH 205/55 R19 XLLHS523V",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "20C05191D",
+      "b02sho": "C05",
+      "b02rem": "G 13.9",
       "deptn": "제조3-2파트(G)"
     }
   ]
