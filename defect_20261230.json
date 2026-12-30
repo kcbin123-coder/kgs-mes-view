@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261230",
-  "generated_at": "2026-12-30 21:05:15",
+  "generated_at": "2026-12-30 22:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 18,
-    "qaas260_rows": 34,
-    "qaas260_bon": 34.0,
-    "dept993_pcrtot": 35.0,
-    "pcr_total_all_parts": 35.0,
+    "qaas260_rows": 39,
+    "qaas260_bon": 39.0,
+    "dept993_pcrtot": 40.0,
+    "pcr_total_all_parts": 40.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "8.0",
-      "pcrbb": "27.0",
+      "pcrbb": "32.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "35.0"
+      "pcrtot": "40.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1180",
-      "tbrbb": "842",
+      "tbrbb": "1010",
       "tbrcc": "0",
       "pcraa": "11601",
-      "pcrbb": "8696",
+      "pcrbb": "10182",
       "pcrcc": "0",
-      "tbrtotal": "2022",
-      "pcrtotal": "20297"
+      "tbrtotal": "2190",
+      "pcrtotal": "21783"
     }
   ],
   "qaas250_rows": [
@@ -344,6 +344,66 @@
       "b02bon": "1",
       "b02sno": "29E08034D",
       "b02sho": "E08",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "2100",
+      "b02itdsc": "KH 225/60 R16 04LHS52VV",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "15E06025D",
+      "b02sho": "E06",
+      "b02rem": "I/J 압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "2103",
+      "b02itdsc": "ZT P235/60R18 SLLKL213E",
+      "b02cod": "I02",
+      "a06bna": "INNER JOINT OPEN",
+      "b02bon": "1",
+      "b02sno": "30E01081D",
+      "b02sho": "E01",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "2108",
+      "b02itdsc": "ZT P235/60R18 SLLKL213E",
+      "b02cod": "I02",
+      "a06bna": "INNER JOINT OPEN",
+      "b02bon": "1",
+      "b02sno": "30E01079D",
+      "b02sho": "E01",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "2136",
+      "b02itdsc": "KH 215/65 R16 XLLHA32AT",
+      "b02cod": "T13",
+      "a06bna": "BELT OVER LAP과다",
+      "b02bon": "1",
+      "b02sno": "30D06231B",
+      "b02sho": "D06",
+      "b02rem": "1BELT",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "2145",
+      "b02itdsc": "KH 225/50 R17 XLLPS723Y",
+      "b02cod": "C06",
+      "a06bna": "PLY JOINT OPEN(성형）",
+      "b02bon": "1",
+      "b02sno": "29E04150A",
+      "b02sho": "E04",
       "b02rem": "",
       "deptn": "제조3-2파트(G)"
     },
