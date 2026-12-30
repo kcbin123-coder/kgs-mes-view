@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261230",
-  "generated_at": "2026-12-30 13:05:10",
+  "generated_at": "2026-12-30 14:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 24,
-    "qaas260_bon": 24.0,
-    "dept993_pcrtot": 24.0,
-    "pcr_total_all_parts": 24.0,
+    "qaas260_rows": 25,
+    "qaas260_bon": 25.0,
+    "dept993_pcrtot": 25.0,
+    "pcr_total_all_parts": 25.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "24.0",
+      "pcraa": "25.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "24.0"
+      "pcrtot": "25.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "878",
+      "tbraa": "1034",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "8786",
+      "pcraa": "10247",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "878",
-      "pcrtotal": "8786"
+      "tbrtotal": "1034",
+      "pcrtotal": "10247"
     }
   ],
   "qaas250_rows": [],
@@ -326,6 +326,18 @@
       "b02sno": "29E08131A",
       "b02sho": "E08",
       "b02rem": "-26.4",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261230",
+      "b02tim": "1319",
+      "b02itdsc": "TD 235/50 R20 XLLDA323V",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "29C02067B",
+      "b02sho": "C02",
+      "b02rem": "(E) S/T 2498",
       "deptn": "제조3-2파트(G)"
     }
   ]
