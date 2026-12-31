@@ -1,10 +1,10 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31 23:36:24",
+  "generated_at": "2026-12-31 23:56:36",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 8716,
-    "tests": 2233,
+    "tires": 8718,
+    "tests": 2234,
     "flagged": 9,
     "candidates": 26,
     "alarms_today": 1,
@@ -4813,7 +4813,7 @@
       "operating": false,
       "pqty": 0,
       "bbon": 0,
-      "drat": 92.7,
+      "drat": 88.5,
       "detim": "",
       "dstim": ""
     },
@@ -5134,12 +5134,12 @@
         "testnos": [
           "718"
         ],
-        "n": 2,
-        "mean": 1.58,
-        "abs_mean": 2.89,
+        "n": 3,
+        "mean": 2.3,
+        "abs_mean": 3.17,
         "count_ge6": 0,
         "count_ge10": 0,
-        "count_pos": 1,
+        "count_pos": 2,
         "count_neg": 1,
         "count_flipped": 0,
         "alarm": false,
@@ -5150,6 +5150,10 @@
           },
           {
             "value": 4.47,
+            "flipped": false
+          },
+          {
+            "value": 3.74,
             "flipped": false
           }
         ],
@@ -5166,6 +5170,13 @@
             "time": "10:59",
             "bulot": "C0231B086",
             "insp": "20261231105947",
+            "flipped": false
+          },
+          {
+            "value": 3.74,
+            "time": "23:37",
+            "bulot": "C0231B080",
+            "insp": "20261231233735",
             "flipped": false
           }
         ],
@@ -5949,7 +5960,7 @@
         "current_spec": "255/35 R19 XLLPS723X",
         "operating": false,
         "pqty": 0,
-        "drat": 92.7,
+        "drat": 88.5,
         "detim": ""
       },
       {
@@ -6317,6 +6328,43 @@
         ],
         "current_status": "현재 규격·미가동",
         "current_spec": "205/60 R16 04LTA31A3",
+        "operating": false,
+        "pqty": 0,
+        "drat": 100.0,
+        "detim": ""
+      },
+      {
+        "machine": "E04",
+        "spec": "225/50 R17 XLLTA913W",
+        "testnos": [
+          "678"
+        ],
+        "n": 1,
+        "mean": 0.97,
+        "abs_mean": 0.97,
+        "count_ge6": 0,
+        "count_ge10": 0,
+        "count_pos": 1,
+        "count_neg": 0,
+        "count_flipped": 0,
+        "alarm": false,
+        "recent10": [
+          {
+            "value": 0.97,
+            "flipped": false
+          }
+        ],
+        "samples": [
+          {
+            "value": 0.97,
+            "time": "23:39",
+            "bulot": "E0431D193",
+            "insp": "20261231233936",
+            "flipped": false
+          }
+        ],
+        "current_status": "이전 규격",
+        "current_spec": "225/50 R17 XLLPS723Y",
         "operating": false,
         "pqty": 0,
         "drat": 100.0,
