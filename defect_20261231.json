@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261231",
-  "generated_at": "2026-12-31 16:05:06",
+  "generated_at": "2026-12-31 17:05:07",
   "summary": {
     "qaas560_rows": 1,
-    "qaas250_rows": 0,
-    "qaas260_rows": 24,
-    "qaas260_bon": 24.0,
-    "dept993_pcrtot": 26.0,
-    "pcr_total_all_parts": 26.0,
+    "qaas250_rows": 6,
+    "qaas260_rows": 23,
+    "qaas260_bon": 23.0,
+    "dept993_pcrtot": 23.0,
+    "pcr_total_all_parts": 23.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,29 +16,84 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "23.0",
-      "pcrbb": "3.0",
+      "pcraa": "17.0",
+      "pcrbb": "6.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "26.0"
+      "pcrtot": "23.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1103",
-      "tbrbb": "140",
+      "tbrbb": "264",
       "tbrcc": "0",
       "pcraa": "11339",
-      "pcrbb": "1499",
+      "pcrbb": "2939",
       "pcrcc": "0",
-      "tbrtotal": "1243",
-      "pcrtotal": "12838"
+      "tbrtotal": "1367",
+      "pcrtotal": "14278"
     }
   ],
-  "qaas250_rows": [],
+  "qaas250_rows": [
+    {
+      "b02rem": "RFID 이물. 반",
+      "itdsc": "KH 225/50 R17 XLLPS723Y",
+      "itbcd": "6391",
+      "itchk": "",
+      "bfrcod": "E26",
+      "bfrsno": "30D03074A",
+      "b02day": "20261231"
+    },
+    {
+      "b02rem": "RFID 이물 ,S/D",
+      "itdsc": "KH 225/50 R17 XLLPS723Y",
+      "itbcd": "6391",
+      "itchk": "",
+      "bfrcod": "E26",
+      "bfrsno": "XXD03XXXX",
+      "b02day": "20261231"
+    },
+    {
+      "b02rem": "RFID 이물",
+      "itdsc": "KH 225/50 R17 XLLPS723Y",
+      "itbcd": "6391",
+      "itchk": "",
+      "bfrcod": "E26",
+      "bfrsno": "30D03095A",
+      "b02day": "20261231"
+    },
+    {
+      "b02rem": "RFID 이물,하.",
+      "itdsc": "KH 225/50 R17 XLLPS723Y",
+      "itbcd": "6391",
+      "itchk": "",
+      "bfrcod": "E26",
+      "bfrsno": "31D03017B",
+      "b02day": "20261231"
+    },
+    {
+      "b02rem": "N 22.7",
+      "itdsc": "ZT 245/45 R18 XLLKU273E",
+      "itbcd": "5909",
+      "itchk": "",
+      "bfrcod": "P01",
+      "bfrsno": "30D11158B",
+      "b02day": "20261231"
+    },
+    {
+      "b02rem": "N 16.3",
+      "itdsc": "ZT 245/45 R18 XLLKU273E",
+      "itbcd": "5909",
+      "itchk": "",
+      "bfrcod": "P01",
+      "bfrsno": "29D11081A",
+      "b02day": "20261231"
+    }
+  ],
   "qaas260_rows": [
     {
       "b02day": "20261231",
@@ -50,30 +105,6 @@
       "b02sno": "30E11041A",
       "b02sho": "E11",
       "b02rem": "WIRE사 이탈성형",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261231",
-      "b02tim": "0724",
-      "b02itdsc": "KH 225/50 R17 XLLPS723Y",
-      "b02cod": "E26",
-      "a06bna": "성형공정기타",
-      "b02bon": "1",
-      "b02sno": "30D03074A",
-      "b02sho": "D03",
-      "b02rem": "RFID 이물. 반",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261231",
-      "b02tim": "0756",
-      "b02itdsc": "KH 225/50 R17 XLLPS723Y",
-      "b02cod": "E26",
-      "a06bna": "성형공정기타",
-      "b02bon": "1",
-      "b02sno": "30D03095A",
-      "b02sho": "D03",
-      "b02rem": "RFID 이물",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -134,18 +165,6 @@
       "b02sno": "10E09041A",
       "b02sho": "E09",
       "b02rem": "",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261231",
-      "b02tim": "1116",
-      "b02itdsc": "KH 225/50 R17 XLLPS723Y",
-      "b02cod": "E26",
-      "a06bna": "성형공정기타",
-      "b02bon": "1",
-      "b02sno": "31D03017B",
-      "b02sho": "D03",
-      "b02rem": "RFID 이물,하.",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -258,30 +277,6 @@
     },
     {
       "b02day": "20261231",
-      "b02tim": "0917",
-      "b02itdsc": "ZT 245/45 R18 XLLKU273E",
-      "b02cod": "P01",
-      "a06bna": "RFV",
-      "b02bon": "1",
-      "b02sno": "30D11158B",
-      "b02sho": "D11",
-      "b02rem": "N 22.7",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261231",
-      "b02tim": "0926",
-      "b02itdsc": "ZT 245/45 R18 XLLKU273E",
-      "b02cod": "P01",
-      "a06bna": "RFV",
-      "b02bon": "1",
-      "b02sno": "29D11081A",
-      "b02sho": "D11",
-      "b02rem": "N 16.3",
-      "deptn": "제조3-2파트(G)"
-    },
-    {
-      "b02day": "20261231",
       "b02tim": "1026",
       "b02itdsc": "KH 215/50 R18 XLLHA327J",
       "b02cod": "P01",
@@ -326,6 +321,54 @@
       "b02sno": "29D11007C",
       "b02sho": "D11",
       "b02rem": "G 18.0",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "1624",
+      "b02itdsc": "KH 255/45 R20 XLLHP71HV",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "31C02218B",
+      "b02sho": "C02",
+      "b02rem": "-34.3",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "1625",
+      "b02itdsc": "AR 245/40 R18 XLLKU393E",
+      "b02cod": "P03",
+      "a06bna": "LFV",
+      "b02bon": "1",
+      "b02sno": "30D11019A",
+      "b02sho": "D11",
+      "b02rem": "23.1",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "1704",
+      "b02itdsc": "KH 245/45 R19 XLLWP723V",
+      "b02cod": "P01",
+      "a06bna": "RFV",
+      "b02bon": "1",
+      "b02sno": "29C04030C",
+      "b02sho": "C04",
+      "b02rem": "G 15.7",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "1705",
+      "b02itdsc": "KH 235/55 R19 04LPS713L",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "11C05062B",
+      "b02sho": "C05",
+      "b02rem": "G -13.7",
       "deptn": "제조3-2파트(G)"
     }
   ]
