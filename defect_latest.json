@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261231",
-  "generated_at": "2026-12-31 11:05:08",
+  "generated_at": "2026-12-31 12:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 13,
-    "qaas260_bon": 13.0,
-    "dept993_pcrtot": 14.0,
-    "pcr_total_all_parts": 14.0,
+    "qaas260_rows": 17,
+    "qaas260_bon": 17.0,
+    "dept993_pcrtot": 18.0,
+    "pcr_total_all_parts": 18.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "14.0",
+      "pcraa": "18.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "14.0"
+      "pcrtot": "18.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "542",
+      "tbraa": "678",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "5658",
+      "pcraa": "7110",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "542",
-      "pcrtotal": "5658"
+      "tbrtotal": "678",
+      "pcrtotal": "7110"
     }
   ],
   "qaas250_rows": [],
@@ -138,6 +138,42 @@
     },
     {
       "b02day": "20261231",
+      "b02tim": "1116",
+      "b02itdsc": "KH 225/50 R17 XLLPS723Y",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "31D03017B",
+      "b02sho": "D03",
+      "b02rem": "RFID 이물,하.",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "1119",
+      "b02itdsc": "KH 225/50 R17 XLLPS723Y",
+      "b02cod": "E26",
+      "a06bna": "성형공정기타",
+      "b02bon": "1",
+      "b02sno": "31D03008B",
+      "b02sho": "D03",
+      "b02rem": "RFID 이물,하.",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "1122",
+      "b02itdsc": "KH 225/45 R17 04LPS723Y",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "31D01038B",
+      "b02sho": "D01",
+      "b02rem": "I/J,여러개.",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
       "b02tim": "0725",
       "b02itdsc": "KH 205/65 R16 04LTA31H6",
       "b02cod": "P08",
@@ -194,6 +230,18 @@
       "b02sno": "23D11154B",
       "b02sho": "D11",
       "b02rem": "N 16.2",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "1117",
+      "b02itdsc": "ZT 225/65 R17 04LKL213E",
+      "b02cod": "P02",
+      "a06bna": "R*H",
+      "b02bon": "1",
+      "b02sno": "29D03151A",
+      "b02sho": "D03",
+      "b02rem": "N 11.5",
       "deptn": "제조3-2파트(G)"
     }
   ]
