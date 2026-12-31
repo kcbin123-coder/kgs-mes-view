@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261231",
-  "generated_at": "2026-12-31 10:05:09",
+  "generated_at": "2026-12-31 11:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 10,
-    "qaas260_bon": 10.0,
-    "dept993_pcrtot": 11.0,
-    "pcr_total_all_parts": 11.0,
+    "qaas260_rows": 13,
+    "qaas260_bon": 13.0,
+    "dept993_pcrtot": 14.0,
+    "pcr_total_all_parts": 14.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "11.0",
+      "pcraa": "14.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "11.0"
+      "pcrtot": "14.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "404",
+      "tbraa": "542",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "4226",
+      "pcraa": "5658",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "404",
-      "pcrtotal": "4226"
+      "tbrtotal": "542",
+      "pcrtotal": "5658"
     }
   ],
   "qaas250_rows": [],
@@ -102,13 +102,37 @@
     },
     {
       "b02day": "20261231",
-      "b02tim": "0949",
-      "b02itdsc": "KH 245/45 R20 XLLPS713L",
+      "b02tim": "0955",
+      "b02itdsc": "KH 255/45 R18 XLLWP523M",
       "b02cod": "I07",
       "a06bna": "INNER AIR",
       "b02bon": "1",
-      "b02sno": "30C02109D",
-      "b02sho": "C02",
+      "b02sno": "06E11074A",
+      "b02sho": "E11",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "1032",
+      "b02itdsc": "KH 215/60 R16 XLLWP523M",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "14D06164D",
+      "b02sho": "D06",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "1058",
+      "b02itdsc": "KH 215/55 R18 XLLPS71EE",
+      "b02cod": "S01",
+      "a06bna": "SIDE AIR",
+      "b02bon": "1",
+      "b02sno": "10E09041A",
+      "b02sho": "E09",
       "b02rem": "",
       "deptn": "제조3-2파트(G)"
     },
@@ -158,6 +182,18 @@
       "b02sno": "29D11081A",
       "b02sho": "D11",
       "b02rem": "N 16.3",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "1026",
+      "b02itdsc": "KH 215/50 R18 XLLHA327J",
+      "b02cod": "P01",
+      "a06bna": "RFV",
+      "b02bon": "1",
+      "b02sno": "23D11154B",
+      "b02sho": "D11",
+      "b02rem": "N 16.2",
       "deptn": "제조3-2파트(G)"
     }
   ]
