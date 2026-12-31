@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261231",
-  "generated_at": "2026-12-31 12:05:08",
+  "generated_at": "2026-12-31 13:05:12",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 17,
-    "qaas260_bon": 17.0,
-    "dept993_pcrtot": 18.0,
-    "pcr_total_all_parts": 18.0,
+    "qaas260_rows": 21,
+    "qaas260_bon": 21.0,
+    "dept993_pcrtot": 22.0,
+    "pcr_total_all_parts": 22.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -16,26 +16,26 @@
       "tbraa": "0.0",
       "tbrbb": "0.0",
       "tbrcc": "0.0",
-      "pcraa": "18.0",
+      "pcraa": "22.0",
       "pcrbb": "0.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "18.0"
+      "pcrtot": "22.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "678",
+      "tbraa": "838",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "7110",
+      "pcraa": "8564",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "678",
-      "pcrtotal": "7110"
+      "tbrtotal": "838",
+      "pcrtotal": "8564"
     }
   ],
   "qaas250_rows": [],
@@ -174,6 +174,42 @@
     },
     {
       "b02day": "20261231",
+      "b02tim": "1220",
+      "b02itdsc": "KH 235/35 R20 XLLHA323W",
+      "b02cod": "C17",
+      "a06bna": "TURN UP AIR",
+      "b02bon": "1",
+      "b02sno": "29C02010C",
+      "b02sho": "C02",
+      "b02rem": "압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "1222",
+      "b02itdsc": "ZT 225/60 R17 04LKL213E",
+      "b02cod": "T15",
+      "a06bna": "TREAD OFF CENTER",
+      "b02bon": "1",
+      "b02sno": "31E04037B",
+      "b02sho": "E04",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "1246",
+      "b02itdsc": "KH 235/50 R19 XLLPS723L",
+      "b02cod": "S09",
+      "a06bna": "SIDE JOINT (OPEN/CRACK)",
+      "b02bon": "1",
+      "b02sno": "29C05142C",
+      "b02sho": "C05",
+      "b02rem": "open, 반",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
       "b02tim": "0725",
       "b02itdsc": "KH 205/65 R16 04LTA31H6",
       "b02cod": "P08",
@@ -242,6 +278,18 @@
       "b02sno": "29D03151A",
       "b02sho": "D03",
       "b02rem": "N 11.5",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "1245",
+      "b02itdsc": "ZT 245/45 R18 XLLKU273E",
+      "b02cod": "P02",
+      "a06bna": "R*H",
+      "b02bon": "1",
+      "b02sno": "30D11009D",
+      "b02sho": "D11",
+      "b02rem": "N 12.0",
       "deptn": "제조3-2파트(G)"
     }
   ]
