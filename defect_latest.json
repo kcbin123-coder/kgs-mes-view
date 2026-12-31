@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261231",
-  "generated_at": "2027-01-01 00:05:07",
+  "generated_at": "2027-01-01 01:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 6,
-    "qaas260_rows": 42,
-    "qaas260_bon": 42.0,
-    "dept993_pcrtot": 42.0,
-    "pcr_total_all_parts": 42.0,
+    "qaas260_rows": 43,
+    "qaas260_bon": 43.0,
+    "dept993_pcrtot": 43.0,
+    "pcr_total_all_parts": 43.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,12 +18,12 @@
       "tbrcc": "0.0",
       "pcraa": "17.0",
       "pcrbb": "23.0",
-      "pcrcc": "2.0",
+      "pcrcc": "3.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "42.0"
+      "pcrtot": "43.0"
     }
   ],
   "qaas560_dsOutput1": [
@@ -597,6 +597,18 @@
       "b02sno": "31E04052D",
       "b02sho": "E04",
       "b02rem": "G 16.0",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "0018",
+      "b02itdsc": "KH 185/65 R15 04LHS52H7",
+      "b02cod": "P08",
+      "a06bna": "LRO",
+      "b02bon": "1",
+      "b02sno": "30D10101D",
+      "b02sho": "D10",
+      "b02rem": "1.56",
       "deptn": "제조3-2파트(G)"
     }
   ]
