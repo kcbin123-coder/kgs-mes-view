@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261231",
-  "generated_at": "2026-12-31 21:05:07",
+  "generated_at": "2026-12-31 22:05:09",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 6,
-    "qaas260_rows": 31,
-    "qaas260_bon": 31.0,
-    "dept993_pcrtot": 31.0,
-    "pcr_total_all_parts": 31.0,
+    "qaas260_rows": 35,
+    "qaas260_bon": 35.0,
+    "dept993_pcrtot": 35.0,
+    "pcr_total_all_parts": 35.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "17.0",
-      "pcrbb": "14.0",
+      "pcrbb": "18.0",
       "pcrcc": "0.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "31.0"
+      "pcrtot": "35.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "1103",
-      "tbrbb": "855",
+      "tbrbb": "865",
       "tbrcc": "0",
       "pcraa": "11339",
-      "pcrbb": "9086",
+      "pcrbb": "10587",
       "pcrcc": "0",
-      "tbrtotal": "1958",
-      "pcrtotal": "20425"
+      "tbrtotal": "1968",
+      "pcrtotal": "21926"
     }
   ],
   "qaas250_rows": [
@@ -253,6 +253,30 @@
     },
     {
       "b02day": "20261231",
+      "b02tim": "2110",
+      "b02itdsc": "KH 225/45 R17 04LPS723Y",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "31D01176B",
+      "b02sho": "D01",
+      "b02rem": "I/J,CENTER",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "2144",
+      "b02itdsc": "ZT 225/60 R17 04LKL213E",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "31E04125D",
+      "b02sho": "E04",
+      "b02rem": "I/J 압",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
       "b02tim": "0725",
       "b02itdsc": "KH 205/65 R16 04LTA31H6",
       "b02cod": "P08",
@@ -465,6 +489,30 @@
       "b02sno": "31E10032D",
       "b02sho": "E10",
       "b02rem": "1.60",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "2125",
+      "b02itdsc": "KH 185/65 R15 04LES31VH",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "30D09065B",
+      "b02sho": "D09",
+      "b02rem": "15.8",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "2131",
+      "b02itdsc": "ZT 225/60 R17 04LKL213E",
+      "b02cod": "P05",
+      "a06bna": "CON",
+      "b02bon": "1",
+      "b02sno": "31E04052D",
+      "b02sho": "E04",
+      "b02rem": "G 16.0",
       "deptn": "제조3-2파트(G)"
     }
   ]
