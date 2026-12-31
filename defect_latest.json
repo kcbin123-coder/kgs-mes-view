@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20261231",
-  "generated_at": "2026-12-31 23:05:06",
+  "generated_at": "2027-01-01 00:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 6,
-    "qaas260_rows": 40,
-    "qaas260_bon": 40.0,
-    "dept993_pcrtot": 40.0,
-    "pcr_total_all_parts": 40.0,
+    "qaas260_rows": 42,
+    "qaas260_bon": 42.0,
+    "dept993_pcrtot": 42.0,
+    "pcr_total_all_parts": 42.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -18,12 +18,12 @@
       "tbrcc": "0.0",
       "pcraa": "17.0",
       "pcrbb": "23.0",
-      "pcrcc": "0.0",
+      "pcrcc": "2.0",
       "pl07": "25",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "40.0"
+      "pcrtot": "42.0"
     }
   ],
   "qaas560_dsOutput1": [
@@ -33,9 +33,9 @@
       "tbrcc": "0",
       "pcraa": "11339",
       "pcrbb": "12007",
-      "pcrcc": "144",
+      "pcrcc": "332",
       "tbrtotal": "1968",
-      "pcrtotal": "23490"
+      "pcrtotal": "23678"
     }
   ],
   "qaas250_rows": [
@@ -253,14 +253,14 @@
     },
     {
       "b02day": "20261231",
-      "b02tim": "2110",
+      "b02tim": "2325",
       "b02itdsc": "KH 225/45 R17 04LPS723Y",
       "b02cod": "I07",
       "a06bna": "INNER AIR",
       "b02bon": "1",
       "b02sno": "31D01176B",
       "b02sho": "D01",
-      "b02rem": "I/J,CENTER",
+      "b02rem": "I/J,압，CENTER",
       "deptn": "제조3-2파트(G)"
     },
     {
@@ -333,6 +333,30 @@
       "b02sno": "31D12080D",
       "b02sho": "D12",
       "b02rem": "RFID 이물 T/D",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "2341",
+      "b02itdsc": "KH 255/45 R20 XLLHP71HV",
+      "b02cod": "T15",
+      "a06bna": "TREAD OFF CENTER",
+      "b02bon": "1",
+      "b02sno": "31C02199D",
+      "b02sho": "C02",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20261231",
+      "b02tim": "2353",
+      "b02itdsc": "KH 235/35 R19 XLLHA323Y",
+      "b02cod": "C11",
+      "a06bna": "WIRE/CORD사　이탈（성형）",
+      "b02bon": "1",
+      "b02sno": "31C05189D",
+      "b02sho": "C05",
+      "b02rem": "WIRE사 이탈성형",
       "deptn": "제조3-2파트(G)"
     },
     {
