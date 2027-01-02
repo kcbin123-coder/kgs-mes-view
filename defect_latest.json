@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20270102",
-  "generated_at": "2027-01-02 17:05:08",
+  "generated_at": "2027-01-02 18:05:10",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 12,
-    "qaas260_bon": 12.0,
-    "dept993_pcrtot": 12.0,
-    "pcr_total_all_parts": 12.0,
+    "qaas260_rows": 15,
+    "qaas260_bon": 15.0,
+    "dept993_pcrtot": 15.0,
+    "pcr_total_all_parts": 15.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "7.0",
-      "pcrbb": "5.0",
+      "pcrbb": "8.0",
       "pcrcc": "0.0",
       "pl07": "0",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "12.0"
+      "pcrtot": "15.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "985",
-      "tbrbb": "254",
+      "tbrbb": "390",
       "tbrcc": "0",
       "pcraa": "10763",
-      "pcrbb": "2781",
+      "pcrbb": "4137",
       "pcrcc": "0",
-      "tbrtotal": "1239",
-      "pcrtotal": "13544"
+      "tbrtotal": "1375",
+      "pcrtotal": "14900"
     }
   ],
   "qaas250_rows": [],
@@ -138,6 +138,18 @@
     },
     {
       "b02day": "20270102",
+      "b02tim": "1738",
+      "b02itdsc": "KH 245/40 R19 XLLTA517M",
+      "b02cod": "S02",
+      "a06bna": "SHOULDER AIR",
+      "b02bon": "1",
+      "b02sno": "02C05233C",
+      "b02sho": "C05",
+      "b02rem": "반",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20270102",
       "b02tim": "1049",
       "b02itdsc": "KH 215/55 R17 04LTA31H3",
       "b02cod": "P05",
@@ -182,6 +194,30 @@
       "b02sno": "31D11139D",
       "b02sho": "D11",
       "b02rem": "G 16.0",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20270102",
+      "b02tim": "1727",
+      "b02itdsc": "KH 225/50 R17 XLLPS723Y",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "02E04022C",
+      "b02sho": "E04",
+      "b02rem": "(E) S/T:2190",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20270102",
+      "b02tim": "1728",
+      "b02itdsc": "KH 185/65 R15 04LHS52H7",
+      "b02cod": "P06",
+      "a06bna": "BALANCE",
+      "b02bon": "1",
+      "b02sno": "30D10008D",
+      "b02sho": "D10",
+      "b02rem": "(E) S/T:1367",
       "deptn": "제조3-2파트(G)"
     }
   ]
