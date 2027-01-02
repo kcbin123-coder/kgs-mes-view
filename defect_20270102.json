@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20270102",
-  "generated_at": "2027-01-02 16:05:07",
+  "generated_at": "2027-01-02 17:05:08",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 9,
-    "qaas260_bon": 9.0,
-    "dept993_pcrtot": 9.0,
-    "pcr_total_all_parts": 9.0,
+    "qaas260_rows": 12,
+    "qaas260_bon": 12.0,
+    "dept993_pcrtot": 12.0,
+    "pcr_total_all_parts": 12.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "7.0",
-      "pcrbb": "2.0",
+      "pcrbb": "5.0",
       "pcrcc": "0.0",
       "pl07": "0",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "9.0"
+      "pcrtot": "12.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "985",
-      "tbrbb": "142",
+      "tbrbb": "254",
       "tbrcc": "0",
       "pcraa": "10763",
-      "pcrbb": "1456",
+      "pcrbb": "2781",
       "pcrcc": "0",
-      "tbrtotal": "1127",
-      "pcrtotal": "12219"
+      "tbrtotal": "1239",
+      "pcrtotal": "13544"
     }
   ],
   "qaas250_rows": [],
@@ -126,6 +126,18 @@
     },
     {
       "b02day": "20270102",
+      "b02tim": "1627",
+      "b02itdsc": "KH 215/60 R16 04LWP52VH",
+      "b02cod": "I07",
+      "a06bna": "INNER AIR",
+      "b02bon": "1",
+      "b02sno": "31D08140D",
+      "b02sho": "D08",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20270102",
       "b02tim": "1049",
       "b02itdsc": "KH 215/55 R17 04LTA31H3",
       "b02cod": "P05",
@@ -146,6 +158,30 @@
       "b02sno": "31D02079B",
       "b02sho": "D02",
       "b02rem": "-11.3",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20270102",
+      "b02tim": "1624",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "P03",
+      "a06bna": "LFV",
+      "b02bon": "1",
+      "b02sno": "31D12168D",
+      "b02sho": "D12",
+      "b02rem": "23.6",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20270102",
+      "b02tim": "1651",
+      "b02itdsc": "ZT 245/45 R18 XLLKU273E",
+      "b02cod": "P01",
+      "a06bna": "RFV",
+      "b02bon": "1",
+      "b02sno": "31D11139D",
+      "b02sho": "D11",
+      "b02rem": "G 16.0",
       "deptn": "제조3-2파트(G)"
     }
   ]
