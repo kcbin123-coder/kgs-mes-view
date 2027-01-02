@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20270102",
-  "generated_at": "2027-01-02 15:05:13",
+  "generated_at": "2027-01-02 16:05:07",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 7,
-    "qaas260_bon": 7.0,
-    "dept993_pcrtot": 7.0,
-    "pcr_total_all_parts": 7.0,
+    "qaas260_rows": 9,
+    "qaas260_bon": 9.0,
+    "dept993_pcrtot": 9.0,
+    "pcr_total_all_parts": 9.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "7.0",
-      "pcrbb": "0.0",
+      "pcrbb": "2.0",
       "pcrcc": "0.0",
       "pl07": "0",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "7.0"
+      "pcrtot": "9.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "985",
-      "tbrbb": "16",
+      "tbrbb": "142",
       "tbrcc": "0",
-      "pcraa": "10481",
-      "pcrbb": "120",
+      "pcraa": "10763",
+      "pcrbb": "1456",
       "pcrcc": "0",
-      "tbrtotal": "1001",
-      "pcrtotal": "10601"
+      "tbrtotal": "1127",
+      "pcrtotal": "12219"
     }
   ],
   "qaas250_rows": [],
@@ -98,6 +98,30 @@
       "b02sno": "31C05106D",
       "b02sho": "C05",
       "b02rem": "반",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20270102",
+      "b02tim": "1500",
+      "b02itdsc": "KH 225/50 R17 XLLHA323M",
+      "b02cod": "C06",
+      "a06bna": "PLY JOINT OPEN(성형）",
+      "b02bon": "1",
+      "b02sno": "02E09148C",
+      "b02sho": "E09",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20270102",
+      "b02tim": "1524",
+      "b02itdsc": "KH 215/55 R17 XLLHS524E",
+      "b02cod": "C07",
+      "a06bna": "TURN UP불량(CORD FOLDING)",
+      "b02bon": "1",
+      "b02sno": "02D03098C",
+      "b02sho": "D03",
+      "b02rem": "",
       "deptn": "제조3-2파트(G)"
     },
     {
