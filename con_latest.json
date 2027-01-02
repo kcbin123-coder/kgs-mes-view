@@ -1,9 +1,9 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 14:26:12",
+  "generated_at": "2027-01-02 14:36:10",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 8753,
+    "tires": 8754,
     "tests": 2244,
     "flagged": 8,
     "candidates": 20,
@@ -4490,9 +4490,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 310,
-      "bbon": 368.2,
-      "drat": 85.2,
-      "detim": "14:16",
+      "bbon": 371.2,
+      "drat": 82.5,
+      "detim": "14:31",
       "dstim": "07:08"
     },
     {
@@ -4504,9 +4504,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 350,
-      "bbon": 389.2,
+      "bbon": 396.2,
       "drat": 91.0,
-      "detim": "14:26",
+      "detim": "14:32",
       "dstim": "07:03"
     },
     {
@@ -4518,9 +4518,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 320,
-      "bbon": 388.0,
+      "bbon": 394.0,
       "drat": 65.3,
-      "detim": "14:26",
+      "detim": "14:31",
       "dstim": "08:37"
     },
     {
@@ -4532,9 +4532,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 320,
-      "bbon": 350.7,
+      "bbon": 354.7,
       "drat": 87.7,
-      "detim": "14:25",
+      "detim": "14:35",
       "dstim": "07:05"
     },
     {
@@ -4672,9 +4672,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 225,
-      "bbon": 191.0,
+      "bbon": 193.0,
       "drat": 63.2,
-      "detim": "14:25",
+      "detim": "14:27",
       "dstim": "07:39"
     },
     {
@@ -4714,9 +4714,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 340,
-      "bbon": 267.0,
+      "bbon": 275.0,
       "drat": 80.6,
-      "detim": "14:25",
+      "detim": "14:35",
       "dstim": "07:49"
     },
     {
@@ -4728,9 +4728,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 210,
-      "bbon": 170.1,
+      "bbon": 173.1,
       "drat": 73.0,
-      "detim": "14:24",
+      "detim": "14:30",
       "dstim": "07:02"
     },
     {
@@ -4742,9 +4742,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 220,
-      "bbon": 167.0,
+      "bbon": 172.0,
       "drat": 74.2,
-      "detim": "14:25",
+      "detim": "14:35",
       "dstim": "07:18"
     },
     {
@@ -4812,9 +4812,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 75,
-      "bbon": 203.6,
+      "bbon": 208.6,
       "drat": 17.2,
-      "detim": "14:25",
+      "detim": "14:35",
       "dstim": "07:59"
     },
     {
@@ -4826,9 +4826,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 100,
-      "bbon": 214.7,
+      "bbon": 218.7,
       "drat": 42.5,
-      "detim": "14:25",
+      "detim": "14:32",
       "dstim": "09:58"
     }
   ],
@@ -4902,7 +4902,7 @@
         "operating": true,
         "pqty": 320,
         "drat": 87.7,
-        "detim": "14:25"
+        "detim": "14:35"
       },
       {
         "machine": "D11",
@@ -5031,7 +5031,7 @@
         "operating": true,
         "pqty": 340,
         "drat": 80.6,
-        "detim": "14:25"
+        "detim": "14:35"
       },
       {
         "machine": "E05",
@@ -5101,7 +5101,7 @@
         "operating": true,
         "pqty": 220,
         "drat": 74.2,
-        "detim": "14:25"
+        "detim": "14:35"
       },
       {
         "machine": "E06",
@@ -5249,13 +5249,13 @@
         "testnos": [
           "876"
         ],
-        "n": 3,
-        "mean": 1.46,
-        "abs_mean": 1.46,
+        "n": 4,
+        "mean": 0.82,
+        "abs_mean": 1.37,
         "count_ge6": 0,
         "count_ge10": 0,
         "count_pos": 3,
-        "count_neg": 0,
+        "count_neg": 1,
         "count_flipped": 0,
         "alarm": false,
         "recent10": [
@@ -5269,6 +5269,10 @@
           },
           {
             "value": 0.98,
+            "flipped": false
+          },
+          {
+            "value": -1.1,
             "flipped": false
           }
         ],
@@ -5292,6 +5296,13 @@
             "time": "14:25",
             "bulot": "E0902C126",
             "insp": "20270102142538",
+            "flipped": false
+          },
+          {
+            "value": -1.1,
+            "time": "14:27",
+            "bulot": "E0902C129",
+            "insp": "20270102142707",
             "flipped": false
           }
         ],
