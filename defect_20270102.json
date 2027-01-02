@@ -1,14 +1,14 @@
 {
   "kind": "defect_3-2",
   "date": "20270102",
-  "generated_at": "2027-01-02 19:05:07",
+  "generated_at": "2027-01-02 20:05:06",
   "summary": {
     "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 15,
-    "qaas260_bon": 15.0,
-    "dept993_pcrtot": 15.0,
-    "pcr_total_all_parts": 15.0,
+    "qaas260_rows": 18,
+    "qaas260_bon": 18.0,
+    "dept993_pcrtot": 18.0,
+    "pcr_total_all_parts": 18.0,
     "tbr_total_all_parts": 0.0
   },
   "qaas560_rows": [
@@ -17,25 +17,25 @@
       "tbrbb": "0.0",
       "tbrcc": "0.0",
       "pcraa": "7.0",
-      "pcrbb": "8.0",
+      "pcrbb": "11.0",
       "pcrcc": "0.0",
       "pl07": "0",
       "deptn": "제조3-2파트(G)",
       "tbrtot": "0.0",
       "dept": "993",
-      "pcrtot": "15.0"
+      "pcrtot": "18.0"
     }
   ],
   "qaas560_dsOutput1": [
     {
       "tbraa": "985",
-      "tbrbb": "512",
+      "tbrbb": "646",
       "tbrcc": "0",
       "pcraa": "10763",
-      "pcrbb": "5498",
+      "pcrbb": "6848",
       "pcrcc": "0",
-      "tbrtotal": "1497",
-      "pcrtotal": "16261"
+      "tbrtotal": "1631",
+      "pcrtotal": "17611"
     }
   ],
   "qaas250_rows": [],
@@ -150,6 +150,30 @@
     },
     {
       "b02day": "20270102",
+      "b02tim": "1943",
+      "b02itdsc": "KH 215/55 R17 04LTA31H3",
+      "b02cod": "C06",
+      "a06bna": "PLY JOINT OPEN(성형）",
+      "b02bon": "1",
+      "b02sno": "02D12023D",
+      "b02sho": "D12",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20270102",
+      "b02tim": "1946",
+      "b02itdsc": "KH 235/55 R18 XLLHP513V",
+      "b02cod": "C06",
+      "a06bna": "PLY JOINT OPEN(성형）",
+      "b02bon": "1",
+      "b02sno": "02E01070D",
+      "b02sho": "E01",
+      "b02rem": "",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20270102",
       "b02tim": "1049",
       "b02itdsc": "KH 215/55 R17 04LTA31H3",
       "b02cod": "P05",
@@ -218,6 +242,18 @@
       "b02sno": "30D10008D",
       "b02sho": "D10",
       "b02rem": "(E) S/T:1367",
+      "deptn": "제조3-2파트(G)"
+    },
+    {
+      "b02day": "20270102",
+      "b02tim": "1957",
+      "b02itdsc": "KH 215/60 R16 04LWP52VH",
+      "b02cod": "P09",
+      "a06bna": "BULGE",
+      "b02bon": "1",
+      "b02sno": "31D08173D",
+      "b02sho": "D08",
+      "b02rem": "1.23 LRO:1.61",
       "deptn": "제조3-2파트(G)"
     }
   ]
