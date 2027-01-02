@@ -1,10 +1,10 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 14:36:10",
+  "generated_at": "2027-01-02 14:46:15",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 8754,
-    "tests": 2244,
+    "tires": 8756,
+    "tests": 2245,
     "flagged": 8,
     "candidates": 20,
     "alarms_today": 0,
@@ -4518,9 +4518,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 320,
-      "bbon": 394.0,
+      "bbon": 402.0,
       "drat": 65.3,
-      "detim": "14:31",
+      "detim": "14:45",
       "dstim": "08:37"
     },
     {
@@ -4532,9 +4532,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 320,
-      "bbon": 354.7,
+      "bbon": 358.7,
       "drat": 87.7,
-      "detim": "14:35",
+      "detim": "14:43",
       "dstim": "07:05"
     },
     {
@@ -4714,9 +4714,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 340,
-      "bbon": 275.0,
+      "bbon": 284.0,
       "drat": 80.6,
-      "detim": "14:35",
+      "detim": "14:45",
       "dstim": "07:49"
     },
     {
@@ -4742,9 +4742,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 220,
-      "bbon": 172.0,
+      "bbon": 178.0,
       "drat": 74.2,
-      "detim": "14:35",
+      "detim": "14:45",
       "dstim": "07:18"
     },
     {
@@ -4812,9 +4812,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 75,
-      "bbon": 208.6,
+      "bbon": 214.6,
       "drat": 17.2,
-      "detim": "14:35",
+      "detim": "14:45",
       "dstim": "07:59"
     },
     {
@@ -4826,9 +4826,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 100,
-      "bbon": 218.7,
+      "bbon": 223.7,
       "drat": 42.5,
-      "detim": "14:32",
+      "detim": "14:45",
       "dstim": "09:58"
     }
   ],
@@ -4902,7 +4902,55 @@
         "operating": true,
         "pqty": 320,
         "drat": 87.7,
-        "detim": "14:35"
+        "detim": "14:43"
+      },
+      {
+        "machine": "D02",
+        "spec": "225/40 R18 XLLKU273W",
+        "testnos": [
+          "884"
+        ],
+        "n": 2,
+        "mean": -0.48,
+        "abs_mean": 2.02,
+        "count_ge6": 0,
+        "count_ge10": 0,
+        "count_pos": 1,
+        "count_neg": 1,
+        "count_flipped": 0,
+        "alarm": false,
+        "recent10": [
+          {
+            "value": 1.54,
+            "flipped": false
+          },
+          {
+            "value": -2.51,
+            "flipped": false
+          }
+        ],
+        "samples": [
+          {
+            "value": 1.54,
+            "time": "14:37",
+            "bulot": "D0202C121",
+            "insp": "20270102143714",
+            "flipped": false
+          },
+          {
+            "value": -2.51,
+            "time": "14:42",
+            "bulot": "D0202C120",
+            "insp": "20270102144241",
+            "flipped": false
+          }
+        ],
+        "current_status": "이전 규격",
+        "current_spec": "225/40 R18 XLLHA323Y",
+        "operating": true,
+        "pqty": 170,
+        "drat": 69.3,
+        "detim": "13:53"
       },
       {
         "machine": "D11",
@@ -5031,7 +5079,7 @@
         "operating": true,
         "pqty": 340,
         "drat": 80.6,
-        "detim": "14:35"
+        "detim": "14:45"
       },
       {
         "machine": "E05",
@@ -5101,7 +5149,7 @@
         "operating": true,
         "pqty": 220,
         "drat": 74.2,
-        "detim": "14:35"
+        "detim": "14:45"
       },
       {
         "machine": "E06",
