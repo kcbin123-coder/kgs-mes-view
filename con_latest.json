@@ -1,9 +1,9 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 22:26:16",
+  "generated_at": "2027-01-02 22:36:24",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 8785,
+    "tires": 8787,
     "tests": 2252,
     "flagged": 8,
     "candidates": 21,
@@ -4403,9 +4403,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 350,
-      "bbon": 273.7,
+      "bbon": 276.7,
       "drat": 56.7,
-      "detim": "22:25",
+      "detim": "22:31",
       "dstim": "15:00"
     },
     {
@@ -4571,9 +4571,9 @@
       "basis": "QABB 최신 행",
       "operating": true,
       "pqty": 265,
-      "bbon": 227.5,
+      "bbon": 229.5,
       "drat": 85.7,
-      "detim": "22:24",
+      "detim": "22:29",
       "dstim": "15:00"
     },
     {
@@ -5677,13 +5677,13 @@
         "testnos": [
           "162"
         ],
-        "n": 2,
-        "mean": -0.73,
-        "abs_mean": 0.81,
+        "n": 4,
+        "mean": -0.86,
+        "abs_mean": 0.89,
         "count_ge6": 0,
         "count_ge10": 0,
         "count_pos": 1,
-        "count_neg": 1,
+        "count_neg": 3,
         "count_flipped": 0,
         "alarm": false,
         "recent10": [
@@ -5693,6 +5693,14 @@
           },
           {
             "value": -1.54,
+            "flipped": false
+          },
+          {
+            "value": -1.56,
+            "flipped": false
+          },
+          {
+            "value": -0.4,
             "flipped": false
           }
         ],
@@ -5709,6 +5717,20 @@
             "time": "22:17",
             "bulot": "E0802D126",
             "insp": "20270102221734",
+            "flipped": false
+          },
+          {
+            "value": -1.56,
+            "time": "22:31",
+            "bulot": "E0802D127",
+            "insp": "20270102223151",
+            "flipped": false
+          },
+          {
+            "value": -0.4,
+            "time": "22:35",
+            "bulot": "E0802D129",
+            "insp": "20270102223549",
             "flipped": false
           }
         ],
