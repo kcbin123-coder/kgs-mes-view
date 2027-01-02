@@ -1,9 +1,9 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 23:46:19",
+  "generated_at": "2027-01-02 23:56:25",
   "source": "QABB480W(4Tire) + QTAT1K0W(규격별 Uniformity) 샘플 본 CON + 이상 후보 전수 · 제조3-2 25대",
   "summary": {
-    "tires": 8791,
+    "tires": 8792,
     "tests": 2252,
     "flagged": 8,
     "candidates": 21,
@@ -22,8 +22,8 @@
       "machine": "D05",
       "spec": "215/65 R16 04LKH353H",
       "last_date": "2027-01-02",
-      "median_abs_last2": 5.45,
-      "latest_abs_mean": 4.68,
+      "median_abs_last2": 5.27,
+      "latest_abs_mean": 4.32,
       "alarm": false,
       "tests": [
         {
@@ -128,14 +128,14 @@
           "testnos": [
             "762"
           ],
-          "n": 2,
-          "mean": 4.68,
-          "abs_mean": 4.68,
-          "median_abs": 4.68,
+          "n": 3,
+          "mean": 4.32,
+          "abs_mean": 4.32,
+          "median_abs": 3.61,
           "max_abs": 5.9,
           "count_ge6": 0,
           "count_ge10": 0,
-          "count_pos": 2,
+          "count_pos": 3,
           "count_neg": 0,
           "count_flipped": 0,
           "alarm": false,
@@ -153,16 +153,18 @@
               "bulot": "D0502D075",
               "insp": "20270102220930",
               "flipped": false
+            },
+            {
+              "value": 3.61,
+              "time": "23:49",
+              "bulot": "D0502D077",
+              "insp": "20270102234937",
+              "flipped": false
             }
           ]
         }
       ],
       "series": [
-        {
-          "dt": "20261022220629",
-          "value": -3.52,
-          "flipped": false
-        },
         {
           "dt": "20261022221306",
           "value": -1.17,
@@ -457,6 +459,11 @@
           "dt": "20270102220930",
           "value": 5.9,
           "flipped": false
+        },
+        {
+          "dt": "20270102234937",
+          "value": 3.61,
+          "flipped": false
         }
       ],
       "test_points": [
@@ -538,7 +545,7 @@
         {
           "date": "2027-01-02",
           "shift": "오후",
-          "abs_mean": 4.68
+          "abs_mean": 4.32
         }
       ],
       "full_series": [],
@@ -582,9 +589,9 @@
       "basis": "후반 상승 기준",
       "solo": true,
       "low_streak": 0,
-      "median_seg_last2": 5.45,
+      "median_seg_last2": 5.27,
       "median_full_last2": 5.59,
-      "latest_seg": 4.68,
+      "latest_seg": 4.32,
       "latest_full": 5.59,
       "form": "후반 상승형",
       "form_basis": "샘플",
@@ -4389,7 +4396,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 310,
-      "bbon": 42.0,
+      "bbon": 49.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4403,8 +4410,8 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 350,
-      "bbon": 23.3,
-      "drat": 92.9,
+      "bbon": 28.6,
+      "drat": 91.2,
       "detim": "",
       "dstim": ""
     },
@@ -4417,7 +4424,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 320,
-      "bbon": 33.0,
+      "bbon": 45.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4431,7 +4438,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 320,
-      "bbon": 45.0,
+      "bbon": 57.0,
       "drat": 99.4,
       "detim": "",
       "dstim": ""
@@ -4445,7 +4452,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 245,
-      "bbon": 30.0,
+      "bbon": 34.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4459,7 +4466,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 230,
-      "bbon": 29.0,
+      "bbon": 35.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4473,7 +4480,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 245,
-      "bbon": 27.0,
+      "bbon": 34.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4487,7 +4494,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 230,
-      "bbon": 30.2,
+      "bbon": 37.2,
       "drat": 96.5,
       "detim": "",
       "dstim": ""
@@ -4501,7 +4508,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 210,
-      "bbon": 22.0,
+      "bbon": 29.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4515,7 +4522,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 220,
-      "bbon": 27.0,
+      "bbon": 34.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4529,7 +4536,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 230,
-      "bbon": 33.0,
+      "bbon": 39.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4543,7 +4550,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 230,
-      "bbon": 26.0,
+      "bbon": 31.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4557,8 +4564,8 @@
       "basis": "샘플 본 최신 성형",
       "operating": false,
       "pqty": 265,
-      "bbon": 35.2,
-      "drat": 98.7,
+      "bbon": 40.6,
+      "drat": 96.7,
       "detim": "",
       "dstim": ""
     },
@@ -4571,7 +4578,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 265,
-      "bbon": 32.0,
+      "bbon": 37.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4585,7 +4592,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 180,
-      "bbon": 20.0,
+      "bbon": 24.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4599,7 +4606,7 @@
       "basis": "샘플 본 최신 성형",
       "operating": false,
       "pqty": 410,
-      "bbon": 50.0,
+      "bbon": 60.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4613,7 +4620,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 340,
-      "bbon": 31.0,
+      "bbon": 35.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4627,7 +4634,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 210,
-      "bbon": 24.0,
+      "bbon": 26.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4641,7 +4648,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 220,
-      "bbon": 30.0,
+      "bbon": 37.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4655,7 +4662,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 210,
-      "bbon": 27.0,
+      "bbon": 34.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4669,7 +4676,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 230,
-      "bbon": 31.0,
+      "bbon": 38.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4683,7 +4690,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 250,
-      "bbon": 31.0,
+      "bbon": 37.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4697,7 +4704,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 215,
-      "bbon": 29.0,
+      "bbon": 32.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4711,7 +4718,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 180,
-      "bbon": 28.0,
+      "bbon": 34.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -4725,7 +4732,7 @@
       "basis": "QABB 최신 행",
       "operating": false,
       "pqty": 200,
-      "bbon": 20.0,
+      "bbon": 24.0,
       "drat": 100.0,
       "detim": "",
       "dstim": ""
@@ -5629,12 +5636,12 @@
         "testnos": [
           "762"
         ],
-        "n": 2,
-        "mean": 4.68,
-        "abs_mean": 4.68,
+        "n": 3,
+        "mean": 4.32,
+        "abs_mean": 4.32,
         "count_ge6": 0,
         "count_ge10": 0,
-        "count_pos": 2,
+        "count_pos": 3,
         "count_neg": 0,
         "count_flipped": 0,
         "alarm": false,
@@ -5645,6 +5652,10 @@
           },
           {
             "value": 5.9,
+            "flipped": false
+          },
+          {
+            "value": 3.61,
             "flipped": false
           }
         ],
@@ -5661,6 +5672,13 @@
             "time": "22:09",
             "bulot": "D0502D075",
             "insp": "20270102220930",
+            "flipped": false
+          },
+          {
+            "value": 3.61,
+            "time": "23:49",
+            "bulot": "D0502D077",
+            "insp": "20270102234937",
             "flipped": false
           }
         ],
