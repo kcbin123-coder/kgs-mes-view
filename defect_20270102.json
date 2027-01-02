@@ -1,29 +1,56 @@
 {
   "kind": "defect_3-2",
   "date": "20270102",
-  "generated_at": "2027-01-02 08:05:07",
+  "generated_at": "2027-01-02 09:05:07",
   "summary": {
-    "qaas560_rows": 0,
+    "qaas560_rows": 1,
     "qaas250_rows": 0,
-    "qaas260_rows": 0,
-    "qaas260_bon": 0,
-    "dept993_pcrtot": null,
-    "pcr_total_all_parts": 0,
-    "tbr_total_all_parts": 0
+    "qaas260_rows": 1,
+    "qaas260_bon": 1.0,
+    "dept993_pcrtot": 1.0,
+    "pcr_total_all_parts": 1.0,
+    "tbr_total_all_parts": 0.0
   },
-  "qaas560_rows": [],
+  "qaas560_rows": [
+    {
+      "tbraa": "0.0",
+      "tbrbb": "0.0",
+      "tbrcc": "0.0",
+      "pcraa": "1.0",
+      "pcrbb": "0.0",
+      "pcrcc": "0.0",
+      "pl07": "0",
+      "deptn": "제조3-2파트(G)",
+      "tbrtot": "0.0",
+      "dept": "993",
+      "pcrtot": "1.0"
+    }
+  ],
   "qaas560_dsOutput1": [
     {
-      "tbraa": "26",
+      "tbraa": "176",
       "tbrbb": "0",
       "tbrcc": "0",
-      "pcraa": "1344",
+      "pcraa": "2643",
       "pcrbb": "0",
       "pcrcc": "0",
-      "tbrtotal": "26",
-      "pcrtotal": "1344"
+      "tbrtotal": "176",
+      "pcrtotal": "2643"
     }
   ],
   "qaas250_rows": [],
-  "qaas260_rows": []
+  "qaas260_rows": [
+    {
+      "b02day": "20270102",
+      "b02tim": "0836",
+      "b02itdsc": "KH 235/35 R19 XLLHA323Y",
+      "b02cod": "C17",
+      "a06bna": "TURN UP AIR",
+      "b02bon": "1",
+      "b02sno": "31C05165D",
+      "b02sho": "C05",
+      "b02rem": "압",
+      "deptn": "제조3-2파트(G)"
+    }
+  ]
 }
